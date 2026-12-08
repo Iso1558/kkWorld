@@ -1,5 +1,10 @@
 <script setup lang="ts">
 import { RouterLink, RouterView } from 'vue-router';
+import { useResponsive } from '@/composables/useResponsive';
+import ThemeToggle from '@/components/common/ThemeToggle.vue';
+import AppToast from '@/components/common/AppToast.vue';
+
+const { isMobile } = useResponsive();
 
 const navItems: { to: string; label: string }[] = [
   { to: '/', label: '首页' },
@@ -14,22 +19,31 @@ const navItems: { to: string; label: string }[] = [
     <header class="app-header">
       <div class="container app-header-inner">
         <RouterLink to="/" class="brand">词根词缀</RouterLink>
-        <nav class="app-nav" aria-label="全局导航">
-          <RouterLink
-            v-for="item in navItems"
-            :key="item.to"
-            :to="item.to"
-            class="nav-link"
-          >
+        <nav v-if="!isMobile" class="app-nav" aria-label="全局导航">
+          <RouterLink v-for="item in navItems" :key="item.to" :to="item.to" class="nav-link">
             {{ item.label }}
           </RouterLink>
         </nav>
+        <ThemeToggle />
       </div>
     </header>
 
     <main class="app-main">
       <RouterView />
     </main>
+
+    <nav v-if="isMobile" class="app-tabbar" aria-label="移动端导航">
+      <RouterLink
+        v-for="item in navItems"
+        :key="item.to"
+        :to="item.to"
+        class="tabbar-link"
+      >
+        {{ item.label }}
+      </RouterLink>
+    </nav>
+
+    <AppToast />
   </div>
 </template>
 
@@ -87,5 +101,42 @@ const navItems: { to: string; label: string }[] = [
 
 .app-main {
   flex: 1;
+}
+
+.app-tabbar {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .app-tabbar {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    height: 60px;
+    background: var(--bg-elev);
+    border-top: 1px solid var(--border);
+  }
+
+  .tabbar-link {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    transition: color 0.2s ease;
+  }
+
+  .tabbar-link.router-link-active {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .app-main {
+    padding-bottom: 60px;
+  }
 }
 </style>

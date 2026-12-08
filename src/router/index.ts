@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router';
 import type { RouteRecordRaw } from 'vue-router';
+import { useDictionaryStore } from '@/stores/dictionary';
 
 // 路由表：一期 5 页 + 二期 4 占位路由，全部懒加载
 const routes: RouteRecordRaw[] = [
@@ -70,6 +71,20 @@ const router = createRouter({
   scrollBehavior() {
     return { top: 0 };
   },
+});
+
+// 路由守卫：首次进入且词典未加载时触发加载（store 内部防重复请求）
+router.beforeEach(async () => {
+  const dict = useDictionaryStore();
+  if (dict.status === 'idle') {
+    await dict.load();
+  }
+});
+
+// 导航后同步文档标题
+router.afterEach((to) => {
+  const title = typeof to.meta.title === 'string' ? to.meta.title : '';
+  document.title = title ? `${title} · 词根词缀学习` : '词根词缀学习网站';
 });
 
 export default router;
