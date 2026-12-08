@@ -1,0 +1,123 @@
+/**
+ * 词典数据契约（唯一 Schema 权威来源）。
+ *
+ * 严格对应 PRD 4.2 Schema，任何词根/单词字段不可删减、不可改名、不可改型（宪法铁律 1）。
+ * 本文件仅做类型声明，不含运行时逻辑（宪法 §1.2：types 层禁止运行时逻辑）。
+ */
+
+/** 词根种类（二期前后缀查询预留，当前数据默认 'root'） */
+export type RootKind = 'root' | 'prefix' | 'suffix';
+
+/** 主题模式 */
+export type Theme = 'dark' | 'light';
+
+/** 衍生词 */
+export interface Word {
+  /** 全库唯一 id，形如 `word_agent`（不带词根前缀） */
+  id: string;
+  /** 单词文本（发音朗读对象，勿用音标字符串） */
+  word: string;
+  /** 音标 */
+  phonetic: string;
+  /** 词性 */
+  pos: string;
+  /** 释义 */
+  meaning: string;
+  /** 【词根词缀】拆解 */
+  breakdown: string;
+  /** 【助记】 */
+  mnemonic: string;
+  /** 【固定搭配】 */
+  collocations: string[];
+  /** 【真题原句】 */
+  exampleSentence: string;
+  /** 出处 */
+  exampleSource: string;
+  /** 【补充注意】 */
+  notes: string;
+}
+
+/** 词根 */
+export interface Root {
+  /** 全库唯一 id，形如 `root_act_ag`（slug 化） */
+  id: string;
+  /** 词根本身 */
+  root: string;
+  /** 含义 */
+  meaning: string;
+  /** 溯源故事 */
+  etymology: string;
+  /** 词缀变体 */
+  variants: string[];
+  /** 衍生词列表 */
+  words: Word[];
+  /** 词根种类（二期前后缀查询预留，可选） */
+  kind?: RootKind;
+}
+
+/** 词典数据根结构（对应 public/data/dictionary.json） */
+export interface DictionaryData {
+  version: string;
+  generatedAt: string;
+  roots: Root[];
+  /** 样例数据管线附带的统计字段（可选，不影响运行时） */
+  totalRoots?: number;
+  whitelistCount?: number;
+}
+
+/** 单词反查/搜索命中，携带所属词根便于跳转 */
+export interface WordHit {
+  word: Word;
+  root: Root;
+}
+
+/** 应用设置（key: raa:settings） */
+export interface Settings {
+  theme: Theme;
+  /** 每日带背词根数，默认 3，可配置 */
+  dailyCount: number;
+  /** 是否自动读单词 */
+  autoPronounce: boolean;
+}
+
+/** 生词本收藏项（key: raa:favorites） */
+export interface Favorite {
+  wordId: string;
+  /** 冗余，便于跳转词根 */
+  rootId: string;
+  /** 收藏时间戳，用于按收藏时间排序 */
+  addedAt: number;
+}
+
+/** 每日完成日志条目 */
+export interface CompletionLogEntry {
+  /** YYYY-MM-DD */
+  date: string;
+  rootIds: string[];
+}
+
+/** 每日带背状态（key: raa:dailyPlan） */
+export interface DailyPlanState {
+  /** 已学完的词根（有序累积） */
+  completedRootIds: string[];
+  /** 每日日志，二期统计直接复用 */
+  completionLog: CompletionLogEntry[];
+  /** YYYY-MM-DD，用于跨天判断 */
+  lastActiveDate: string;
+}
+
+/** 复习评分记录（二期） */
+export interface ReviewScore {
+  at: number;
+  score: 0 | 1;
+}
+
+/** 艾宾浩斯复习记录（二期 IndexedDB，key: raa:review） */
+export interface ReviewRecord {
+  wordId: string;
+  /** 遗忘曲线档位 0..7 */
+  level: number;
+  /** 下次复习时间戳 */
+  nextReviewAt: number;
+  history: ReviewScore[];
+}

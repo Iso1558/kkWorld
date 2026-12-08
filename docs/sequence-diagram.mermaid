@@ -1,0 +1,54 @@
+sequenceDiagram
+    autonumber
+    actor U as 用户
+    participant V as HomeView
+    participant DS as DictionaryStore
+    participant SVC as DictionaryService
+    participant NET as 静态托管
+    participant DP as DailyPlanStore
+    participant DPS as DailyPlanService
+    participant ST as Storage(localStorage)
+
+    %% ============ 应用启动 + 今日带背 ============
+    U->>V: 打开首页（首次进入）
+    V->>DS: load()
+    DS->>SVC: load('/data/dictionary.json')
+    SVC->>NET: fetch dictionary.json (gzip ~380KB)
+    NET-->>SVC: JSON
+    SVC->>SVC: buildIndexes()（5 个 Map + flatWords）
+    SVC-->>DS: ready
+    DS-->>V: status = 'ready'
+
+    V->>DP: getTodayRoots()
+    DP->>ST: get('raa:dailyPlan')
+    ST-->>DP: DailyPlanState
+    DP->>DPS: getTodayRoots(allRoots, state, dailyCount)
+    DPS-->>DP: 今日 3 词根
+    DP-->>V: today roots
+    V-->>U: 渲染大标题 + 今日词根/衍生词流
+
+    U->>V: 点击「发音按钮」
+    V->>V: speech.speak(word) → true/false
+    V-->>U: 朗读单词（失败则 AppToast 提示）
+
+    U->>V: 点击「收藏星」
+    V->>DP: FavoritesStore.toggle(wordId, rootId)
+    DP->>ST: set('raa:favorites', [...])
+    ST-->>DP: ok
+
+    U->>V: 点击「完成今日学习」
+    V->>DP: completeToday(today)
+    DP->>DPS: completeToday(today, state)
+    DPS-->>DP: 新 DailyPlanState（追加 completedRootIds + completionLog）
+    DP->>ST: set('raa:dailyPlan', newState)
+    ST-->>DP: ok
+    V-->>U: 进度更新提示
+
+    %% ============ 查询 / 反查 ============
+    U->>V: 在词典页输入 'spectator'
+    V->>V: useSearch 300ms 防抖
+    V->>DS: reverseLookup('spectator')
+    DS->>SVC: wordByText.get(normalize('spectator'))
+    SVC-->>DS: WordHit { word, root }
+    DS-->>V: 命中结果
+    V-->>U: 展示单词卡片（可跳转 /root/:rootId）

@@ -1,0 +1,32 @@
+/* 设计令牌（design tokens）：深色护眼为默认，暖色低蓝光、避免纯黑。 */
+
+:root,
+[data-theme='dark'] {
+  --bg: #14181f; /* 主背景，深灰蓝，护眼 */
+  --bg-elev: #1d232c; /* 卡片/面板 */
+  --bg-hover: #252c37;
+  --text: #d9d4c8; /* 暖白正文，降低蓝光刺激 */
+  --text-dim: #9aa0a8; /* 次要文本 */
+  --accent: #5fb3a1; /* 主色：青绿，醒目且柔和 */
+  --accent-2: #e0a458; /* 强调/收藏星：暖橙 */
+  --danger: #d06b6b;
+  --border: #2b333f;
+  --radius: 12px;
+  --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+  --font-serif-title: 'Georgia', 'STSong', serif; /* 大标题衬线 */
+  --font-sans:
+    system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+[data-theme='light'] {
+  --bg: #f7f5f0;
+  --bg-elev: #ffffff;
+  --bg-hover: #efede7;
+  --text: #2b2b2b;
+  --text-dim: #6b6b6b;
+  --accent: #2e8b7a;
+  --accent-2: #c07b2a;
+  --border: #e5e1d8;
+  --danger: #c25b5b;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}

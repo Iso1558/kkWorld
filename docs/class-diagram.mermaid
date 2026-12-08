@@ -1,0 +1,139 @@
+classDiagram
+    class DictionaryData {
+        +string version
+        +string generatedAt
+        +int totalRoots
+        +int whitelistCount
+        +Root[] roots
+    }
+
+    class Root {
+        +string id
+        +string root
+        +string meaning
+        +string etymology
+        +string[] variants
+        +Word[] words
+        +string kind
+    }
+
+    class Word {
+        +string id
+        +string word
+        +string phonetic
+        +string pos
+        +string meaning
+        +string breakdown
+        +string mnemonic
+        +string[] collocations
+        +string exampleSentence
+        +string exampleSource
+        +string notes
+    }
+
+    class WordHit {
+        +Word word
+        +Root root
+    }
+
+    class DictionaryService {
+        -Map rootById
+        -Map rootByText
+        -Map wordById
+        -Map wordByText
+        -Map rootByLetter
+        -WordHit[] flatWords
+        +load(url) Promise
+        +isReady() bool
+        +getRootById(id) Root
+        +getRootByText(text) Root
+        +searchRoots(query) Root[]
+        +reverseLookup(word) WordHit
+        +searchWords(query) WordHit[]
+        +getWordById(id) WordHit
+        +getLetters() string[]
+        +getRootsByLetter(letter) Root[]
+        +getAllRootsInOrder() Root[]
+        +getWordsByIds(ids) WordHit[]
+    }
+
+    class StorageBackend {
+        <<interface>>
+        +get(key, fallback) T
+        +set(key, value) void
+        +remove(key) void
+    }
+
+    class LocalStorageBackend {
+        +get(key, fallback) T
+        +set(key, value) void
+        +remove(key) void
+    }
+
+    class IndexedDBBackend {
+        +get(key, fallback) T
+        +set(key, value) void
+        +remove(key) void
+    }
+
+    class SpeechService {
+        -voice SpeechSynthesisVoice
+        +isSupported() bool
+        +speak(text, opts) bool
+        +stop() void
+    }
+
+    class DailyPlanService {
+        +getTodayRoots(allRoots, state, dailyCount) Root[]
+        +completeToday(today, state) DailyPlanState
+    }
+
+    class DictionaryStore {
+        +status string
+        +error string
+        +load() void
+        +getRootById() Root
+        +reverseLookup() WordHit
+        +searchWords() WordHit[]
+    }
+
+    class FavoritesStore {
+        +items Favorite[]
+        +isFavorite(wordId) bool
+        +toggle(wordId, rootId) void
+        +list(sortBy) Favorite[]
+        +remove(wordId) void
+    }
+
+    class DailyPlanStore {
+        +state DailyPlanState
+        +today Root[]
+        +completeToday() void
+    }
+
+    class SettingsStore {
+        +settings Settings
+        +setTheme(theme) void
+        +setDailyCount(n) void
+    }
+
+    DictionaryData "1" *-- "many" Root : roots
+    Root "1" *-- "many" Word : words
+    WordHit --> Word
+    WordHit --> Root
+
+    DictionaryService ..> DictionaryData : loads
+    DictionaryService ..> WordHit : returns
+    DictionaryService ..> Root : indexes
+    DictionaryService ..> Word : indexes
+
+    LocalStorageBackend ..|> StorageBackend
+    IndexedDBBackend ..|> StorageBackend
+
+    DictionaryStore ..> DictionaryService : uses
+    FavoritesStore ..> StorageBackend : persists
+    DailyPlanStore ..> DailyPlanService : uses
+    DailyPlanStore ..> StorageBackend : persists
+    SettingsStore ..> StorageBackend : persists
+    FavoritesStore ..> DictionaryService : resolves words
+    DailyPlanStore ..> DictionaryService : gets roots
