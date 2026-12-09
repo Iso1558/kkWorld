@@ -45,5 +45,6 @@ export const useDictionaryStore = defineStore('dictionary', () => {
     getLetters: () => dictionaryService.getLetters(),
     getAllRootsInOrder: () => dictionaryService.getAllRootsInOrder(),
     getWordsByIds: (ids: string[]) => dictionaryService.getWordsByIds(ids),
+    getAllWords: () => dictionaryService.getAllWords(),
   };
 });

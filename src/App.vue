@@ -9,6 +9,7 @@ const { isMobile } = useResponsive();
 const navItems: { to: string; label: string }[] = [
   { to: '/', label: '首页' },
   { to: '/dictionary', label: '词根词典' },
+  { to: '/quiz', label: '自测' },
   { to: '/favorites', label: '生词本' },
   { to: '/settings', label: '设置' },
 ];

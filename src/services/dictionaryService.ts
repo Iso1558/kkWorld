@@ -5,7 +5,7 @@
  * 本文件属于 services 层：不依赖 Vue/reactivity/组件/store。
  */
 import { normalize } from '@/utils/normalize';
-import type { DictionaryData, Root, RootKind, WordHit } from '@/types/dictionary';
+import type { DictionaryData, Root, RootKind, Word, WordHit } from '@/types/dictionary';
 
 /** fetch 响应最小接口，便于测试注入 mock（避免依赖真实 Response 对象） */
 export interface FetchResponseLike {
@@ -174,6 +174,11 @@ export class DictionaryService {
       }
     }
     return hits;
+  }
+
+  /** 全库单词（按词根顺序展开），供自测/闪卡等二期功能作候选池 */
+  getAllWords(): Word[] {
+    return this.flatWords.map((hit) => hit.word);
   }
 }
 

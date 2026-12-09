@@ -162,6 +162,14 @@ describe('DictionaryService', () => {
     expect(hits[0].root).toBe(actRoot);
   });
 
+  it('getAllWords 返回全库单词', () => {
+    const service = makeService();
+    const words = service.getAllWords();
+    expect(words.length).toBe(6); // spect(1) + act(2) + bell(1) + un(1) + graph(1)
+    expect(words.map((w) => w.id)).toContain('word_agent');
+    expect(words.map((w) => w.id)).toContain('word_photograph');
+  });
+
   it('加载失败抛错', async () => {
     const service = new DictionaryService(async () => ({
       ok: false,
