@@ -45,7 +45,7 @@ export interface SpeechEnvironment {
 export interface SpeakOptions {
   /** 语速，默认 0.9（稍慢更清晰） */
   rate?: number;
-  /** 语言，默认 en-US */
+  /** 语言，默认 en-GB（英式发音） */
   lang?: string;
   /** 开始朗读回调 */
   onStart?: () => void;
@@ -56,7 +56,7 @@ export interface SpeakOptions {
 }
 
 const DEFAULT_RATE = 0.9;
-const DEFAULT_LANG = 'en-US';
+const DEFAULT_LANG = 'en-GB';
 
 /** 从全局 window 解析浏览器语音环境；node 环境（无 window）返回 null */
 function resolveEnvironment(): SpeechEnvironment | null {
@@ -116,11 +116,12 @@ export class SpeechService {
     this.env?.speechSynthesis?.cancel();
   }
 
-  /** 选声策略：优先 en-US → 任意英语 → 首个可用语音 */
+  /** 选声策略：优先 en-GB（英式） → 任意英语 → 首个可用语音 */
   private pickVoice(): void {
     const voices = this.env?.speechSynthesis?.getVoices() ?? [];
     this.voice =
-      voices.find((voice) => voice.lang === 'en-US') ??
+      voices.find((voice) => voice.lang === 'en-GB') ??
+      voices.find((voice) => voice.lang.startsWith('en-GB')) ??
       voices.find((voice) => voice.lang.startsWith('en')) ??
       voices[0] ??
       null;

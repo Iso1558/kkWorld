@@ -74,7 +74,7 @@ describe('SpeechService', () => {
 
     const utterance = speak.mock.calls[0][0];
     expect(utterance.text).toBe('spectator');
-    expect(utterance.lang).toBe('en-US');
+    expect(utterance.lang).toBe('en-GB');
     expect(utterance.rate).toBe(0.9);
   });
 
@@ -82,20 +82,20 @@ describe('SpeechService', () => {
     const { synth, speak } = makeSynth();
     const service = new SpeechService(makeEnv(synth));
 
-    service.speak('agent', { rate: 1.2, lang: 'en-GB' });
+    service.speak('agent', { rate: 1.2, lang: 'en-US' });
     const utterance = speak.mock.calls[0][0];
     expect(utterance.rate).toBe(1.2);
-    expect(utterance.lang).toBe('en-GB');
+    expect(utterance.lang).toBe('en-US');
   });
 
-  it('优先选择 en-US 语音', () => {
+  it('优先选择 en-GB 语音', () => {
     const enGB = makeVoice('en-GB');
     const enUS = makeVoice('en-US');
     const { synth, speak } = makeSynth([enGB, enUS]);
     const service = new SpeechService(makeEnv(synth));
 
     service.speak('word');
-    expect(speak.mock.calls[0][0].voice).toBe(enUS);
+    expect(speak.mock.calls[0][0].voice).toBe(enGB);
   });
 
   it('voiceschanged 触发重新选声', () => {
@@ -116,7 +116,7 @@ describe('SpeechService', () => {
 
     synth.onvoiceschanged?.();
     service.speak('word');
-    expect(speak.mock.calls[0][0].voice).toBe(enUS);
+    expect(speak.mock.calls[0][0].voice).toBe(enGB);
   });
 
   it('stop 调用 cancel', () => {
