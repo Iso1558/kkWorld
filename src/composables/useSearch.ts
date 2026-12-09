@@ -21,7 +21,8 @@ export interface SearchQuery {
   searchWords(query: string): WordHit[];
 }
 
-/** 子串兜底时单词列表截断上限，防止长列表 */
+/** 子串兜底时列表截断上限，防止长列表（中文单字反查可能命中极多） */
+const MAX_ROOT_RESULTS = 20;
 const MAX_WORD_RESULTS = 20;
 
 /**
@@ -46,7 +47,7 @@ export function dispatchSearch(query: string, dict: SearchQuery): SearchResult {
     return { type: 'word', hit: word };
   }
 
-  const roots = dict.searchRoots(q);
+  const roots = dict.searchRoots(q).slice(0, MAX_ROOT_RESULTS);
   const words = dict.searchWords(q).slice(0, MAX_WORD_RESULTS);
   return { type: 'list', roots, words };
 }

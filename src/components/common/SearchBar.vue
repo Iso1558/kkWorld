@@ -8,7 +8,7 @@ withDefaults(
   }>(),
   {
     modelValue: '',
-    placeholder: '搜索词根或单词',
+    placeholder: '搜索词根、单词或中文释义',
   },
 );
 

@@ -41,6 +41,7 @@ export const useDictionaryStore = defineStore('dictionary', () => {
     searchWords: (query: string) => dictionaryService.searchWords(query),
     searchRoots: (query: string) => dictionaryService.searchRoots(query),
     getRootsByLetter: (letter: string) => dictionaryService.getRootsByLetter(letter),
+    getRootsByKind: (kind: 'root' | 'prefix' | 'suffix') => dictionaryService.getRootsByKind(kind),
     getLetters: () => dictionaryService.getLetters(),
     getAllRootsInOrder: () => dictionaryService.getAllRootsInOrder(),
     getWordsByIds: (ids: string[]) => dictionaryService.getWordsByIds(ids),

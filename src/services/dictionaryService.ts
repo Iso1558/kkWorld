@@ -5,7 +5,7 @@
  * 本文件属于 services 层：不依赖 Vue/reactivity/组件/store。
  */
 import { normalize } from '@/utils/normalize';
-import type { DictionaryData, Root, WordHit } from '@/types/dictionary';
+import type { DictionaryData, Root, RootKind, WordHit } from '@/types/dictionary';
 
 /** fetch 响应最小接口，便于测试注入 mock（避免依赖真实 Response 对象） */
 export interface FetchResponseLike {
@@ -146,6 +146,17 @@ export class DictionaryService {
       return [];
     }
     return [...(this.rootByLetter.get(key.charAt(0)) ?? [])];
+  }
+
+  // —— 前后缀查询（二期） ——
+
+  /**
+   * 按词根种类筛选（prefix / suffix）。
+   * 缺省 kind 的词根视为 root，不纳入 prefix/suffix 结果。
+   * 返回顺序与 getAllRootsInOrder 一致（稳定有序）。
+   */
+  getRootsByKind(kind: RootKind): Root[] {
+    return this.orderedRoots.filter((root) => (root.kind ?? 'root') === kind);
   }
 
   // —— 带背 / 生词本支撑 ——

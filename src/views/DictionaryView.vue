@@ -3,7 +3,7 @@ import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { useDictionaryStore } from '@/stores/dictionary';
 import { useSearch } from '@/composables/useSearch';
-import type { Root, WordHit } from '@/types/dictionary';
+import type { Root, RootKind, WordHit } from '@/types/dictionary';
 import SearchBar from '@/components/common/SearchBar.vue';
 import LetterIndex from '@/components/common/LetterIndex.vue';
 import RootCard from '@/components/root/RootCard.vue';
@@ -17,16 +17,26 @@ const { query, result } = useSearch(dict);
 
 const activeLetter = ref('');
 
+/** 当前词根分类筛选：'' = 全部，否则 root/prefix/suffix */
+const activeKind = ref<'' | RootKind>('');
+
 const letters = computed<string[]>(() => (dict.status === 'ready' ? dict.getLetters() : []));
 
 const allRoots = computed<Root[]>(() =>
   dict.status === 'ready' ? dict.getAllRootsInOrder() : [],
 );
 
-/** 未搜索时的词根列表：选中字母过滤，未选则展示全部 */
-const browsableRoots = computed<Root[]>(() =>
-  activeLetter.value ? dict.getRootsByLetter(activeLetter.value) : allRoots.value,
-);
+/** 未搜索时的词根列表：字母 + 分类双重筛选，未选则展示全部 */
+const browsableRoots = computed<Root[]>(() => {
+  let roots = activeKind.value ? dict.getRootsByKind(activeKind.value) : allRoots.value;
+  if (activeLetter.value) {
+    roots = roots.filter((root) => {
+      const letter = root.root.trim().toLowerCase().charAt(0);
+      return letter === activeLetter.value;
+    });
+  }
+  return roots;
+});
 
 const searching = computed(() => query.value.trim().length > 0);
 
@@ -46,6 +56,10 @@ function selectLetter(letter: string): void {
   activeLetter.value = activeLetter.value === letter ? '' : letter;
 }
 
+function selectKind(kind: '' | RootKind): void {
+  activeKind.value = activeKind.value === kind ? '' : kind;
+}
+
 function openRoot(root: Root): void {
   void router.push({ name: 'root-detail', params: { rootId: root.id } });
 }
@@ -63,7 +77,7 @@ function openWord(hit: WordHit): void {
   <div class="container dictionary">
     <h1 class="dictionary__title serif-title">词根词典</h1>
 
-    <SearchBar v-model="query" placeholder="搜索词根或单词" />
+    <SearchBar v-model="query" placeholder="搜索词根、单词或中文释义" />
 
     <LoadingSpinner
       v-if="dict.status === 'idle' || dict.status === 'loading'"
@@ -108,6 +122,41 @@ function openWord(hit: WordHit): void {
       </section>
 
       <template v-else>
+        <nav class="dictionary__kind-tabs" aria-label="词根分类筛选">
+          <button
+            type="button"
+            class="dictionary__kind-tab"
+            :class="{ 'dictionary__kind-tab--active': activeKind === '' }"
+            @click="selectKind('')"
+          >
+            全部
+          </button>
+          <button
+            type="button"
+            class="dictionary__kind-tab"
+            :class="{ 'dictionary__kind-tab--active': activeKind === 'root' }"
+            @click="selectKind('root')"
+          >
+            词根
+          </button>
+          <button
+            type="button"
+            class="dictionary__kind-tab"
+            :class="{ 'dictionary__kind-tab--active': activeKind === 'prefix' }"
+            @click="selectKind('prefix')"
+          >
+            前缀
+          </button>
+          <button
+            type="button"
+            class="dictionary__kind-tab"
+            :class="{ 'dictionary__kind-tab--active': activeKind === 'suffix' }"
+            @click="selectKind('suffix')"
+          >
+            后缀
+          </button>
+        </nav>
+
         <LetterIndex :letters="letters" :active="activeLetter" @select="selectLetter" />
 
         <div v-if="browsableRoots.length" class="dictionary__list">
@@ -147,6 +196,43 @@ function openWord(hit: WordHit): void {
   flex-direction: column;
   gap: 12px;
   margin-top: 8px;
+}
+
+.dictionary__kind-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.dictionary__kind-tab {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  background: transparent;
+  border: 1px solid var(--border);
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.dictionary__kind-tab:hover {
+  background: var(--bg-hover);
+  color: var(--text);
+}
+
+.dictionary__kind-tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.dictionary__kind-tab--active {
+  background: var(--accent);
+  color: #0f2a24;
+  border-color: var(--accent);
+  font-weight: 700;
 }
 
 .dictionary__root-link {

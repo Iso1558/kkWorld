@@ -48,8 +48,34 @@ const bellRoot: Root = {
   words: [makeWord('word_rebel', 'rebel', '反叛')],
 };
 
+// 前缀词根 fixture（用于 getRootsByKind 测试）
+const unRoot: Root = {
+  id: 'root_un',
+  root: 'un',
+  meaning: '无、不、否定',
+  etymology: '',
+  variants: [],
+  kind: 'prefix',
+  words: [makeWord('word_unfair', 'unfair', '不公平的')],
+};
+
+// 后缀词根 fixture
+const graphRoot: Root = {
+  id: 'root_graph',
+  root: 'graph',
+  meaning: '描画、记录',
+  etymology: '',
+  variants: [],
+  kind: 'suffix',
+  words: [makeWord('word_photograph', 'photograph', '照片')],
+};
+
 function makeData(): DictionaryData {
-  return { version: '1.0.0', generatedAt: '', roots: [spectRoot, actRoot, bellRoot] };
+  return {
+    version: '1.0.0',
+    generatedAt: '',
+    roots: [spectRoot, actRoot, bellRoot, unRoot, graphRoot],
+  };
 }
 
 function makeService(data: DictionaryData = makeData()): DictionaryService {
@@ -100,10 +126,22 @@ describe('DictionaryService', () => {
 
   it('字母索引只返回实际存在的字母', () => {
     const service = makeService();
-    expect(service.getLetters()).toEqual(['a', 'b', 's']);
+    expect(service.getLetters()).toEqual(['a', 'b', 'g', 's', 'u']);
     expect(service.getRootsByLetter('a')).toEqual([actRoot]);
     expect(service.getRootsByLetter('S')).toEqual([spectRoot]);
     expect(service.getRootsByLetter('x')).toEqual([]);
+  });
+
+  it('getRootsByKind 按前缀/后缀筛选，缺省 kind 视为 root', () => {
+    const service = makeService();
+    expect(service.getRootsByKind('prefix')).toEqual([unRoot]);
+    expect(service.getRootsByKind('suffix')).toEqual([graphRoot]);
+    // root 类不包含 kind 缺省词根（spect/act/bell 均无 kind 字段），且按归一化稳定有序
+    expect(service.getRootsByKind('root').map((r) => r.id)).toEqual([
+      'root_act_ag',
+      'root_bell',
+      'root_spect',
+    ]);
   });
 
   it('getAllRootsInOrder 按归一化词根稳定有序', () => {
@@ -111,7 +149,9 @@ describe('DictionaryService', () => {
     expect(service.getAllRootsInOrder().map((r) => r.id)).toEqual([
       'root_act_ag',
       'root_bell',
+      'root_graph',
       'root_spect',
+      'root_un',
     ]);
   });
 

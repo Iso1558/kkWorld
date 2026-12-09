@@ -99,6 +99,25 @@ describe('dispatchSearch 分派逻辑', () => {
       expect(result.words).toHaveLength(20);
     }
   });
+
+  it('子串兜底：roots 截断到 20 条', () => {
+    const dict = makeDict();
+    dict.getRootByText.mockReturnValue(undefined);
+    dict.reverseLookup.mockReturnValue(undefined);
+    const manyRoots: Root[] = Array.from({ length: 25 }, (_, i) => ({
+      ...actRoot,
+      id: `root_${i}`,
+      root: `r${i}`,
+    }));
+    dict.searchRoots.mockReturnValue(manyRoots);
+    dict.searchWords.mockReturnValue([]);
+
+    const result = dispatchSearch('r', dict);
+    expect(result.type).toBe('list');
+    if (result.type === 'list') {
+      expect(result.roots).toHaveLength(20);
+    }
+  });
 });
 
 describe('useSearch 300ms 防抖', () => {
