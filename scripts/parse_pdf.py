@@ -40,15 +40,42 @@ FIELD_MAP = {
 FIELD_RE = re.compile(r"【(词根词缀|助记|固定搭配|真题原句|真题|例句|补充注意)】[:：]?\s*")
 
 
+def detect_kind(name_cell):
+    """
+    识别词根的 kind（root / prefix / suffix）。
+
+    仅依据总览区的排版级标注（权威、可靠）：
+    1. 括号标注：（前缀）/（后缀）
+    2. 连字符位置：xxx- 为前缀（prefix），-xxx 为后缀（suffix）
+    不使用释义关键词（「前缀型构词」等字样会误伤词根）。
+
+    返回 'prefix' / 'suffix' / 'root'。
+    """
+    cell = name_cell
+    # 1. 括号标注：（前缀）/（后缀）
+    if "（前缀）" in cell or "(前缀)" in cell:
+        return "prefix"
+    if "（后缀）" in cell or "(后缀)" in cell:
+        return "suffix"
+    # 2. 连字符位置（去掉括号标注后判断首尾连字符）
+    name_only = re.sub(r"[（(](前缀|后缀)[）)]", "", cell).strip()
+    if name_only.startswith("-"):
+        return "suffix"
+    if name_only.endswith("-"):
+        return "prefix"
+    return "root"
+
+
 def extract_root_whitelist(raw_markdown):
     """
-    从总览区提取词根名白名单 + 词根名→释义映射。
+    从总览区提取词根名白名单 + 词根名→释义映射 + 词根名→kind 映射。
     md-plain 中总览区词根行是恒定 4 列表格：| 词根名 | 释义 | 助记 | 星级 |
     ⭐ 是总览区词根行的唯一特征（正文词根行、单词行都不含 ⭐）。
-    返回 (whitelist, meaning_map)。
+    返回 (whitelist, meaning_map, kind_map)。
     """
     whitelist = set()
     meaning_map = {}
+    kind_map = {}
 
     for line in raw_markdown.split("\n"):
         line = line.strip()
@@ -61,6 +88,9 @@ def extract_root_whitelist(raw_markdown):
         name = cells[0].strip()
         meaning = cells[1].strip() if len(cells) > 1 else ""
 
+        # 识别 kind（用原始 name 单元格，含括号/连字符标注）
+        kind = detect_kind(name)
+
         name = name.strip().rstrip("-")
         if not name:
             continue
@@ -71,13 +101,23 @@ def extract_root_whitelist(raw_markdown):
             whitelist.add(pure)
             if meaning and pure.lower() not in meaning_map:
                 meaning_map[pure.lower()] = meaning
-            # 同时记录分段映射：curr/curs -> curr 和 curs 都指向同一释义
+            # 记录 kind 映射（分段也继承同 kind）
+            # 关键：同时记录「带连字符」和「去连字符」两种形态作 key，
+            # 因为正文词根标题的连字符可能被排版吃掉（如总览区 -tent 对应正文 tent）
+            for key_form in {pure.lower(), pure.lower().lstrip("-").rstrip("-")}:
+                if key_form not in kind_map:
+                    kind_map[key_form] = kind
             for seg in pure.lower().split("/"):
                 seg = seg.strip()
-                if len(seg) >= 2 and seg not in meaning_map:
-                    meaning_map[seg] = meaning
+                if len(seg) >= 2:
+                    seg_clean = seg.lstrip("-").rstrip("-")
+                    for key_form in {seg, seg_clean}:
+                        if key_form not in kind_map:
+                            kind_map[key_form] = kind
+                    if seg not in meaning_map:
+                        meaning_map[seg] = meaning
 
-    return whitelist, meaning_map
+    return whitelist, meaning_map, kind_map
 
 
 def parse_markdown(md_path):
@@ -113,8 +153,8 @@ def parse_markdown(md_path):
                 continue
             body_lines.append(ln)
 
-    # 提取词根白名单 + 释义映射
-    whitelist, meaning_map = extract_root_whitelist(raw)
+    # 提取词根白名单 + 释义映射 + kind 映射
+    whitelist, meaning_map, kind_map = extract_root_whitelist(raw)
     wl_lower = {w.lower() for w in whitelist}
     # 白名单分段集合：把 "circ/cyc" 展开为 {circ, cyc}，用于正文标题的分段匹配
     # 处理 "circ/cyc/circum"（正文）vs "circ/cyc"（白名单）这类斜杠组合不完全对齐的情况
@@ -230,12 +270,21 @@ def parse_markdown(md_path):
                             meaning = meaning_map[seg]
                             break
             root_seq += 1
+            # 回填 kind：精确匹配 → 分段匹配，缺省 root
+            kind = kind_map.get(name.lower(), "root")
+            if kind == "root":
+                for seg in name.lower().split("/"):
+                    seg = seg.strip()
+                    if seg in kind_map:
+                        kind = kind_map[seg]
+                        break
             cur_root = {
                 "id": f"root_{name.replace('/', '_')}",
                 "root": name,
                 "meaning": meaning,
                 "etymology": "",
                 "variants": [],
+                "kind": kind,
                 "order": root_seq,
                 "words": [],
             }
@@ -386,28 +435,37 @@ def apply_field(word, field, val):
 def main():
     md_path = sys.argv[1] if len(sys.argv) > 1 else "data/讲义原文提取-mdplain.md"
     out_path = sys.argv[2] if len(sys.argv) > 2 else "data/roots.sample.json"
+    # --full 参数：输出全量词根（否则默认前 30 个样例）
+    full = "--full" in sys.argv
 
     roots, whitelist = parse_markdown(md_path)
 
-    sample = roots[:30]
+    output_roots = roots if full else roots[:30]
     result = {
         "version": "1.0.0",
         "generatedAt": "2026-12-09T00:00:00Z",
         "totalRoots": len(roots),
         "whitelistCount": len(whitelist),
-        "roots": sample,
+        "roots": output_roots,
     }
 
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     Path(out_path).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
 
     total_words = sum(len(r["words"]) for r in roots)
+    # 统计 kind 分布
+    kind_count = {}
+    for r in roots:
+        k = r.get("kind", "root")
+        kind_count[k] = kind_count.get(k, 0) + 1
+
     print(f"词根白名单：{len(whitelist)} 个")
     print(f"解析词根：{len(roots)} 个，单词：{total_words} 个")
-    print(f"样例输出前 {len(sample)} 个词根 -> {out_path}")
+    print(f"kind 分布：{kind_count}")
+    print(f"输出 {'全量' if full else '前 30 个样例'} -> {out_path}")
     print()
-    for i, r in enumerate(sample, 1):
-        print(f"{i:2d}. [{r['root']:14s}] {r['meaning'][:16]:18s} 单词={len(r['words'])}")
+    for i, r in enumerate(output_roots[:30], 1):
+        print(f"{i:2d}. [{r['root']:14s}] {r['meaning'][:16]:18s} kind={r.get('kind','root'):7s} 单词={len(r['words'])}")
 
 
 if __name__ == "__main__":

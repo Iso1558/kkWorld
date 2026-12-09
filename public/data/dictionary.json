@@ -10,6 +10,7 @@
       "meaning": "做、行动、驱动",
       "etymology": "来自拉丁语动词agere,最早的画面就是“放牛羊”,A就想象成牛角,G=C=动起来,ag=“驱使、<br>奔走、活动”act=“做出行为、完成动作”。ag（啊gogogo）",
       "variants": [],
+      "kind": "root",
       "order": 1,
       "words": [
         {
@@ -244,6 +245,7 @@
       "meaning": "尖、锐利",
       "etymology": "几万年前原始人类创造了基础词根ak-，远古先民打猎、劳作时天天接触尖锐物品：石矛尖、<br>木刺、箭头、山石顶端，凡是带“尖头、能扎人”的事物，全都用这个词根概括，这是所有ac/acu/acr/acid<br>同源词根的总根源,ak很尖！",
       "variants": [],
+      "kind": "root",
       "order": 2,
       "words": [
         {
@@ -319,6 +321,7 @@
       "meaning": "空气、航空",
       "etymology": "词根aer/aero源自古希腊语ἀήρ(aēr)，本义就是空气、大气、天空，想象一下空气（air）进<br>入耳朵的感觉，原本只表空气，近代发明飞行器后，衍生出航空、航天相关词汇。",
       "variants": [],
+      "kind": "root",
       "order": 3,
       "words": [
         {
@@ -408,6 +411,7 @@
       "meaning": "其他、改变",
       "etymology": "词根alter来自拉丁语形容词alter，本义：二者中的另一个、其他英语有一个拉丁借词的alterego，<br>字面意思secondI，第二自我，引申为“知己、至交密友”，alternative二者择一，键盘的 Alt就是其缩写。",
       "variants": [],
+      "kind": "root",
       "order": 4,
       "words": [
         {
@@ -466,6 +470,7 @@
       "meaning": "爱",
       "etymology": "词根am=amor=amat，全部源自拉丁语核心动词 amare，本义：tolove爱慕、喜爱、善待，罗马<br>神话里，手持弓箭、催生爱意的小爱神Cupid，正式拉丁名称是Amor，直译就是“爱”，爱慕（am）。",
       "variants": [],
+      "kind": "root",
       "order": 5,
       "words": [
         {
@@ -570,6 +575,7 @@
       "meaning": "走、四处",
       "etymology": "词根amb本义：行走、环绕、四处走动，来自拉丁语动词ambire，古罗马传令官、收税官需要<br>绕着整个城邦、村落来回巡视走访，这种“到处转圈巡查”的动作就叫ambire，拆分：ambi（四周）+ire（走），<br>字面意思：四处走、绕圈走、环游，按步走（ambu）。",
       "variants": [],
+      "kind": "root",
       "order": 6,
       "words": [
         {
@@ -644,6 +650,7 @@
       "meaning": "生命、精神",
       "etymology": "词根anim来自拉丁语名词anima，本义：呼吸、生命气息、灵魂、心神。<br>远古古人观察到人活着就有呼吸，断气即死亡，认为气息=灵魂=生命，由此造出anima，可以夸张记住救<br>人场面“啊啊啊你（ani），没死！”",
       "variants": [],
+      "kind": "root",
       "order": 7,
       "words": [
         {
@@ -746,6 +753,7 @@
       "meaning": "年",
       "etymology": "词根ann、enn源自拉丁语annus，本义就是“一年、年度”，西方司马迁Tacitus塔西陀曾写<br>过一本书，TheAnnals《编年史》，相 当于罗马帝国 的《史记》，一个个门过（ann）",
       "variants": [],
+      "kind": "root",
       "order": 8,
       "words": [
         {
@@ -834,6 +842,7 @@
       "meaning": "人类",
       "etymology": "词根anthrop源自古希腊语anthrōpos，本义：人类、凡人，词根anthrop统一表人，衍生人类<br>学、慈善、厌世、拟人化等词汇。An（安）-在地球安家的人类",
       "variants": [],
+      "kind": "root",
       "order": 9,
       "words": [
         {
@@ -905,6 +914,7 @@
       "meaning": "适应、能力",
       "etymology": "词根apt、ept源自拉丁语动词aptare，本义：贴合、匹配、使合适。<br>拉丁形容词aptus=契合的、刚好对上的、具备资质的。古代木匠、工匠打造器具时，会打磨榫头、卡扣，<br>让两部分严丝合缝扣在一起，这个“贴合、对上”的动作就是aptare，阿婆她（apt），适应力很强。",
       "variants": [],
+      "kind": "root",
       "order": 10,
       "words": [
         {
@@ -993,6 +1003,7 @@
       "meaning": "水",
       "etymology": "词根aqua/aqu来自拉丁语aqua，本义就是水、清水，是古罗马生活里最基础的词汇。原始<br>印欧语底层词根代表流动液体，进入罗马后固定拼写aqua.丹麦乐队Aqua中文翻译“阿夸”，还有一张专辑<br>Aquarius（水瓶座），一条渠有水（aqu）.",
       "variants": [],
+      "kind": "root",
       "order": 11,
       "words": [
         {
@@ -1049,6 +1060,7 @@
       "meaning": "统治、首要、拱形",
       "etymology": "词根arch源自古希腊语arkhos，一层含义是首领、统治者、首要的，另一层含义为拱、拱形<br>；后缀-archy专门表示统治体制。建造石拱门时，最顶端那块拱心石是整座拱门的核心，没有它整个结构会<br>坍塌，这块石 头是拱门里“首要、关键”的构件，因 此借用arch本义“首位”，衍生出拱形含义（r弯曲）",
       "variants": [],
+      "kind": "root",
       "order": 12,
       "words": [
         {
@@ -1137,6 +1149,7 @@
       "meaning": "武器、手臂",
       "etymology": "词根arm源自拉丁语arma/armus。本义：人的手臂；arma由手臂引申而来：古人用手臂握持<br>、挥舞的工具——兵器、防具。远古先民狩猎、作战全依靠手臂：手持长矛、盾牌、刀剑，所有作战装备<br>都靠手臂操控。",
       "variants": [],
+      "kind": "root",
       "order": 13,
       "words": [
         {
@@ -1194,6 +1207,7 @@
       "meaning": "技巧、艺术",
       "etymology": "词根art来自拉丁语名词ars（复数artes），核心本义：手工技艺、专业本领、实操技巧。原<br>始印欧词根意为“拼接、组装、施展手艺”，古罗马人把一切靠后天练习习得的实操能力都叫ars，古罗马<br>时代没有“纯艺术”概念，art最先指代各类工匠手艺：铁匠锻造、织布、雕刻、绘画、建筑、医术、演说<br>，全都属于art.",
       "variants": [],
+      "kind": "root",
       "order": 14,
       "words": [
         {
@@ -1282,6 +1296,7 @@
       "meaning": "听",
       "etymology": "词根aud、audit源自拉丁语动词audire，核心含义：听见、聆听，古罗马官员当众听取账目<br>核对催生audit，同时衍生听众、音频、审计相关词汇。Audi也是汽车品牌奥迪，因为奥迪创始人AugustHorch<br>，Horch在德语意思就是“听！”。",
       "variants": [],
+      "kind": "root",
       "order": 15,
       "words": [
         {
@@ -1370,6 +1385,7 @@
       "meaning": "增加、扩大",
       "etymology": "词根aug、auct来自拉丁语动词augere，本义：增大、扩充、提升、繁荣。底层原始印欧词根<br>含义“壮大、繁衍”，古人用来描述作物丰收、族群壮大、权力扩张，古罗马人生活中处处用augere描述<br>各类“增长壮大”，拉丁语augustus（奥古斯都）由此诞生，意为“被尊崇、权势极大、不断兴盛扩张之人<br>”，罗马君主凯撒的尊号就是Augustus，可以记August（八月丰收）",
       "variants": [],
+      "kind": "root",
       "order": 16,
       "words": [
         {
@@ -1459,6 +1475,7 @@
       "meaning": "挥舞；球",
       "etymology": "bal/ball分两条同源词源，本义均为「挥舞、抛掷、摆动」拉丁本源ballare=跳舞、挥舞肢体、<br>蹦跳摆动古人跳舞时挥舞手脚、来回跳跃摆动，由此衍生词根bal/ball表挥舞、摆动；挥舞摆动→跳舞、<br>狂欢、均衡摆动（天平两边来回晃动）；挥舞抛掷的圆形物体→球，ball球类",
       "variants": [],
+      "kind": "root",
       "order": 17,
       "words": [
         {
@@ -1566,6 +1583,7 @@
       "meaning": "栅栏、长条、阻碍",
       "etymology": "源自拉丁语barra，本义「粗长木杆、栅栏横木」。古罗马村落、庄园、监狱都用粗壮长条木头<br>搭建栅栏（bar），横木拦住出入口，形成两层引申义：实物义：长条、棍棒、栏杆、吧台（长条台面）；<br>抽象义：栅栏隔开通路→阻碍、禁止、隔绝、限制。",
       "variants": [],
+      "kind": "root",
       "order": 18,
       "words": [
         {
@@ -1623,6 +1641,7 @@
       "meaning": "底部、基础",
       "etymology": "",
       "variants": [],
+      "kind": "root",
       "order": 19,
       "words": [
         {
@@ -1728,6 +1747,7 @@
       "meaning": "击打、战斗",
       "etymology": "bat(t)-=beat击打、搏斗源自拉丁语古老动词battuere，本义「挥舞重物敲打、撞击」。远古时<br>代没有铁器，古人狩猎、自卫全靠粗木棒（bat）。两军冲突时，双方挥舞木棍互相击打，这种硬碰硬的对<br>抗就叫battuere，坏人！（bad-bat）打你就打你！",
       "variants": [],
+      "kind": "root",
       "order": 20,
       "words": [
         {
@@ -1865,6 +1885,7 @@
       "meaning": "战争",
       "etymology": "来自拉丁语名词bellum，本义「战争、交战、武力冲突」。古罗马远古传说里，罗马人信奉战<br>神Bellona（贝洛娜），她是战神玛尔斯（Mars）的妻子，专职掌管厮杀、战役、征伐，Bellona的名字直<br>接衍生词根bell，所以bell天然绑定“战争、打斗、对抗”含义，战神夫妇！也可以记bell（铃铛），铃<br>铛一响，拳击比赛开始。",
       "variants": [],
+      "kind": "root",
       "order": 21,
       "words": [
         {
@@ -1938,6 +1959,7 @@
       "meaning": "好、善",
       "etymology": "源自拉丁语bonus（好的、善良的），副词bene含义为 well（很好地、有益地）。古罗马人日<br>常生活、宗教祭祀都高频使用该词根.我本来就是好人（ben）",
       "variants": [],
+      "kind": "root",
       "order": 22,
       "words": [
         {
@@ -2058,6 +2080,7 @@
       "meaning": "二、双",
       "etymology": "bi/bin=two二、双重、两个，源自拉丁语bis（两次、双重）、bini（一对、成双），原始含义<br>就是“两个、成对、双重”,记住B有两个口。",
       "variants": [],
+      "kind": "root",
       "order": 23,
       "words": [
         {
@@ -2163,6 +2186,7 @@
       "meaning": "生命",
       "etymology": "源自古希腊语bios，本义「生命、一生、生存历程」。古希腊哲人最早使用bios区分万<br>物：有呼吸、能繁衍的生灵称作bios，无生命石头、金属则不属于。古罗马吸收希腊词根，衍生拉丁化构<br>词前缀bio-，传入英语固定表示生命、有机体",
       "variants": [],
+      "kind": "root",
       "order": 24,
       "words": [
         {
@@ -2267,6 +2291,7 @@
       "meaning": "捆绑；边界",
       "etymology": "源自古日耳曼语bindan，原始含义「用绳索缠绕、捆紧」。<br>古人狩猎、劳作、关押牲畜都会用藤蔓、绳索捆绑物体；被绳索捆住就会被限制活动范围，由此衍生第二<br>层含义：捆绑形成的限制范围→边界、限度。",
       "variants": [],
+      "kind": "root",
       "order": 25,
       "words": [
         {
@@ -2395,6 +2420,7 @@
       "meaning": "短",
       "etymology": "源自拉丁语brevis，本义「短的、简短、时间短促」。古罗马文书、演说十分看重简洁，衍生<br>出动词breviare，意为“缩短、精简文字”。",
       "variants": [],
+      "kind": "root",
       "order": 26,
       "words": [
         {
@@ -2470,6 +2496,7 @@
       "meaning": "野兽、粗野",
       "etymology": "源自拉丁语brutus，本义野兽、无理性的走兽。<br>古罗马人认为野兽只有本能、没有理智与共情，因此用brut衍生两层含义：<br>本义：野兽、兽类；抽象引申：像野兽一样残暴、粗鄙、缺乏文明、无情冷酷",
       "variants": [],
+      "kind": "root",
       "order": 27,
       "words": [
         {
@@ -2542,6 +2569,7 @@
       "meaning": "降落、发生",
       "etymology": "词根来自拉丁语动词cadere，本义坠落、下落。古人观察自然：果实落地、灾祸从天而降，两<br>件事同步落下即为巧合。cid是cad过去分词变形，cas 来自名词casus，指代“降临的事件”，衍生case、<br>accident等词，全部指代事物自然、突然降临。",
       "variants": [],
+      "kind": "root",
       "order": 28,
       "words": [
         {
@@ -2632,6 +2660,7 @@
       "meaning": "石头；计算",
       "etymology": "拉丁语calculus指小石子。古代没有纸笔，古人交易、计数全部用鹅卵石摆放计算，石<br>头同时是石灰、钙质矿物原料，因此calc兼具“石头”“计算”双重含义。",
       "variants": [],
+      "kind": "root",
       "order": 29,
       "words": [
         {
@@ -2705,6 +2734,7 @@
       "meaning": "旷野、营地",
       "etymology": "拉丁语campus，指开阔野外空地。古罗马军队野外安营扎寨、野外练兵都用camp；后来<br>校园开阔场地、大型户外活动场地全部衍生自此词根。",
       "variants": [],
+      "kind": "root",
       "order": 30,
       "words": [
         {
@@ -2778,6 +2808,7 @@
       "meaning": "白色、发光",
       "etymology": "拉丁语candere，本义发光、泛白。古罗马参选公职的候选人会身穿洁白长袍以示坦荡，<br>蜡烛燃烧发光，均来自本词根。",
       "variants": [],
+      "kind": "root",
       "order": 31,
       "words": [
         {
@@ -2851,6 +2882,7 @@
       "meaning": "歌唱、言说",
       "etymology": "拉丁语cantare，放声歌唱、吟诵。古代祭祀、祷告反复吟唱经文，口音、口号都由“反<br>复发声”衍生而来。",
       "variants": [],
+      "kind": "root",
       "order": 32,
       "words": [
         {
@@ -2925,6 +2957,7 @@
       "meaning": "拿、抓、容纳",
       "etymology": "词根源自古拉丁语动词capere，核心本义伸手抓取、握持、收纳。古罗马日常处处用到这个动<br>作：抓捕战俘用capere，收下物品、接纳观点也是capere，容器盛装物体引申出“容纳”。因拉丁语变位、<br>法语传入英语发生拼写分化：cept是被动分词词干变体，cip/cipe为简写形式，cup 是古法语改造拼写；注<br>意本词根表“抓取”，和后文 capit/cap 表“头部”仅拼写相同，词源完全无关，考研极易混淆。",
       "variants": [],
+      "kind": "root",
       "order": 33,
       "words": [
         {
@@ -3011,6 +3044,7 @@
       "meaning": "头；首领；夺取",
       "etymology": "拉丁语caput = head（人头），是本字根源头。古罗马文化里，头代表生命、首领、源<br>头；古代打仗“取人头”引申出「捕获、夺取」含义。",
       "variants": [],
+      "kind": "root",
       "order": 34,
       "words": [
         {
@@ -3070,6 +3104,7 @@
       "meaning": "车、搬运",
       "etymology": "拉丁语carrus，古代两轮马车，引申“用车搬运、运载”；char是法语传入变体，charge、<br>carry全部同源。",
       "variants": [],
+      "kind": "root",
       "order": 35,
       "words": [
         {
@@ -3144,6 +3179,7 @@
       "meaning": "纸片、图表",
       "etymology": "希腊词charta，莎草纸、薄纸片，传入拉丁语形成card/chart，纸张制成卡片、地图、<br>图表。",
       "variants": [],
+      "kind": "root",
       "order": 36,
       "words": [
         {
@@ -3218,6 +3254,7 @@
       "meaning": "肉",
       "etymology": "拉丁语caro（属格carnis），肉体、鲜肉。古罗马斋戒前放纵吃肉的狂欢节衍生carnival，<br>食肉动物、肉质花瓣康乃馨均来自此根。",
       "variants": [],
+      "kind": "root",
       "order": 37,
       "words": [
         {
@@ -3289,6 +3326,7 @@
       "meaning": "投掷、铸造",
       "etymology": "古英语castan，用力抛出、倾倒熔液铸模。向外广播声音、提前抛出预判观点，全部引申<br>自“投掷”本义。",
       "variants": [],
+      "kind": "root",
       "order": 38,
       "words": [
         {
@@ -3377,6 +3415,7 @@
       "meaning": "空洞、洞穴",
       "etymology": "拉丁语cavus，中空、凹陷。天然山洞、人体腔体、向外挖出空洞全部使用该词根。",
       "variants": [],
+      "kind": "root",
       "order": 39,
       "words": [
         {
@@ -3466,6 +3505,7 @@
       "meaning": "挑剔、找茬",
       "etymology": "拉丁语cavillari，本义刻意挑出瑕疵、刻意找茬争辩。词根cavil核心含义抓细小过错<br>放大指责，多用于书面正式语境，考研低频但阅读观点辨析偶现。",
       "variants": [],
+      "kind": "root",
       "order": 40,
       "words": [
         {
@@ -3540,6 +3580,7 @@
       "meaning": "行走、退让",
       "etymology": "拉丁语cedere，向前行走、向后退让。ceed/cess 是分词拼写变体；前进、超越、退让、<br>通行全部由行走本义引申，考研超高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 41,
       "words": [
         {
@@ -3628,6 +3669,7 @@
       "meaning": "百",
       "etymology": "拉丁语centum，数字一百，衍生百分、世纪、百分度量单位。",
       "variants": [],
+      "kind": "root",
       "order": 42,
       "words": [
         {
@@ -3698,6 +3740,7 @@
       "meaning": "中心",
       "etymology": "希腊kentron，圆心、中心点，拉丁语化为cent r，所有“集中、偏离中心”词汇同源。",
       "variants": [],
+      "kind": "root",
       "order": 43,
       "words": [
         {
@@ -3771,6 +3814,7 @@
       "meaning": "确定，确信",
       "etymology": "拉丁语certus = sure（确定无疑的），原始含义“经过分辨、核实而确凿无疑”。动<br>词cernere本义“筛选、分辨、甄别”，把事物分辨清楚之后，就得到certus “确定的”。",
       "variants": [],
+      "kind": "root",
       "order": 44,
       "words": [
         {
@@ -3862,6 +3906,7 @@
       "meaning": "时间",
       "etymology": "希腊chronos，时间之神，词根专指时间，衍生长期、同步、年代表相关词汇。",
       "variants": [],
+      "kind": "root",
       "order": 45,
       "words": [
         {
@@ -3950,6 +3995,7 @@
       "meaning": "切割、斩杀",
       "etymology": "拉丁语动词caedere，本义用刀具切割、斩杀，分词词干cis、cid传入英语。古人用刀<br>分割物品、裁决选择、杀戮生命均使用该词根；和上一组表“落下”的cid拼写一致，词源完全分开，是<br>考研最大混淆点。",
       "variants": [],
+      "kind": "root",
       "order": 46,
       "words": [
         {
@@ -4039,6 +4085,7 @@
       "meaning": "呼唤、激起",
       "etymology": "拉丁语citare，呼喊、唤起情绪。召唤文字引用、唤起兴奋、反复背诵朗读，均来自此根。",
       "variants": [],
+      "kind": "root",
       "order": 47,
       "words": [
         {
@@ -4126,6 +4173,7 @@
       "meaning": "公民、市民",
       "etymology": "词根源自拉丁语civis，本义城邦居民、城市公民。古罗马以城邦（civitas）为社会基<br>本单位，拥有合法城邦身份的人称作civis，区别于奴隶、外邦人；衍生名词 civitas代指城邦、公民<br>社会。传入法语、英语后固定词根civ，所有带civ词汇均围绕“城市、公民、民间世俗”展开，考<br>研高频区分 civil/criminal。",
       "variants": [],
+      "kind": "root",
       "order": 48,
       "words": [
         {
@@ -4201,6 +4249,7 @@
       "meaning": "环、圆圈；环绕、循环",
       "etymology": "词根基础为拉丁语circus圆环、环形场地，古罗马竞技场为环形建筑得名circus；前<br>缀circum -表“环绕四周”，cyc为希腊同源变体，侧重循环往复。地理、天文、生物类阅读高频。",
       "variants": [],
+      "kind": "root",
       "order": 49,
       "words": [
         {
@@ -4259,6 +4308,7 @@
       "meaning": "呼喊、宣称",
       "etymology": "拉丁语clamare，大声呼喊、公开宣告。大声索要权利、对外宣布观点、高声呐喊全部同<br>源。",
       "variants": [],
+      "kind": "root",
       "order": 50,
       "words": [
         {
@@ -4331,6 +4381,7 @@
       "meaning": "清晰、明亮",
       "etymology": "拉丁语clarus，光亮、清楚。把模糊事物讲明白、擦亮观点，全部由“明亮清晰”引申。",
       "variants": [],
+      "kind": "root",
       "order": 51,
       "words": [
         {
@@ -4404,6 +4455,7 @@
       "meaning": "关闭",
       "etymology": "拉丁语claudere，关闭、封锁，clos/clus/claus 均为变位变体。关入内部、隔绝在外、<br>收尾总结，全部源自关闭本义。",
       "variants": [],
+      "kind": "root",
       "order": 52,
       "words": [
         {
@@ -4492,6 +4544,7 @@
       "meaning": "知晓、认知",
       "etymology": "拉丁语cognoscere，认识、知晓。再次认出、大脑认知思考，全部来自本词根。",
       "variants": [],
+      "kind": "root",
       "order": 53,
       "words": [
         {
@@ -4581,6 +4634,7 @@
       "meaning": "耕种、培育",
       "etymology": "拉丁语colere，耕耘土地、滋养培养。耕种农田、培育心智、开垦定居，全部同源。",
       "variants": [],
+      "kind": "root",
       "order": 54,
       "words": [
         {
@@ -4622,6 +4676,7 @@
       "meaning": "心脏、核心",
       "etymology": "拉丁语cor（属格cordis），心脏；古人认为心是情绪、思想、事物核心。同心一致、记<br>在心底、发自内心的勇气均衍生自此根。",
       "variants": [],
+      "kind": "root",
       "order": 55,
       "words": [
         {
@@ -4695,6 +4750,7 @@
       "meaning": "身体；团体、法人实体",
       "etymology": "词根来自拉丁语corpus，本义人的躯体、肉身。古罗马引申两层核心含义：一是肉身躯<br>体；二是“一群人组成的整体”，把集体比作完整躯体。英语分化变体corp/corpor。",
       "variants": [],
+      "kind": "root",
       "order": 56,
       "words": [
         {
@@ -4769,6 +4825,7 @@
       "meaning": "宇宙",
       "etymology": "希腊kosmos，有序宇宙、天地万物，词根指代宏观宇宙世界。",
       "variants": [],
+      "kind": "root",
       "order": 57,
       "words": [
         {
@@ -4857,6 +4914,7 @@
       "meaning": "计数",
       "etymology": "拉丁语computare，清点数字、核算账目，简化为 count，衍生会计、折扣（少算）相关<br>词汇。",
       "variants": [],
+      "kind": "root",
       "order": 58,
       "words": [
         {
@@ -4930,6 +4988,7 @@
       "meaning": "遮盖",
       "etymology": "拉丁语cooperire，遮蔽、掩盖物体表面；掀开遮盖物即发现，重新遮盖引申恢复原状。",
       "variants": [],
+      "kind": "root",
       "order": 59,
       "words": [
         {
@@ -4956,6 +5015,7 @@
       "meaning": "生长",
       "etymology": "拉丁语crescere，生长、壮大；cre/cret是变位变体。新生创造、数量增长、月牙慢慢<br>涨大，均由生长本义引申。",
       "variants": [],
+      "kind": "root",
       "order": 60,
       "words": [
         {
@@ -5045,6 +5105,7 @@
       "meaning": "相信、信任",
       "etymology": "词根源自拉丁语动词credere，核心动作“内心相信、信赖他人/事物”。古罗马借贷、<br>公证场景高频使用：借贷立据为credere（相信对方会偿还），由此衍生信用、凭证相关词汇。拼写固定<br>无变体，完形高频辨析credible/incredible/credential。",
       "variants": [],
+      "kind": "root",
       "order": 61,
       "words": [
         {
@@ -5120,6 +5181,7 @@
       "meaning": "判断、分辨",
       "etymology": "希腊krinein，分辨、裁决、筛选。分辨好坏形成评判标准，事物到关键转折点为危机，<br>全部同源。",
       "variants": [],
+      "kind": "root",
       "order": 62,
       "words": [
         {
@@ -5209,6 +5271,7 @@
       "meaning": "十字、交叉",
       "etymology": "拉丁语crux，十字形交叉物；古罗马十字架刑罚衍生相关词汇，引申交叉、核心关键点。",
       "variants": [],
+      "kind": "root",
       "order": 63,
       "words": [
         {
@@ -5297,6 +5360,7 @@
       "meaning": "躺、平卧",
       "etymology": "拉丁语动词cumbere，本义平卧、躺倒在地。古人观察生物孵卵时趴卧、人疲惫倒地屈服、<br>方块物体平放，全部用该词根描述。cub是基础词干，cumb 多出现于词尾；物体平整平放衍生cube立方<br>体，彻底躺倒认输即succumb，趴在卵上孵化就是incubate。",
       "variants": [],
+      "kind": "root",
       "order": 64,
       "words": [
         {
@@ -5371,6 +5435,7 @@
       "meaning": "欲望",
       "etymology": "拉丁语Cupido，古罗马爱神丘比特之名，词根本义强烈渴望、情欲。神话中丘比特射出金<br>箭唤醒爱慕与渴求，因此词根统一指代内心的欲望、渴求，衍生抽象名词cupidity，多用于书面贬义“贪<br>念”。",
       "variants": [],
+      "kind": "root",
       "order": 65,
       "words": [
         {
@@ -5460,6 +5525,7 @@
       "meaning": "照料、留心",
       "etymology": "拉丁语cura，操心、看护照看。细心照料、担忧挂念、专业医治全部源自“上心看护”本<br>义，care是古英语简化形式。",
       "variants": [],
+      "kind": "root",
       "order": 66,
       "words": [
         {
@@ -5498,6 +5564,7 @@
       "meaning": "流、跑",
       "etymology": "拉丁语currere = to run（奔跑），本义奔跑、疾驰；引申义流淌、发生、进行。",
       "variants": [],
+      "kind": "root",
       "order": 67,
       "words": [
         {
@@ -5573,6 +5640,7 @@
       "meaning": "击打、震动",
       "etymology": "源自古拉丁语quatere，用力敲击、猛烈晃动，过去分词词干cussus简化为词根cuss。<br>古人讨论问题时反复敲击辩论、重物撞击震动、医学叩诊敲击身体都使用该词根；重点区分：口语单词cuss<br>（咒骂）缩写自curse，仅拼写巧合，和本词根词源完全无关，极易混淆。",
       "variants": [],
+      "kind": "root",
       "order": 68,
       "words": [
         {
@@ -5646,6 +5714,7 @@
       "meaning": "压制、损伤",
       "etymology": "拉丁语domare驯服压制，简写变体 dam。强行压制事物造成破损即damage损害；完全<br>压制、严厉批判condemn谴责。",
       "variants": [],
+      "kind": "root",
       "order": 69,
       "words": [
         {
@@ -5738,6 +5807,7 @@
       "meaning": "压制、损伤",
       "etymology": "",
       "variants": [],
+      "kind": "root",
       "order": 70,
       "words": [
         {
@@ -5830,6 +5900,7 @@
       "meaning": "稠密",
       "etymology": "拉丁语densus厚重、密集。古人形容人群拥挤、液体浓稠、粒子紧密排列都用dens；<br>压缩浓缩condense、密度density全部源自“紧密堆积”本义。",
       "variants": [],
+      "kind": "root",
       "order": 71,
       "words": [
         {
@@ -5906,6 +5977,7 @@
       "meaning": "说、宣告",
       "etymology": "词根源自拉丁语动词dicere，核心动作“开口陈述、当众宣告”。古罗马没有印刷媒介，<br>政令、判决全靠传令官dictor高声宣读，公开表达观点、立下誓言、反驳他人全部使用该词根衍生词汇；<br>dict为动词被动分词固定词干，dic是简写变体，二者完全同源。",
       "variants": [],
+      "kind": "root",
       "order": 72,
       "words": [
         {
@@ -5984,6 +6056,7 @@
       "meaning": "手指；数字",
       "etymology": "拉丁语名词digitus，本义“手指、脚趾”。古罗马人习惯用手指计数，一根手指就代<br>表一个计数单位，由此延伸出“数字”这层含义。古人用手指比划数目，所以词根digit既指代身体<br>的手指脚趾，又引申为计数用的阿拉伯数字。",
       "variants": [],
+      "kind": "root",
       "order": 73,
       "words": [
         {
@@ -6074,6 +6147,7 @@
       "meaning": "尊贵、值得",
       "etymology": "拉丁语形容词dignus，本义“配得上、体面高贵”。古罗马等级制度森严，贵族、公职<br>人员拥有dignitas（尊严），普通人不配拥有体面地位；凡事物具备价值、人拥有尊严、行为得体，均<br>由dign衍生，反义词加否定前缀in-表示“失体面、愤怒”。",
       "variants": [],
+      "kind": "root",
       "order": 74,
       "words": [
         {
@@ -6149,6 +6223,7 @@
       "meaning": "分割",
       "etymology": "拉丁语dividere拆分，拆解为dis分开+vid看，本义“分开审视、切割分离”；divid<br>为动词词干，divis为名词变形。整体事物切割成小块，无法再分割的个体即individual个人。",
       "variants": [],
+      "kind": "root",
       "order": 75,
       "words": [
         {
@@ -6225,6 +6300,7 @@
       "meaning": "教导、证明",
       "etymology": "拉丁语docere，核心动作授课、举证佐证。古代欧洲只有教士、学者掌握知识，负责docere<br>传授学问；doct是doc的分词变体，doctor字面含义“授课之人”，古代学者兼医者，因此衍生医生、博<br>士两层含义；document本义“用来佐证观点的书面材料”。",
       "variants": [],
+      "kind": "root",
       "order": 76,
       "words": [
         {
@@ -6285,6 +6361,7 @@
       "meaning": "悲伤、痛苦",
       "etymology": "拉丁语两套同源词汇domus（房屋）、dominus（主人、统治者）。古罗马贵族的房屋即是私人领地，领地内主人拥有绝对统治权；延伸出两层语义：一是房屋、居所；二是掌控、统治一片领域，衍生domain领地、dominate支配，dormitory 睡觉的房屋即宿舍。",
       "variants": [],
+      "kind": "root",
       "order": 77,
       "words": [
         {
@@ -6459,6 +6536,7 @@
       "meaning": "给予",
       "etymology": "拉丁语donare赠送、分发财物，dot、dow是古法语传入英语的拼写变体。古人婚嫁时女<br>方家庭dowry嫁妆（赠予新娘财物）、公众donat e捐赠物资、原谅pardon字面“完全给予宽恕”，全部<br>由“送出、交付”本义延伸。",
       "variants": [],
+      "kind": "root",
       "order": 78,
       "words": [
         {
@@ -6553,6 +6631,7 @@
       "meaning": "睡眠",
       "etymology": "拉丁语dormire睡觉，dorm是固定词根。古罗马学生集体住宿睡觉的房屋dormitory，生<br>物休眠dormant全部围绕“入睡、休眠”本义。",
       "variants": [],
+      "kind": "root",
       "order": 79,
       "words": [
         {
@@ -6645,6 +6724,7 @@
       "meaning": "拖拽",
       "etymology": "本土古英语词根draw，原始动作手拉、拖拽；拉出文字草稿draft，向后拉回withdraw<br>撤回，拉后腿drawback缺陷。",
       "variants": [],
+      "kind": "root",
       "order": 80,
       "words": [
         {
@@ -6706,6 +6786,7 @@
       "meaning": "二、双重、怀疑",
       "etymology": "拉丁语duo数字“二”，衍生两套变体：doub/dub。古人心中同时存在两种想法、两种判<br>断，心存矛盾即dubitare怀疑；double双重、duplicate两份副本均源自“二”核心义。",
       "variants": [],
+      "kind": "root",
       "order": 81,
       "words": [
         {
@@ -6801,6 +6882,7 @@
       "meaning": "引导",
       "etymology": "拉丁语ducere带领、牵引，duct为名词词干，duce动词词干。向前引导 produce生产，<br>向后牵引reduce减少，向下推导deduce推理，共同引导conduct指挥、行为。",
       "variants": [],
+      "kind": "root",
       "order": 82,
       "words": [
         {
@@ -6894,6 +6976,7 @@
       "meaning": "持续；坚硬",
       "etymology": "拉丁语durus坚硬、durare长久维持。古人形容金属质地坚硬、时间长久延续均用该词根；<br>物品耐用durable、时间持续duration，忍受endure 字面“硬扛、长久坚持”。",
       "variants": [],
+      "kind": "root",
       "order": 83,
       "words": [
         {
@@ -6971,6 +7054,7 @@
       "meaning": "力量、动力",
       "etymology": "希腊词根dynamis力量、能量。古希腊哲学认为万物依靠内在动力运转；dynamic充满<br>活力，dynasty掌权势力形成王朝，dynamite炸药是爆发性力量。",
       "variants": [],
+      "kind": "root",
       "order": 84,
       "words": [
         {
@@ -7063,6 +7147,7 @@
       "meaning": "向外、去除、加强（ex-同化变体）",
       "etymology": "本系列全部是拉丁前缀ex（向外、出去）的发音同化变形。古罗马拉丁语发音规则中，ex<br>遇到不同开头辅音会改写拼写方便朗读：b/d/g/l/m/n/r/v前简化为e-；f前改为ef-；c/k前改为ec-；<br>s前改为es-。三层核心语义：1.向外、露出；2. 剥离、去除；3.加强动词语气，强化动作力度。",
       "variants": [],
+      "kind": "prefix",
       "order": 85,
       "words": [
         {
@@ -7291,6 +7376,7 @@
       "meaning": "生态、环境",
       "etymology": "源自希腊名词oikos，本义“房屋、居所”。古人认为动植物生存的自然环境如同生物的<br>房屋家园，衍生eco-表生物栖息环境，近代环保学科普及后成为高频词缀，全部和自然、环保、物种相关。",
       "variants": [],
+      "kind": "prefix",
       "order": 86,
       "words": [
         {
@@ -7368,6 +7454,7 @@
       "meaning": "吃、吞食",
       "etymology": "拉丁语edere进食，ed为基础词干，es为变体。古人描述进食、吞噬消耗事物统一使用<br>本词根，四六级/考研科普阅读专用前缀。",
       "variants": [],
+      "kind": "root",
       "order": 87,
       "words": [
         {
@@ -7443,6 +7530,7 @@
       "meaning": "自我、私心",
       "etymology": "拉丁语代词ego，直译“我”，词根专门指代自我本位、利己心态，多数词汇带有贬义，<br>描述人过度看重自身利益、以自我为中心，心理学、议论文批判人性话题高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 88,
       "words": [
         {
@@ -7520,6 +7608,7 @@
       "meaning": "举起、提升",
       "etymology": "拉丁语elevare，拆分e-(向外)+lev(轻)，向外抬起物体使其变轻盈，词根elev统一表<br>抬高、提升地位、拔高思想。",
       "variants": [],
+      "kind": "root",
       "order": 89,
       "words": [
         {
@@ -7564,6 +7653,7 @@
       "meaning": "电（琥珀）",
       "etymology": "希腊名词electron，本义琥珀。古希腊人发现摩擦琥珀会产生吸附细小物体的静电，因此<br>用electr代指“电”；衍生全部电气、电子相关词汇，计算机、新能源阅读必考词根。",
       "variants": [],
+      "kind": "root",
       "order": 90,
       "words": [
         {
@@ -7641,6 +7731,7 @@
       "meaning": "拿、获得",
       "etymology": "源自拉丁语动词emere，本义购买、换取、拿取；衍生出变体empt、ampl。<br>emere侧重“花钱换取、拿下某物”，empt为其过去分词词根；ampl引申为大量获取、扩充，语<br>义统一围绕“拿、取得”。常见衍生逻辑：全部拿下即为example范例；拿空、耗尽为 exempt免除；<br>大量拿取放大即为 amplify 扩大。",
       "variants": [],
+      "kind": "root",
       "order": 91,
       "words": [
         {
@@ -7719,6 +7810,7 @@
       "meaning": "进入、使…、包裹",
       "etymology": "源自拉丁前缀in-，传入古法语改写为en-，发生同化规则：b/m/p开头词根前改为em-。<br>核心功能两类：1.加名词、形容词，使之变为动词，表“使变成某种状态”；2.表向内、包裹、装入，<br>把事物收纳进内部。",
       "variants": [],
+      "kind": "prefix",
       "order": 92,
       "words": [
         {
@@ -7846,6 +7938,7 @@
       "meaning": "内部、体内",
       "etymology": "希腊前缀endon，本义“在事物内部、身体内里”，仅用于生物、医学、化学专业词汇，<br>四六级、考研科普阅读高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 93,
       "words": [
         {
@@ -7921,6 +8014,7 @@
       "meaning": "在…之上、旁边、附加",
       "etymology": "希腊前缀epi，原始含义“在物体表面、临近一旁、附带添加”；遇到元音简化为ep-，<br>多用于医学、文学、地理、生物专业词汇，考研科普、人文阅读高频前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 94,
       "words": [
         {
@@ -7980,6 +8074,7 @@
       "meaning": "相等、均衡",
       "etymology": "拉丁语形容词aequus，本义均等、平衡。古罗马分配土地、财物追求equ公平均分，衍生<br>全部表“相等、对等、均衡”词汇；equi-是equ完整变体，多用于复合词前缀。",
       "variants": [],
+      "kind": "root",
       "order": 95,
       "words": [
         {
@@ -8059,6 +8154,7 @@
       "meaning": "工作、能量",
       "etymology": "希腊名词ergon，本义劳作、做功。古人观察世间万物依靠内在动力ergon，衍生energy<br>能量（内在做功之力），生物、物理、社科通用词根。",
       "variants": [],
+      "kind": "root",
       "order": 96,
       "words": [
         {
@@ -8136,6 +8232,7 @@
       "meaning": "漫游；犯错",
       "etymology": "拉丁语动词errare，原始动作漫无目的四处游荡。古人认为人一旦偏离正道四处游荡，就<br>会走入歧途、犯下错误，因此词根同时绑定两层含义：漫游、偏离正轨→犯错。",
       "variants": [],
+      "kind": "root",
       "order": 97,
       "words": [
         {
@@ -8180,6 +8277,7 @@
       "meaning": "存在、本质",
       "etymology": "拉丁语esse，核心含义“客观存在”，英语系动词be同词源。事物与生俱来的固有存在<br>属性即为essence本质，衍生全部描述存在、核心本性词汇。",
       "variants": [],
+      "kind": "root",
       "order": 98,
       "words": [
         {
@@ -8257,6 +8355,7 @@
       "meaning": "感知、审美",
       "etymology": "希腊aisthesis感官感知，词根esthe表感官感受、审美判断，衍生美学、审美相关学术<br>词汇，文学、艺术阅读高频。",
       "variants": [],
+      "kind": "root",
       "order": 99,
       "words": [
         {
@@ -8333,6 +8432,7 @@
       "meaning": "美好、优良（褒义）",
       "etymology": "希腊前缀eu，固定表正向含义“好、顺利、优美”，反义词为dys-不良。所有eu-词汇自<br>带积极色彩，多用于文学、心理、医学、修辞学术词汇。",
       "variants": [],
+      "kind": "prefix",
       "order": 100,
       "words": [
         {
@@ -8407,6 +8507,7 @@
       "meaning": "本源、词源",
       "etymology": "希腊etymon，单词真实原始本义。古代语言学者追溯文字诞生源头、原始含义，衍生<br>etymology词源学，语言学小众词根，仅阅读学术文章出现。",
       "variants": [],
+      "kind": "root",
       "order": 101,
       "words": [
         {
@@ -8479,6 +8580,7 @@
       "meaning": "躲避、规避",
       "etymology": "拉丁语evitare，拆分e-(向外)+vitare避开，本义彻底远离灾祸、风险，词根evit表主<br>动躲开、规避。",
       "variants": [],
+      "kind": "root",
       "order": 102,
       "words": [
         {
@@ -8572,6 +8674,7 @@
       "meaning": "滚动、进化演变",
       "etymology": "拉丁语evolvere，e向外+volvere滚动，本义向外舒展、逐步滚动展开。生命、社会、事<br>物随时间逐步舒展滚动，引申演化、进化。",
       "variants": [],
+      "kind": "root",
       "order": 103,
       "words": [
         {
@@ -8664,6 +8767,7 @@
       "meaning": "言说、传闻、名声",
       "etymology": "词根源自拉丁语fari“开口说话”，古代无印刷文字，信息全靠口头传播。fable是口头讲述<br>的寓言；fame是众人反复议论形成的名声；infant=in(不)+fant（不会说话），指代婴儿；confess完全<br>坦白诉说，全部围绕“口头讲述、传闻”衍生，文学、人性话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 104,
       "words": [
         {
@@ -8741,6 +8845,7 @@
       "meaning": "做、制造、完成、使…化",
       "etymology": "核心拉丁词根facere，古罗马社会万能动词，本义“动手劳作、制作、完成事务”。古罗马工<br>匠造器物、官吏处理政务、商人生产商品全部使用该词根变形：fact是过去分词 factus“已经做完的事（事<br>实）”；ef/af/in等前缀搭配变体fect/fic；后缀-fy是fic简写，专门表“使某物转化成某种状态”，考研构<br>词量最大词根，写作、阅读每年必考。",
       "variants": [],
+      "kind": "root",
       "order": 105,
       "words": [
         {
@@ -8818,6 +8923,7 @@
       "meaning": "携带、承受、产出、带来",
       "etymology": "拉丁词根ferre，本义“用手/肩膀搬运、承载”。古罗马商队长途运送货物用fer；土地承载作<br>物衍生fertile；内心承受苦难suffer；把信息带回来refer；两地转运transfer；由线索带出结论 infer，阅读<br>推理题核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 106,
       "words": [
         {
@@ -8845,6 +8951,7 @@
       "meaning": "沸腾、热烈、狂热",
       "etymology": "拉丁语fervere，液体沸腾滚烫为本义。",
       "variants": [],
+      "kind": "root",
       "order": 107,
       "words": [
         {
@@ -8918,6 +9025,7 @@
       "meaning": "女性、雌性",
       "etymology": "拉丁语femina，成年女子为本义，区分雌雄生物专用词根；female女性；feminine女性柔美气<br>质；feminism女权主义，社会人文阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 108,
       "words": [
         {
@@ -9010,6 +9118,7 @@
       "meaning": "防护、抵挡",
       "etymology": "拉丁语fendere，抵御、阻挡攻击为本义，衍生defend防御、offend冒犯（抵挡推开→<br>冲撞冒犯），人际、法律话题词根。",
       "variants": [],
+      "kind": "root",
       "order": 109,
       "words": [
         {
@@ -9085,6 +9194,7 @@
       "meaning": "纤维、细丝（fibro 简写变体）",
       "etymology": "fibr是fibro-词根简写拆分形式，单独作字根用于生物专业词汇，特指人体蛋白纤维，考研医学<br>科普小众独立字根。",
       "variants": [],
+      "kind": "root",
       "order": 110,
       "words": [
         {
@@ -9142,6 +9252,7 @@
       "meaning": "信任、信念、忠诚",
       "etymology": "拉丁语fides，本义信任、信义、信念。古罗马社会契约、誓言都建立在fides信义之上；前<br>缀改变词义：con‑充分相信；de‑背离信任；dif‑剥离、缺少信任。心理学、社会议论文高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 111,
       "words": [
         {
@@ -9216,6 +9327,7 @@
       "meaning": "细丝；子女、后代",
       "etymology": "拉丁语双义词根，filum=细线；filius=子女。古人认为人体血脉如同连绵丝线代代相连，血<br>脉细丝fil指代后代；纺织细丝filament；子女孝顺 filial，传统文化、生物科普词根。",
       "variants": [],
+      "kind": "root",
       "order": 112,
       "words": [
         {
@@ -9275,6 +9387,7 @@
       "meaning": "末尾、界限、完成、限定",
       "etymology": "拉丁语finis，土地边界、终点为本义。古罗马划分土地会立fin标记边界；final抵达终点；define<br>划定边界下定义；infinite无边界无限；confine划定范围限制，议论文、逻辑定义类高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 113,
       "words": [
         {
@@ -9350,6 +9463,7 @@
       "meaning": "弯曲、转向、折返",
       "etymology": "拉丁语flectere，本义“弯折、扭转物体”。古人观察枝条、光线、思绪都会发生折返弯曲，衍<br>生两套变体flex/flect；flex侧重物体物理弯折，flect侧重光线、思绪折返反思，物理、心理类阅读词根。",
       "variants": [],
+      "kind": "root",
       "order": 114,
       "words": [
         {
@@ -9425,6 +9539,7 @@
       "meaning": "打击、冲突",
       "etymology": "拉丁语fligere，用力击打、碰撞为本义；双方互相击打、对抗引申冲突，社会矛盾、辩<br>论类阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 115,
       "words": [
         {
@@ -9518,6 +9633,7 @@
       "meaning": "流动、流淌、传播、波动",
       "etymology": "拉丁语fluere，液体流淌为本义。古人观察水流、人群、风气、金钱都会像液体一样流动；influenza<br>（流感）是大范围流传的疫病；fluctuate数值来回流动起伏；influence风气流入渗透人心，经济、健康、<br>社会话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 116,
       "words": [
         {
@@ -9589,6 +9705,7 @@
       "meaning": "形状、塑造、形态",
       "etymology": "拉丁语forma，本义模具、外形。古罗马工匠依靠模具浇筑、塑造器物。前缀改变形态含义：<br>trans‑跨越→彻底改换形态；per‑充分、完整→完整塑造落地；re‑再次→重新塑造即改革；uni‑单一→形态<br>一致。社会变革、科技类考研高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 117,
       "words": [
         {
@@ -9666,6 +9783,7 @@
       "meaning": "力量、坚固、强化",
       "etymology": "拉丁语fortis，本义强壮的、强有力的。古罗马把坚固的防御工事称作fortis，由此衍生fort<br>（坚固）、forc变体。前缀搭配衍生强迫、加固、堡垒等词，法律、社会、人文话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 118,
       "words": [
         {
@@ -9743,6 +9861,7 @@
       "meaning": "打碎、断裂、脆弱",
       "etymology": "拉丁语frangere，本义用工具、石块击碎物体。物品容易打碎即为fragile；物体碎裂之后产生<br>fragment碎片；骨头、岩层发生断裂用fracture；光线穿过介质被“打碎折返” 就是refract折射。科普、<br>心理类考研阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 119,
       "words": [
         {
@@ -9803,6 +9922,7 @@
       "meaning": "寒冷、低温、冷冻",
       "etymology": "拉丁语frigus，本义严寒、低温。古罗马人用frigor指代寒冬、酷冷；衍生出表示寒冷、制<br>冷的系列词汇，既可以描述天气低温，也可引申为人态度冷漠；科普生活类阅读词根。",
       "variants": [],
+      "kind": "root",
       "order": 120,
       "words": [
         {
@@ -9846,6 +9966,7 @@
       "meaning": "正面、前方、直面",
       "etymology": "拉丁语frons，本义额头、物体正面。额头是人脸部最靠前的部位；国土的最前方就是frontier<br>边境；双方走到正面相对就是confront直面、对峙。职场、历史、议论文高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 121,
       "words": [
         {
@@ -9906,6 +10027,7 @@
       "meaning": "逃离、躲避、消散",
       "etymology": "拉丁语fugere，本义逃跑躲避危险。古代战乱、灾害中百姓逃离故土，衍生refuge避难所、refugee<br>难民；centrifugal远离中心飞离，全部围绕“躲开、逃走”，国际社会、心理类阅读词根。",
       "variants": [],
+      "kind": "root",
       "order": 122,
       "words": [
         {
@@ -9977,6 +10099,7 @@
       "meaning": "资金、储备；熔化（双义）",
       "etymology": "拉丁语fundus，本义土地基底、底层根基。一层含义：作为根基的储备财富，引申资金、<br>基金；另一层和fus（熔化、倾倒）同源，指熔液倾倒至底部。经济、社会、议论文高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 123,
       "words": [
         {
@@ -10038,6 +10161,7 @@
       "meaning": "倾倒、熔化、灌注、融合",
       "etymology": "拉丁语fundere，古人冶金时倾倒熔融金属为本义。多种熔液倒在一起fusion融合；多种思绪倒<br>在一起confuse混淆；向内心灌注思想infuse；拒绝refuse把熔液往回倒推开，文化、心理、工业类词根。",
       "variants": [],
+      "kind": "root",
       "order": 124,
       "words": [
         {
@@ -10112,6 +10236,7 @@
       "meaning": "纤维、细丝",
       "etymology": "fibro-源自拉丁语fibra，本义“细线、丝状织物”。古罗马纺织业发达，古人观察到肌肉、植<br>物内部都是细密丝状结构，便用fibra指代所有细丝组织，衍生生物医学前缀fibro-，专门描述结缔组织、<br>植物纤维，考研生物、饮食科普阅读专属前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 125,
       "words": [
         {
@@ -10168,6 +10293,7 @@
       "meaning": "荧光、氟、流动发光",
       "etymology": "fluor词根来自拉丁语fluor“流动矿石萤石”。中世纪欧洲矿工发现摩擦/加热萤石会产生吸附<br>细小物体的柔和静电亮光，矿石质地柔软易流动，因此用fluor代指电、荧光、氟元素，物理、环保科普<br>阅读词汇。",
       "variants": [],
+      "kind": "prefix",
       "order": 126,
       "words": [
         {
@@ -10224,6 +10350,7 @@
       "meaning": "禁止、舍弃、彻底损毁（负面）",
       "etymology": "for-源自古日耳曼语否定前缀，自带三层负面语义，仅搭配古英语原生单词，不能随意造<br>新词。古代西方部落律法依靠for表约束：一是 forbid（下令阻拦）禁止行为；二是forsake 彻底舍弃亲友、<br>理想；三是forgo完全放弃利益、forgive彻底放下怨恨。词根自带“阻断、清空”负面色彩，道德、人性<br>批判类阅读高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 127,
       "words": [
         {
@@ -10299,6 +10426,7 @@
       "meaning": "在前、预先（时间 / 空间）",
       "etymology": "拉丁语facere简写-ficare简化为-fy，附加在名词、形容词后构成使役动词，表“使某物转化为<br>对应状态”，考研词形转换、写作高级动词核心后缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 128,
       "words": [
         {
@@ -10537,6 +10665,7 @@
       "meaning": "生育、产生、种族、种类",
       "etymology": "拉丁语gignere，本义生育、产出、使诞生。衍生多重含义：生育繁衍→种族；产出万物<br>→产生；同族同源→种类。大量派生词横跨生物、社会、科技话题，考研阅读、写作高频核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 129,
       "words": [
         {
@@ -10614,6 +10743,7 @@
       "meaning": "携带、运送、孕育、行为",
       "etymology": "拉丁语gerere、gestare搬运、承载、执行行为；suggest把想法带过去提议；gesture携带情<br>绪的肢体动作；digest分拆携带消化，心理、职场、生理阅读词根。",
       "variants": [],
+      "kind": "root",
       "order": 130,
       "words": [
         {
@@ -10675,6 +10805,7 @@
       "meaning": "球体、全球",
       "etymology": "拉丁语globus圆球，古人观察日月星球为球体，衍生地球、全球相关词汇，全球化、经济<br>类作文必考词根。",
       "variants": [],
+      "kind": "root",
       "order": 131,
       "words": [
         {
@@ -10734,6 +10865,7 @@
       "meaning": "舌头、语言、注解",
       "etymology": "希腊语glossa，本义舌头。古人认为舌头是言语表达的载体，由此引申语言、文字释义注<br>解；glot/gloss为同源变体，语言学、文学类阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 132,
       "words": [
         {
@@ -10808,6 +10940,7 @@
       "meaning": "知晓、认知、分辨",
       "etymology": "希腊语gignōskein、拉丁语cognoscere，本义知晓、分辨、识别。re‑再次 +认知即recognize<br>认出；否定前缀i‑不去知晓就是ignore忽视；cognition 表示人的认知思维。心理学、逻辑、教育类考研<br>阅读核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 133,
       "words": [
         {
@@ -10852,6 +10985,7 @@
       "meaning": "行走、步伐、等级、进步",
       "etymology": "拉丁语gradior行走、迈步，古人以“迈步”划分层级：grade（一步一级年级）、graduate<br>（走完学业全部步骤毕业）、progress（向前行走进步）、aggressive（向前猛冲激进），阅读推理题核心<br>词根。",
       "variants": [],
+      "kind": "root",
       "order": 134,
       "words": [
         {
@@ -10928,6 +11062,7 @@
       "meaning": "颗粒、谷物、细小粒子",
       "etymology": "拉丁语granum，本义谷物籽粒。农田产出的谷粒是细小坚硬的颗粒，由此衍生一批表示<br>谷物、细小微粒的词汇；农业、饮食、材料科普类考研阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 135,
       "words": [
         {
@@ -10972,6 +11107,7 @@
       "meaning": "喜悦、感激、恩惠",
       "etymology": "拉丁语gratus，本义感到愉悦、蒙受恩惠。古人得到他人馈赠与帮助，内心生出喜悦与谢<br>意；前缀con‑表示共同，大家一同喜悦即为祝贺。人际情感、感恩主题写作高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 136,
       "words": [
         {
@@ -11032,6 +11168,7 @@
       "meaning": "重、沉重、重力、严肃",
       "etymology": "拉丁语gravis，本义沉重的。古人观察重物下坠，由此衍生两层含义：物理层面的重量、<br>重力；抽象层面事态沉重、神情严肃。grave坟墓引申为承载死亡的沉重之地；物理、心理、社会类考研<br>阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 137,
       "words": [
         {
@@ -11092,6 +11229,7 @@
       "meaning": "群体、聚集、集合",
       "etymology": "拉丁语grex（属格gregis），本义兽群、群体。古人用来描述牛羊成群，由此衍生出“聚<br>集、归为群体”的词义；加前缀se‑表示从群体中分出去，con‑表示汇聚到同一群体。社会、群体心理类<br>考研阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 138,
       "words": [
         {
@@ -11151,6 +11289,7 @@
       "meaning": "管控、统治、管理",
       "etymology": "拉丁语gubernare本义掌舵、操控船只。古代舵手掌控航向，类比管理者掌控城邦与公共<br>事务；进入法语演变为govern。政治、社会政策类考研阅读核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 139,
       "words": [
         {
@@ -11195,6 +11334,7 @@
       "meaning": "乳汁、银河",
       "etymology": "",
       "variants": [],
+      "kind": "prefix",
       "order": 140,
       "words": [
         {
@@ -11252,6 +11392,7 @@
       "meaning": "婚姻、婚配",
       "etymology": "希腊词根gámos，本义婚礼、两性结合，古人认为婚配是生命繁衍基础，多用于社会人文、伦<br>理类阅读词汇。",
       "variants": [],
+      "kind": "prefix",
       "order": 141,
       "words": [
         {
@@ -11311,6 +11452,7 @@
       "meaning": "胃、腹部",
       "etymology": "希腊gaster肚子、胃部，古代医学以肠胃消化为人体核心机能，衍生消化、胃病、美食相<br>关词汇，四六级/考研科普阅读专用前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 142,
       "words": [
         {
@@ -11370,6 +11512,7 @@
       "meaning": "地球、土地、大地",
       "etymology": "前缀源自希腊大地女神Gaia盖亚，古希腊人认为大地是万物母体，所有山川、土壤、地<br>表事物都归geo指代。古罗马地理学者用geo搭配graph（书写）创造geography“书写大地的学问=地理”；<br>衍生地质、地热、地缘类专业词汇，考研科普、环境、人文阅读高频前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 143,
       "words": [
         {
@@ -11447,6 +11590,7 @@
       "meaning": "老年、衰老",
       "etymology": "希腊geron老人，古罗马医学专门区分青壮年与老年机体，衍生老年医学、衰老相关词汇，<br>健康、社会老龄化话题必考词根。",
       "variants": [],
+      "kind": "prefix",
       "order": 144,
       "words": [
         {
@@ -11505,6 +11649,7 @@
       "meaning": "十亿、巨型（10⁹）",
       "etymology": "源自希腊语gigas“巨人”，近代计量学引入表示十亿量级；电脑存储、物理计量、科技<br>类词汇专用，图表、科技阅读高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 145,
       "words": [
         {
@@ -11564,6 +11709,7 @@
       "meaning": "冰川、冰冻",
       "etymology": "拉丁语glacies冰块、冰川，地理学科描述冰河地貌专用前缀，环境、地理科普阅读词汇。",
       "variants": [],
+      "kind": "prefix",
       "order": 146,
       "words": [
         {
@@ -11606,6 +11752,7 @@
       "meaning": "宏大、隔代、重大",
       "etymology": "拉丁语grandis，本义宏大、盛大。衍生两层核心语义：①规模、气势宏大重大；②辈分<br>上“隔一代”，用来指代祖父母辈。生活、人文、文化类考研高频前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 147,
       "words": [
         {
@@ -11649,6 +11796,7 @@
       "meaning": "旋转、环绕",
       "etymology": "希腊语gonia，本义角。‑gon作为后缀，表示“有……个角的图形”，多用于几何多边<br>形词汇；数学、科普类考研阅读专用词根。",
       "variants": [],
+      "kind": "prefix",
       "order": 148,
       "words": [
         {
@@ -11754,6 +11902,7 @@
       "meaning": "书写、记录、图文、刻度",
       "etymology": "希腊gramma书写符号，侧重“静态写好的文字、图表、记录”，区别graph动态描画；telegram<br>远程书写电报，program提前写好程序，考研图表、科技、语言类高频后缀/词根。",
       "variants": [],
+      "kind": "suffix",
       "order": 149,
       "words": [
         {
@@ -11831,6 +11980,7 @@
       "meaning": "描画、记录、图像、绘图术",
       "etymology": "希腊gonia生育、起源，专门描述宇宙、物种、生命诞生演化过程，天文、生物、人文科<br>普后缀，考研新题型、科普阅读偶考。",
       "variants": [],
+      "kind": "suffix",
       "order": 150,
       "words": [
         {
@@ -11987,6 +12137,7 @@
       "meaning": "持有、拥有、居住、抑制",
       "etymology": "该大家族词根全部源自拉丁语核心动词habere，原始动作「手持、占有、停留居住」，衍<br>生四类变形：1.habit名词词干，长期持有行为=习惯；停留某地=居住；2.hib/hibit动词变形，搭配前缀改<br>变语义：ex向外拿出、in向内锁住、pro提前阻拦。是考研最高频词根之一，完形、翻译、写作每年必考，<br>搭配固定介词是核心考点。",
       "variants": [],
+      "kind": "root",
       "order": 151,
       "words": [
         {
@@ -12076,6 +12227,7 @@
       "meaning": "运气、偶然",
       "etymology": "源自古英语原生词根hap，原始含义偶然发生的机遇、运气，分好坏两种运气：happy好<br>运，mishap坏运气；happen偶然出现。基础简单词根，但衍生全是考研写作、完形核心基础词，固定搭<br>配happen to do为翻译高频考点。",
       "variants": [],
+      "kind": "root",
       "order": 152,
       "words": [
         {
@@ -12131,6 +12283,7 @@
       "meaning": "完整、健全、治愈",
       "etymology": "词根源自古英语同源词汇hāl，原始本义「完好无缺损、完整一体」。古人认知逻辑：伤<br>口破损→不再完整；愈合修复后身体重回完整状态，因此heal引申“治愈”；holy本义“完整无瑕、神圣<br>无瑕疵”，healthy指身体完整无病痛。考研健康、心理、人文治愈类话题高频，写作替换cure、recover<br>提升文采。",
       "variants": [],
+      "kind": "root",
       "order": 153,
       "words": [
         {
@@ -12206,6 +12359,7 @@
       "meaning": "血液",
       "etymology": "词根源自古希腊haima，本义血液，是医学科普阅读专属词根，考研仅在健康、生理类文<br>章出现，属于认知类必背词，全部贴合考研阅读例句选材，搭配医学病症、人体器官词汇。",
       "variants": [],
+      "kind": "root",
       "order": 155,
       "words": [
         {
@@ -12279,6 +12433,7 @@
       "meaning": "粘附；her = 继承、血缘",
       "etymology": "双义同源词根，第一层语义粘附源自拉丁语haerere，本义紧紧粘在一起；第二层继承源自<br>拉丁语hereditas，血脉代代相连、紧密绑定。粘附义衍生逻辑连贯、坚守原则；继承义用于遗传、家族财<br>产、文化传承，考研阅读心理、文化、法律话题高频。",
       "variants": [],
+      "kind": "root",
       "order": 156,
       "words": [
         {
@@ -12337,6 +12492,7 @@
       "meaning": "高处、神圣、等级",
       "etymology": "希腊词根hieros，本义崇高、神圣、居于高位。古代教会高位神职人员、社会分层体系均<br>用该词根，hierarchy字面“高位者统治的层级”，考研职场管理、历史人文阅读高频。",
       "variants": [],
+      "kind": "root",
       "order": 157,
       "words": [
         {
@@ -12426,6 +12582,7 @@
       "meaning": "组织；历史记录",
       "etymology": "双义同源词根，希腊histos本义动植物纤维组织；衍生history，字面“时间层层组织、记<br>录下来的过往”，生物科普、人文历史阅读双场景通用，考研两类话题均会考察。",
       "variants": [],
+      "kind": "root",
       "order": 158,
       "words": [
         {
@@ -12481,6 +12638,7 @@
       "meaning": "发抖、惊骇、恐惧",
       "etymology": "拉丁语horrere，原始动作人体因极度恐惧毛发竖起、全身发抖。凡是使人惊悚、恐惧发抖<br>的事物均由该词根衍生，考研议论文描述负面现象、人物情绪高频形容词。",
       "variants": [],
+      "kind": "root",
       "order": 159,
       "words": [
         {
@@ -12553,6 +12711,7 @@
       "meaning": "泥土；人类、谦卑",
       "etymology": "拉丁语humus代表泥土，西方古老传说人类由泥土塑造而来，因此hum同时拥有两层含<br>义：泥土衍生潮湿humidity；泥土低微引申谦卑humble；泥土造物衍生human人类。考研人文、环境、品<br>德类作文高频。",
       "variants": [],
+      "kind": "root",
       "order": 160,
       "words": [
         {
@@ -12641,6 +12800,7 @@
       "meaning": "水",
       "etymology": "词根源自希腊语hydor，本义水，古希腊化学家、医师用它描述所有含水、脱水、流体相<br>关事物。衍生环保能源、饮食健康、化工类考研高频词，环保话题作文每年大量使用，分为含水、去水、<br>水力三大类词汇。",
       "variants": [],
+      "kind": "root",
       "order": 161,
       "words": [
         {
@@ -12730,6 +12890,7 @@
       "meaning": "子宫；引申歇斯底里情绪",
       "etymology": "希腊hystera本义子宫，古希腊医学认为女性情绪失控与子宫相关，衍生hysterical形容情<br>绪崩溃失控，考研心理、社会类阅读高频形容词。",
       "variants": [],
+      "kind": "root",
       "order": 162,
       "words": [
         {
@@ -12820,6 +12981,7 @@
       "meaning": "百，百量级（计量专用前缀）",
       "etymology": "源自希腊hekaton，数字一百，属于度量衡专用前缀，图表作文、经济数据、农业土地类<br>阅读必考，描述面积、重量、功率单位，全部为图表核心考研词汇。",
       "variants": [],
+      "kind": "prefix",
       "order": 163,
       "words": [
         {
@@ -12860,6 +13022,7 @@
       "meaning": "heli = 太阳；helic = 螺旋、旋转",
       "etymology": "古英语本土名词后缀，依附在人、抽象名词后，两大固定用法：1.附人名词，表人生阶段、<br>身份；2.附抽象名词，表某种特质、可能性。考研完形词形转换、写作名词替换高频，全部为基础高频考<br>研词。",
       "variants": [],
+      "kind": "prefix",
       "order": 164,
       "words": [
         {
@@ -13188,6 +13351,7 @@
       "meaning": "相同、同一；身份",
       "etymology": "拉丁语idem同一、相同，ident为名词固定变形。古人用来区分个体身份、判断事物是否同一，<br>衍生身份、识别、等同类词汇，考研法律、社科、科技隐私话题高频。",
       "variants": [],
+      "kind": "root",
       "order": 165,
       "words": [
         {
@@ -13264,6 +13428,7 @@
       "meaning": "火；点燃",
       "etymology": "拉丁语ignis火焰、火种，古罗马人用火取暖、祭祀、锻造金属，所有和点火、火焰、燃烧相<br>关词汇均由ign衍生。考研科普、环保、化学阅读小众但高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 166,
       "words": [
         {
@@ -13355,6 +13520,7 @@
       "meaning": "形象、模仿、复刻",
       "etymology": "拉丁语imago画像、影像，衍生两大变形：imag 表形象画面；imit表模仿复刻，古人临摹画<br>像、模仿行为均使用该词根。考研艺术、教育、科技图像话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 167,
       "words": [
         {
@@ -13413,6 +13579,7 @@
       "meaning": "否定；向内、进入（同化变体：l前il-，r前ir-，b/m/p前im-）",
       "etymology": "源自希腊拉丁形容词后缀，-ic可作形容词、表学科名词；-ical纯形容词后缀，部分单词两种形<br>式并存但词义有细微区分。考研阅读大量学科、描述类词汇变形考点。",
       "variants": [],
+      "kind": "prefix",
       "order": 168,
       "words": [
         {
@@ -13592,6 +13759,7 @@
       "meaning": "岛屿；隔离",
       "etymology": "拉丁语insula岛屿，字面含义“四面被水隔开的陆地”，引申语义“隔绝、隔离”。岛屿本身<br>就是和大陆隔绝的区域，衍生绝缘、隔离、孤岛类词汇，环保、科技、心理阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 169,
       "words": [
         {
@@ -13650,6 +13818,7 @@
       "meaning": "在…之间、相互、彼此",
       "etymology": "inter-源自拉丁语介词inter，本义“两者中间、彼此交互”。古罗马商人、学者用来描述两地、<br>两人、两群体之间的往来，衍生国际、人际、互动类词汇。考研经济、文化、教育话题高频，图表作文描<br>述地区对比、交流专用前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 170,
       "words": [
         {
@@ -13724,6 +13893,7 @@
       "meaning": "内部、在内（反义inter-相互之间）",
       "etymology": "intro-来自拉丁语intro，本义“向内部、带入其中”，侧重“主动引进、向内引导”，区别in-<br>单纯进入。多用于介绍、引进新技术、引入观点类词汇，写作替换introduce相关高级表达。",
       "variants": [],
+      "kind": "prefix",
       "order": 171,
       "words": [
         {
@@ -13826,6 +13996,7 @@
       "meaning": "同等、相同、均等",
       "etymology": "iso-源自希腊语isos，意为“相等、同一规格”，多用于数学、生物、化学、社科科普阅读，描<br>述同等尺寸、同质物质、同等人群，考研科普文章高频前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 172,
       "words": [
         {
@@ -13901,6 +14072,7 @@
       "meaning": "行走、前进",
       "etymology": "it源自动拉丁语动词ire，核心含义“行走、向前行进”，衍生it 基础代词（一路走来的事物），<br>搭配各类前缀构成大量考研高频动词。前缀改变行走方向：ex向外走、in向内走、trans穿越行走，完形、<br>翻译必考词根。",
       "variants": [],
+      "kind": "root",
       "order": 173,
       "words": [
         {
@@ -13975,6 +14147,7 @@
       "meaning": "投掷、抛出、投射",
       "etymology": "ject源自拉丁语动词jacere，原始本义「用力向外抛掷、投射物体」。古罗马士兵作战会<br>投掷标枪（jaculum），日常人们抛洒谷物、投射阴影、抛出观点都用该词根衍生词汇；搭配不同前缀改变<br>抛掷方向：向内投射inject、向外抛出eject、向前投射project、向下丢弃reject，是考研阅读、写作最高频<br>J词根，经济、医疗、观点类文章反复出现。",
       "variants": [],
+      "kind": "root",
       "order": 174,
       "words": [
         {
@@ -14033,6 +14206,7 @@
       "meaning": "一日、每日",
       "etymology": "journ源自拉丁语dies（天），古法语变形jour，本义“单独的一天”。中世纪商人每日<br>记录收支、旅行者记录每日行程、报刊每日发行，全部衍生journ系列词汇；考研阅读媒体、时间管理、<br>职场话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 176,
       "words": [
         {
@@ -14091,6 +14265,7 @@
       "meaning": "法律、公正、裁决",
       "etymology": "整套词根源自拉丁语ius（法律、公理、正当权利）、iudicare（审判、裁决）、jurare（宣<br>誓作证）。古罗马法庭审判、公民宣誓守法、界定是非公正均使用该词根体系，分化出评判、法律、权利、<br>正义、司法五大语义分支；考研法律、社会公平、职场道德、议论文价值类话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 177,
       "words": [
         {
@@ -14165,6 +14340,7 @@
       "meaning": "靠近、毗邻、并列",
       "etymology": "juxta-源自拉丁语iuxta，本义“紧挨着、并排放置”。古罗马工匠摆放石料、学者对比并<br>列文本时使用该前缀，多用于学术、地理、建筑类书面词汇，考研阅读科普、社科对比类文章认知高频前<br>缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 178,
       "words": [
         {
@@ -14219,6 +14395,7 @@
       "meaning": "年轻、青年",
       "etymology": "源自拉丁语jacere（坐落、放置），-jacent表“坐落于一旁、紧邻”，仅构成形容词，考<br>研社科对比阅读认知词汇。",
       "variants": [],
+      "kind": "root",
       "order": 179,
       "words": [
         {
@@ -14359,6 +14536,7 @@
       "meaning": "亲属、种族、同类",
       "etymology": "-kin古英语表小称后缀，依附名词后，表示“小型、年幼、微小的同类事物”，多出现于<br>书面、文学类词汇，考研阅读低频但易识别。",
       "variants": [],
+      "kind": "root",
       "order": 180,
       "words": [
         {
@@ -14476,6 +14654,7 @@
       "meaning": "千（计量通用前缀，数字图表作文核心）",
       "etymology": "kilo-源自希腊语chilioi，本义数字一千。古希腊商人、丈量者用该前缀标记千倍计量单位，<br>后国际统一作为度量衡标准前缀，搭配重量、长度、功率、字节单位；考研图表、经济数据、科技类文章<br>必考，描述规模、数值增长专用。",
       "variants": [],
+      "kind": "prefix",
       "order": 181,
       "words": [
         {
@@ -14531,6 +14710,7 @@
       "meaning": "偷窃、盗取",
       "etymology": "klept源自希腊语kleptein，本义偷偷窃取财物。古希腊法庭文书用该词根描述盗窃类罪行，<br>衍生心理、法律类词汇；考研法律、社会犯罪类阅读认知词根，词汇书面正式。",
       "variants": [],
+      "kind": "root",
       "order": 182,
       "words": [
         {
@@ -14582,6 +14762,7 @@
       "meaning": "知晓、识别、了解",
       "etymology": "knos/know同源古英语词根，核心含义“看清、分辨、明白事物本质”。古人分辨万物、<br>知晓道理、认清真相均使用该词根；衍生认知、知识、未知等考研高频词，教育、心理话题写作核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 183,
       "words": [
         {
@@ -14657,6 +14838,7 @@
       "meaning": "隐藏、隐秘（希腊科普词根）",
       "etymology": "krypt源自希腊语kryptos，本义隐藏、藏匿不外露。古代祭司藏匿秘典、生物体内隐蔽组<br>织、加密信息均用该词根；考研科技、生物、信息安全阅读专用词根。",
       "variants": [],
+      "kind": "root",
       "order": 184,
       "words": [
         {
@@ -14714,6 +14896,7 @@
       "meaning": "工作",
       "etymology": "拉丁语labor本义辛苦劳作、出力干活。衍生五大核心词：labor劳动、elaborate精心打磨、<br>collaborate共同劳作合作、laborious费力的、laborer 劳动者。经济、职场类阅读核心词根，写作高频。",
       "variants": [],
+      "kind": "root",
       "order": 185,
       "words": [
         {
@@ -14756,6 +14939,7 @@
       "meaning": "滑、溜",
       "etymology": "源自拉丁语lapsus，本义滑落、溜走。引申三层语义：物体滑落坍塌、时光悄悄溜走、状态滑<br>落失效。衍生核心词lapse流逝/失效、elapse（e向外+ laps）时光溜走、collapse（col共同+ laps）<br>全部滑塌倒塌。考研完形、阅读高频逻辑词，常搭配时间、制度、记忆相关话题。",
       "variants": [],
+      "kind": "root",
       "order": 186,
       "words": [
         {
@@ -14832,6 +15016,7 @@
       "meaning": "带来、搬",
       "etymology": "拉丁语latum，本义搬运、带来；独立演化成词根 lat。trans跨+ lat翻译；re 回+ lat 关联；<br>con共同+ lat汇集；super在上+ lat优越；dif 分开+ lat扩散。词义统一为 “搬运、带出”，翻译、<br>阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 187,
       "words": [
         {
@@ -14906,6 +15091,7 @@
       "meaning": "洗",
       "etymology": "拉丁语lavare，本义用水冲洗、清洗。衍生五词：lavatory盥洗室、laundry洗衣物、lavish冲<br>刷般挥霍、lavage冲洗灌洗、lave 冲刷清洗。词根全部围绕“水洗冲刷”延伸词义，生活、社科阅读常<br>见。",
       "variants": [],
+      "kind": "root",
       "order": 188,
       "words": [
         {
@@ -14980,6 +15166,7 @@
       "meaning": "放松",
       "etymology": "同源拉丁语动词legere，三层原始本义：1.采摘、收集果实；2.无印刷时代当众宣读律法、文<br>稿；3.筛选、择优挑选。搭配不同前缀改变动作方向，是考研最高频L词根，教育、选举、环保话题必考。",
       "variants": [],
+      "kind": "root",
       "order": 189,
       "words": [
         {
@@ -15114,6 +15301,7 @@
       "meaning": "法律、法规",
       "etymology": "拉丁语名词lex/legis，法律、成文法令。古罗马法官judge依靠leg律法审判，衍生合法、立法、<br>遗产相关词汇，法律、社会公平议论文核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 190,
       "words": [
         {
@@ -15204,6 +15392,7 @@
       "meaning": "白色、无色",
       "etymology": "leuk/leuco源自古希腊形容词leukos，本义洁白、发白。古希腊医师观察人体血液、细胞<br>病变时，用该前缀命名发白的病变组织；后世延伸至化学无色液体、植物白色细胞器。考研仅在健康、生<br>物科普阅读出现，属于识别类词根。",
       "variants": [],
+      "kind": "prefix",
       "order": 191,
       "words": [
         {
@@ -15258,6 +15447,7 @@
       "meaning": "举起、抬高；轻、减轻",
       "etymology": "拉丁语动词levare，双重核心含义：1.向上抬起；2.重量变轻、压力减轻。经济、心理、社会<br>类阅读必考。",
       "variants": [],
+      "kind": "prefix",
       "order": 192,
       "words": [
         {
@@ -15316,6 +15506,7 @@
       "meaning": "自由、释放",
       "etymology": "拉丁语liber，本义摆脱束缚、不受禁锢。古罗马奴隶解放、思想挣脱枷锁均用该词根，衍生解<br>放、自由、图书馆（自由阅览书籍之地），人文写作高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 193,
       "words": [
         {
@@ -15372,6 +15563,7 @@
       "meaning": "自由、书籍",
       "etymology": "liber两层同源含义：1.自由、摆脱束缚；2.古拉丁语libr，书本（自由阅览文字），衍生解放、<br>自由、图书馆系列词汇。",
       "variants": [],
+      "kind": "prefix",
       "order": 194,
       "words": [
         {
@@ -15424,6 +15616,7 @@
       "meaning": "界限、线条、限度",
       "etymology": "拉丁语limus边界、linea线条，远古人类用线条划分土地边界，衍生两层语义：实体线条、<br>抽象限度底线，图表作文描述数据上限、议论文谈资源限制高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 195,
       "words": [
         {
@@ -15481,6 +15674,7 @@
       "meaning": "门槛、临界边界",
       "etymology": "拉丁语limen，房屋门槛，引申两种抽象含义：事物过渡临界点、意识边界。心理学、社科、<br>实验类文章高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 196,
       "words": [
         {
@@ -15535,6 +15729,7 @@
       "meaning": "文字、文学、读写",
       "etymology": "拉丁语littera，字母、书写文字。古罗马文人依靠文字创作文学作品，衍生识字、文学、文献<br>类词汇，教育、文化写作核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 197,
       "words": [
         {
@@ -15593,6 +15788,7 @@
       "meaning": "岩石、矿石",
       "etymology": "lith源自希腊名词lithos，石头。古代地质学者划分岩层、考古学家研究石器、工匠石刻工艺<br>均使用该词根，考研地理、考古、工业科普高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 198,
       "words": [
         {
@@ -15631,6 +15827,7 @@
       "meaning": "地点、安放、定位",
       "etymology": "拉丁语locus，固定场所、区域。古人安置物品、划定产业选址、定位坐标均使用loc词根，城<br>市发展、地理、经济类阅读必考。",
       "variants": [],
+      "kind": "root",
       "order": 199,
       "words": [
         {
@@ -15687,6 +15884,7 @@
       "meaning": "话语、标识、统筹",
       "etymology": "源自希腊logos（道理、言说），拆分两层含义：1.具象标识符号；2.统筹规划、逻辑论述，商<br>业、议论文高频前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 200,
       "words": [
         {
@@ -15742,6 +15940,7 @@
       "meaning": "言说、学科理论",
       "etymology": "希腊logos，两层核心义：1.口头言说、对话；2.系统研究某领域的理论学科，考研学术、议论<br>文、科普阅读最高频词根。",
       "variants": [],
+      "kind": "prefix",
       "order": 201,
       "words": [
         {
@@ -15796,6 +15995,7 @@
       "meaning": "长久、延长",
       "etymology": "古英语原生词根long，空间长、时间长久，衍生动词“拉长、延长”；抽象引申内心长久期盼<br>=渴望，图表作文描述时长、发展趋势高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 202,
       "words": [
         {
@@ -15851,6 +16051,7 @@
       "meaning": "光、照亮、领悟",
       "etymology": "同第五组前缀词源，词根本体侧重动词、抽象名词，表照亮、内心领悟，与前缀luc-/lumin-合<br>并记忆，重复核心考研词不再冗余罗列，新增lucid拓展：",
       "variants": [],
+      "kind": "root",
       "order": 203,
       "words": [
         {
@@ -15902,6 +16103,7 @@
       "meaning": "嬉戏、欺骗、幻象",
       "etymology": "古英语变形后缀两大用法：1.绝大多数形容词后加-ly构成副词；2.少量名词后加-ly构成形容词<br>（friendly、lovely），完形词形转换必考核心后缀。",
       "variants": [],
+      "kind": "root",
       "order": 204,
       "words": [
         {
@@ -16143,6 +16345,7 @@
       "meaning": "大、宏大、极致",
       "etymology": "三者同源拉丁语magnus巨大；maj是比较级更大；max是最高级最大、极致。描述规模<br>宏大、权力巨大、数值最大值，经济、人文、图表作文必考词根。",
       "variants": [],
+      "kind": "root",
       "order": 205,
       "words": [
         {
@@ -16185,6 +16388,7 @@
       "meaning": "手、手工",
       "etymology": "拉丁语manus手，古人依靠双手劳作制造物品，衍生手工、管理（亲手掌控）、操作类<br>词汇，职场、工业、教育话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 206,
       "words": [
         {
@@ -16227,6 +16431,7 @@
       "meaning": "命令、委托",
       "etymology": "源自拉丁语mandare，由manus（手）+ dare（交付）组合而成，字面含义“亲手交付、<br>托付”，一层语义延伸为正式下达指令、命令；另一层引申为托付修缮、修正（mend变体）。古罗马官<br>员将文书亲手递交下属传达政令，民众托付工匠修补器物，分化出“下达命令”与“修缮弥补”两大<br>语义，法律、职场、社会议论文高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 207,
       "words": [
         {
@@ -16269,6 +16474,7 @@
       "meaning": "命令、委托",
       "etymology": "",
       "variants": [],
+      "kind": "root",
       "order": 208,
       "words": [
         {
@@ -16295,6 +16501,7 @@
       "meaning": "海洋",
       "etymology": "拉丁语mare大海，所有和海洋、航海、海产品相关词汇均由此衍生，环保、海洋生态、<br>外贸阅读专用词根。",
       "variants": [],
+      "kind": "root",
       "order": 209,
       "words": [
         {
@@ -16350,6 +16557,7 @@
       "meaning": "做记号、边界",
       "etymology": "源自拉丁语marcus，本义刻痕、印记。古代人们在石头、树木、地界上刻下mark作为<br>标识，一方面用来区分物品、记录信息，另一方面用来划分土地边界；衍生标记、分数、地标、市场等多<br>义词汇，考研图表、教育、城市社科阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 210,
       "words": [
         {
@@ -16425,6 +16633,7 @@
       "meaning": "母亲、母体",
       "etymology": "源自拉丁语mater，本义母亲，衍生出母体、母系、原生基底等含义。古罗马社会以母代<br>指孕育万物的本源，该词根延伸出母亲、母体材料、母校、母国相关词汇，教育、生物、人文社科类考研<br>阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 211,
       "words": [
         {
@@ -16482,6 +16691,7 @@
       "meaning": "中间、中等、媒介、治疗",
       "etymology": "整套词根源自拉丁语medius，核心本义为“中间、居中”。古人认为居于中间的事物兼<br>具调和、缓冲作用，由此分化两条语义脉络：一是表位置、程度居中（中间、中等、媒介）；二是引申调<br>和身体失衡，衍生“医治、疗养”含义。古罗马学者用该词根描述中间地带、折中方案与治病调理，是<br>考研社科图表、医疗健康、传媒话题超高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 212,
       "words": [
         {
@@ -16556,6 +16766,7 @@
       "meaning": "黑色、深色",
       "etymology": "词根melan源自希腊语melas（黑色），古希腊传统医学认为人体四种体液中，黑色胆汁<br>过量会使人情绪低沉忧郁，由此衍生“黑色、暗沉”两层核心语义。该词根多用于生物、医学、皮肤科<br>普类词汇，描述黑色素、深色病变、暗沉情绪，考研健康科普、人文心理类阅读认知词根。",
       "variants": [],
+      "kind": "root",
       "order": 213,
       "words": [
         {
@@ -16630,6 +16841,7 @@
       "meaning": "记忆、思考",
       "etymology": "拉丁语memor记住、铭记，衍生记忆、回忆、提醒类词汇，心理、教育写作核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 214,
       "words": [
         {
@@ -16702,6 +16914,7 @@
       "meaning": "想、心智",
       "etymology": "词根ment源自拉丁语mens，本义头脑、心智、内心想法，侧重人脑中产生的念头、观<br>点、精神活动。和memor记忆词根区分，memor侧重“留存记忆”，ment侧重“当下思考、内心思<br>绪”，衍生思想、评论、精神类词汇，考研议论文、心理、人文话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 215,
       "words": [
         {
@@ -16775,6 +16988,7 @@
       "meaning": "贸易、报酬",
       "etymology": "词根merc源自拉丁语merx，本义商品、货物，衍生两层核心含义：一是交换商品的行<br>为“贸易、经商”；二是交易换来的回报 “酬劳、报酬”。古罗马商人mercator 沿街兜售货品，由此<br>衍生商贸、市场、酬劳相关词汇，考研经济、消费、商业类阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 216,
       "words": [
         {
@@ -16849,6 +17063,7 @@
       "meaning": "浸入、淹没、融合",
       "etymology": "merg/mers同源拉丁语mergere，本义将物体浸入水中、淹没；引申抽象事物融合、合并，<br>经济并购、生态融合、科技交融话题考研高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 217,
       "words": [
         {
@@ -16923,6 +17138,7 @@
       "meaning": "移动、迁徙",
       "etymology": "拉丁语migrare搬迁、移动，搭配前缀改变移动方向：e迁出、im迁入、trans跨越迁徙，<br>人口、城市发展类阅读必考词根。",
       "variants": [],
+      "kind": "root",
       "order": 218,
       "words": [
         {
@@ -16992,6 +17208,7 @@
       "meaning": "士兵、战争、武力",
       "etymology": "词根milit源自拉丁语miles，本义士兵、军队，延伸出战争、武装、武力抗争等含义。<br>古罗马以militia指代民兵队伍，衍生和军队、战备、抗争相关词汇，社会冲突、历史人文、政策类考研<br>阅读中频词根。",
       "variants": [],
+      "kind": "root",
       "order": 219,
       "words": [
         {
@@ -17065,6 +17282,7 @@
       "meaning": "小、少",
       "etymology": "词根min源自拉丁语minere，本义向外探出、凸起。古人用该词形容山体、物体向外隆<br>起凸显，后抽象延伸为人或事物显眼出众、地位突出，衍生杰出、显著、凸显相关词汇，人物介绍、社会<br>现象、科技文化类考研阅读与作文高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 220,
       "words": [
         {
@@ -17139,6 +17357,7 @@
       "meaning": "惊讶、看见",
       "etymology": "词根mir源自拉丁语 mirari，本义看见奇特事物而感到惊奇。一层本义为“看、观望”，<br>另一层引申为奇观、惊叹、不可思议；衍生奇观、镜子、钦佩、惊奇相关词汇，人文景观、人物品质、社<br>会现象类考研高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 222,
       "words": [
         {
@@ -17181,6 +17400,7 @@
       "meaning": "派送、放出",
       "etymology": "拉丁语mittere派送、发送，前缀改变发送方向：e放出、re送回、ad 派送、com共同送<br>出，考研最高频M词根，商务、教育、科技话题全覆盖。",
       "variants": [],
+      "kind": "root",
       "order": 223,
       "words": [
         {
@@ -17272,6 +17492,7 @@
       "meaning": "移动、驱动",
       "etymology": "三者同源拉丁语movere移动，mob表人群移动；mot/mov 通用表驱动、运动，交通、经<br>济动力、心理话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 224,
       "words": [
         {
@@ -17361,6 +17582,7 @@
       "meaning": "尺度、模式、规范",
       "etymology": "拉丁语modus标准尺度、规范模板，衍生模式、适度、修改（调整尺度），商业、教育、<br>设计类阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 225,
       "words": [
         {
@@ -17448,6 +17670,7 @@
       "meaning": "忠告、提醒",
       "etymology": "词根mon有两大同源语义，源自拉丁语monere（告诫、提醒）与monos（单一）。表<br>提醒时衍生警示、劝告类词汇；表单一时引申单独、统一、垄断含义，教育、商业、社会类考研高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 226,
       "words": [
         {
@@ -17569,6 +17792,7 @@
       "meaning": "风俗、习惯",
       "etymology": "词根mor源自拉丁语 mores，本义社会传统风俗、群体行为准则，后抽象引申为人的品<br>行、善恶道德，衍生道德、礼仪、习性相关词汇，价值观、家庭教育、社会文化类考研阅读与作文高频词<br>根。",
       "variants": [],
+      "kind": "root",
       "order": 227,
       "words": [
         {
@@ -17660,6 +17884,7 @@
       "meaning": "山、上升",
       "etymology": "词根mount/mont源自拉丁语mons（山峰）、montare（向上攀爬），一层本义指代山体、<br>高地，另一层引申向上攀登、数量增加、装配搭建，地理、经济增长、科技设备类考研高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 228,
       "words": [
         {
@@ -17752,6 +17977,7 @@
       "meaning": "变化、转换、交换",
       "etymology": "词根mut源自拉丁语mutare，核心含义为改变、互换、更替。可引申事物性质转变、人<br>员互换、基因变异等语义，生物科普、社会变革、职场交流类考研高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 229,
       "words": [
         {
@@ -17842,6 +18068,7 @@
       "meaning": "服务",
       "etymology": "词根mun/muni源自拉丁语munus，本义公共职责、公职、公共服务，延伸出城市市政、<br>民众公用、义务奉献两层语义，城市建设、社会民生、公共政策类考研高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 230,
       "words": [
         {
@@ -17933,6 +18160,7 @@
       "meaning": "神秘",
       "etymology": "词根myst源自希腊语mystēs，本义秘密仪式、不对外公开的隐秘事物，引申神秘、费解、<br>暗藏真相的含义，文学、心理、科普、文化类考研阅读认知词根。",
       "variants": [],
+      "kind": "root",
       "order": 231,
       "words": [
         {
@@ -18023,6 +18251,7 @@
       "meaning": "宏大、巨型",
       "etymology": "macro-源自希腊语 makros，本义巨大、广阔。古希腊学者用该前缀描述大范围事物、巨<br>型生物体、宏观整体视角，和micro-微小构成固定反义配对。考研经济、生态、社科高频，图表作文描述<br>整体宏观趋势专用。",
       "variants": [],
+      "kind": "prefix",
       "order": 232,
       "words": [
         {
@@ -18097,6 +18326,7 @@
       "meaning": "坏、不良、恶",
       "etymology": "mal源自拉丁语 malus坏、恶劣，表负面、有害、缺陷，医疗、社会负面现象阅读高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 233,
       "words": [
         {
@@ -18148,6 +18378,7 @@
       "meaning": "百万、巨大",
       "etymology": "mega源自希腊megas 巨大，计量上代表百万，同时表规模庞大，科技数据、产业规模阅<br>读高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 234,
       "words": [
         {
@@ -18199,6 +18430,7 @@
       "meaning": "超越、转变、元",
       "etymology": "meta希腊前缀，两层核心含义：1.位置/状态转变；2.超越事物本身、对事物自身进行研究<br>（元-），学术、哲学、科技阅读高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 235,
       "words": [
         {
@@ -18250,6 +18482,7 @@
       "meaning": "微小、微型（macro反义词）",
       "etymology": "micro希腊mikros微小，指代尺寸、规模、数量极小的事物，多用于科技、生物、微观<br>经济词汇，考研互联网、细胞、小微企业话题必考。",
       "variants": [],
+      "kind": "prefix",
       "order": 236,
       "words": [
         {
@@ -18302,6 +18535,7 @@
       "meaning": "错误、否定、坏",
       "etymology": "mis-源自古英语前缀，本义坏、失误、偏离正轨，附加动词/名词前表负面错误行为，考研<br>完形、议论文描述负面现象万能前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 237,
       "words": [
         {
@@ -18356,6 +18590,7 @@
       "meaning": "单一、单独",
       "etymology": "mono希腊monos单独唯一，和 multi多构成反义，描述单一物种、单一渠道、单一模式，<br>经济、生物阅读高频。",
       "variants": [],
+      "kind": "prefix",
       "order": 238,
       "words": [
         {
@@ -18407,6 +18642,7 @@
       "meaning": "多、多重",
       "etymology": "古英语原生后缀，附形容词后构成最高级，书面正式替换-est，写作高级表达。",
       "variants": [],
+      "kind": "prefix",
       "order": 239,
       "words": [
         {
@@ -18611,6 +18847,7 @@
       "meaning": "出生、天生",
       "etymology": "nat拉丁语nasci诞生、降生，衍生天生、本土、民族（同一本源诞生人群），人文、教<br>育、文化写作万能词根。",
       "variants": [],
+      "kind": "root",
       "order": 240,
       "words": [
         {
@@ -18701,6 +18938,7 @@
       "meaning": "船、航行",
       "etymology": "词根nav源自拉丁语navis（船只），naut是同源变体，专指航海、水手；衍生所有船舶、<br>航行、航海相关词汇，外贸航运、海洋科考、交通类考研阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 241,
       "words": [
         {
@@ -18790,6 +19028,7 @@
       "meaning": "捆绑、联结",
       "etymology": "拉丁语nectere捆绑、系紧，引申事物相互联结、融合，经济合作、人际关系、生态关联<br>话题高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 242,
       "words": [
         {
@@ -18880,6 +19119,7 @@
       "meaning": "神经",
       "etymology": "词根neur/neuro源自希腊语neuron（神经），nerv为拉丁语同源变体，专与人脑、情绪、<br>心理、生物神经相关；心理健康、医学科普、教育心理类考研阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 243,
       "words": [
         {
@@ -18968,6 +19208,7 @@
       "meaning": "两者都不",
       "etymology": "词根neutr源自拉丁语 neuter，ne=not + uter=either，字面两边都不偏向，引申中立、中性；<br>社会态度、化学、物理、观点辩论类考研阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 244,
       "words": [
         {
@@ -19058,6 +19299,7 @@
       "meaning": "无、虚无、零",
       "etymology": "词根nihil源自拉丁语nihilum，本义空无一物、什么都没有，引申虚无、毫无价值；哲<br>学、文学、社会批判类考研阅读拓展词根。",
       "variants": [],
+      "kind": "root",
       "order": 245,
       "words": [
         {
@@ -19147,6 +19389,7 @@
       "meaning": "名字、命名",
       "etymology": "拉丁语名词lex/legis，法律、成文法令。古罗马法官judge依靠leg律法审判，衍生合法、<br>立法、遗产相关词汇，法律、社会公平议论文核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 246,
       "words": [
         {
@@ -19236,6 +19479,7 @@
       "meaning": "标记、知晓、注释",
       "etymology": "拉丁语notare做标记、标注，古人在文稿上标注重点、标记特征、辨识事物，衍生注释、<br>显著、知晓类考研高频词。",
       "variants": [],
+      "kind": "root",
       "order": 247,
       "words": [
         {
@@ -19326,6 +19570,7 @@
       "meaning": "新（同 neo 拉丁同源）",
       "etymology": "nov拉丁语novus全新，侧重“更新、革新、新品”，多用于社会变革、技术更新类考研词<br>汇，写作替换new高级词根。",
       "variants": [],
+      "kind": "prefix",
       "order": 248,
       "words": [
         {
@@ -19399,6 +19644,7 @@
       "meaning": "伤害、毒害",
       "etymology": "拉丁语nocere伤害、损害，衍生有害、有毒、冒犯类负面议论文词汇，健康、法律阅读<br>专用词根。",
       "variants": [],
+      "kind": "root",
       "order": 249,
       "words": [
         {
@@ -19454,6 +19700,7 @@
       "meaning": "空、无、无效",
       "etymology": "词根null/nul源自拉丁语nullus，本义一无所有、不存在，引申为空置、作废、零值；计<br>算机、法律、数据、社科类考研阅读高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 250,
       "words": [
         {
@@ -19543,6 +19790,7 @@
       "meaning": "数字、计数",
       "etymology": "拉丁语numerus数字、清点计数，衍生数量、众多、算数相关词汇；图表作文、经济数<br>据、数学科普高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 251,
       "words": [
         {
@@ -19616,6 +19864,7 @@
       "meaning": "滋养、营养",
       "etymology": "拉丁语nutrire哺育、供给养分，衍生营养、养育、施肥相关词汇；健康养生、农业、生<br>物科普、饮食话题高频词根。",
       "variants": [],
+      "kind": "prefix",
       "order": 252,
       "words": [
         {
@@ -19703,6 +19952,7 @@
       "meaning": "报告、宣告、发声",
       "etymology": "拉丁语nuntiare当众发言、通报消息，衍生宣布、声明、斥责相关词汇；政策发布、媒体、<br>外交议论文高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 253,
       "words": [
         {
@@ -19793,6 +20043,7 @@
       "meaning": "否定、否认",
       "etymology": "neg源自拉丁语动词negare，本义“说不、拒绝、否认事实”。古罗马法庭上证人否认指<br>控、日常人们拒绝请求均使用该词根，搭配lect、ate等构成高频考研动词，议论文表达否定态度核心词根。",
       "variants": [],
+      "kind": "prefix",
       "order": 254,
       "words": [
         {
@@ -19851,6 +20102,7 @@
       "meaning": "新、新式、新生代",
       "etymology": "neo源自希腊neos，全新、新式，用于科技、生物、社会词汇，指代新兴事物、新生代物<br>种、新潮理念，和nov拉丁“新”同源成对记忆。",
       "variants": [],
+      "kind": "prefix",
       "order": 255,
       "words": [
         {
@@ -19904,6 +20156,7 @@
       "meaning": "无、非、不（通用否定前缀）",
       "etymology": "non-源自拉丁语non，纯粹表“不存在、不属于”，可直接加名词、形容词，语气中性客观，<br>无mal/mis的贬义，完形、阅读高频否定前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 256,
       "words": [
         {
@@ -19960,6 +20213,7 @@
       "meaning": "标准、规范",
       "etymology": "希腊nomos法则、管理，搭配词根构成“……管理/学科”，社科、科普阅读高频后缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 257,
       "words": [
         {
@@ -20180,6 +20434,7 @@
       "meaning": "名字、称谓",
       "etymology": "词根onym源自希腊语onoma，本义名字、称号，衍生各类和命名、称谓相关词汇；文学、<br>语言学、社会文化阅读拓展词根。",
       "variants": [],
+      "kind": "root",
       "order": 258,
       "words": [
         {
@@ -20267,6 +20522,7 @@
       "meaning": "工作、劳作、运转",
       "etymology": "oper源自拉丁语 operari，本义动手劳作、执行操作。古罗马手工业者、工匠依靠双手operari<br>制造器物，延伸机器运转、运营、手术（手工操作医治），经济、工业、医疗全覆盖高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 259,
       "words": [
         {
@@ -20340,6 +20596,7 @@
       "meaning": "选择；视觉、目光",
       "etymology": "opt双源拉丁词根：①optare=choose挑选、抉择；②opsis=sight视线、视觉。古罗马人做抉择<br>用optare，观察事物用opsis，两类含义衍生两套考研高频词；opt 选择侧重主观取舍，opt视觉侧重眼睛观<br>测，阅读完形词义辨析核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 260,
       "words": [
         {
@@ -20430,6 +20687,7 @@
       "meaning": "环形、轨道",
       "etymology": "orbit源自拉丁语orbis，本义圆形圆环、球形轨迹。古罗马天文学家观测星体，把天体环绕运<br>行的环形路径称为orbis，后衍生行星轨道、环形活动范围，天文、航天、抽象社交范围考研词根。",
       "variants": [],
+      "kind": "root",
       "order": 261,
       "words": [
         {
@@ -20482,6 +20740,7 @@
       "meaning": "秩序、次序、等级",
       "etymology": "词根ordin源自拉丁语ordinare，本义理顺、排好次序；order为英语基础变体。古人将事物<br>分门别类划定等级、安排顺序，衍生有序、协调、命令、制度类词汇；社会治理、教育、制度、职场类考<br>研高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 262,
       "words": [
         {
@@ -20555,6 +20814,7 @@
       "meaning": "器官、工具、机构",
       "etymology": "organ源自希腊语organon，本义手工工具、器械。古希腊工匠使用organon劳作，后医学引申<br>人体“身体工具”即器官；社会层面引申执行职能的机构、组织，教育、生物、社会治理全覆盖词根。",
       "variants": [],
+      "kind": "root",
       "order": 263,
       "words": [
         {
@@ -20629,6 +20889,7 @@
       "meaning": "升起、起源、源头",
       "etymology": "ori/orig拉丁语oriri，本义从地面升起、破土而出。古人看见太阳每日ori升起，植物orig破<br>土萌芽，引申万物起源、源头、出身，文化起源、历史、人生发展考研核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 264,
       "words": [
         {
@@ -20717,6 +20978,7 @@
       "meaning": "正、直、正统、矫正",
       "etymology": "ortho-源自希腊语 orthos，本义笔直、端正，引申两层含义：①物理上笔直、正向；②观念正<br>统、纠正错误。古希腊工匠用ortho形容笔直建材，哲学家形容正统思想，医学表示矫正畸形，考研医疗、<br>教育、科普阅读专用前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 265,
       "words": [
         {
@@ -20769,6 +21031,7 @@
       "meaning": "摆动、摇晃",
       "etymology": "oscill源自拉丁语oscillare，本义来回摇摆、晃动。古罗马悬挂的摆动油灯oscillum是该词来<br>源，引申各类物体往复摆动，物理、生物科普小众词根，阅读识别词汇。",
       "variants": [],
+      "kind": "root",
       "order": 266,
       "words": [
         {
@@ -20805,6 +21068,7 @@
       "meaning": "说话、祷告",
       "etymology": "词根ora源自拉丁语orare，本义开口说话、当众演说、祷告祈福，衍生口述、发言、恳求相<br>关词汇；演讲、法律、宗教、议论文高频词根。",
       "variants": [],
+      "kind": "root",
       "order": 267,
       "words": [
         {
@@ -20877,6 +21141,7 @@
       "meaning": "装饰、装备",
       "etymology": "词根orn源自拉丁语ornare，本义装点、配备饰物，引申美化、添置装备；建筑、艺术、服<br>饰、人文类阅读拓展词根。",
       "variants": [],
+      "kind": "root",
       "order": 268,
       "words": [
         {
@@ -20965,6 +21230,7 @@
       "meaning": "朝向；反对；完全；阻碍",
       "etymology": "ob-源自拉丁语介词ob，原始两层核心含义：①面向、朝向某物；②对面、对立、阻碍、对抗。<br>拉丁语构词规则中，ob-会根据后面首字母发生同化变形：b/p前变为op-，c前变为 oc-，f前变为of-，其<br>余保留ob-。古罗马人描述动作时，用ob表“直面目标”，反向则是“对着干、反对、阻挡”，引申“完全、彻<br>底”（全力扑向一件事），考研完形、阅读高频否定/动作前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 269,
       "words": [
         {
@@ -21023,6 +21289,7 @@
       "meaning": "八",
       "etymology": "octa/octo源自希腊语okto，数字八。古希腊、古罗马计数体系中，该前缀专指数字8相关事<br>物，历法、几何、生物词汇常用；注意区分oct九（novem 九），考研仅科普、图表数字题材出现，识别<br>类前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 270,
       "words": [
         {
@@ -21059,6 +21326,7 @@
       "meaning": "全部、所有、全方位",
       "etymology": "omni-源自拉丁语 omnis，含义“全部、一切、所有”。古罗马学者用该前缀修饰抽象事物，表<br>达覆盖全部范围，搭配形容词/名词构成书面高级词汇，议论文替换all万能前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 271,
       "words": [
         {
@@ -21110,6 +21378,7 @@
       "meaning": "向外、超越、过度",
       "etymology": "out-古英语原生前缀，核心三层含义：1.向外、外出；2.超越、胜过别人；3.过度、超出限度。<br>可加动词、名词构成复合词，考研写作、完形高频对比前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 272,
       "words": [
         {
@@ -21164,6 +21433,7 @@
       "meaning": "越过、过度、在上方",
       "etymology": "-ory双功能拉丁后缀：①作名词：存放、开展活动的场所；②作形容词：带有某种属性、作用。<br>考研阅读场所类名词、态度形容词高频后缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 273,
       "words": [
         {
@@ -21298,6 +21568,7 @@
       "meaning": "和平；紧固、契约",
       "etymology": "源自拉丁语pax和平、pangere钉牢、压实。在古罗马时代，两国停战结盟不会口头约定，<br>而是立石碑、用铁钉钉死盟约。钉子钉牢代表“紧固、不可反悔”，停战的状态就是“和平”。所以这个词根<br>自带两层逻辑：靠约束换来和平，靠契约实现稳固。",
       "variants": [],
+      "kind": "root",
       "order": 274,
       "words": [
         {
@@ -21388,6 +21659,7 @@
       "meaning": "面包",
       "etymology": "源自拉丁语panis面包。在古希腊、古罗马，面包是平民唯一主食，是生存的核心物资。<br>古人所有饱腹、膳食、公共口粮的概念，全部围绕pan展开，因此词根固定指代面包、食粮。",
       "variants": [],
+      "kind": "root",
       "order": 275,
       "words": [
         {
@@ -21474,6 +21746,7 @@
       "meaning": "相等；生育；筹备",
       "etymology": "源自拉丁语par对等、parere 产出、生出。古人发现自然规律：万物成对、两两对等，这<br>是“相等”；雌雄配对、繁育后代，这是“生育”；做事前配齐对等条件、提前布局，就是“筹备”，三层语义<br>自古一体。",
       "variants": [],
+      "kind": "root",
       "order": 276,
       "words": [
         {
@@ -21547,6 +21820,7 @@
       "meaning": "部分、分开",
       "etymology": "源自拉丁语partire切分、割裂。古人把一个完整整体，切开、拆分、分配，得到一个个<br>小块。被切出来的就是“部分”，动作就是“分开”，所有参与、分享、局部的单词都源于此切割画面。",
       "variants": [],
+      "kind": "root",
       "order": 277,
       "words": [
         {
@@ -21635,6 +21909,7 @@
       "meaning": "行走、扩散、承受",
       "etymology": "源自拉丁语passus迈步、pandere 铺开延展。人双脚移动向前是“行走”；事物向四周铺开、<br>延展、放大是“扩散”；人生一路走过、经历、扛下所有遭遇，就是“承受”。",
       "variants": [],
+      "kind": "root",
       "order": 278,
       "words": [
         {
@@ -21724,6 +21999,7 @@
       "meaning": "情感、病痛",
       "etymology": "源自希腊语patheia亲身遭遇。古人认为：人所有被动经历，内心的悲欢爱恨是情感，身<br>体的疾苦折磨是病痛。它是人类身心体验的总词根，代表“遭遇带来的状态”。",
       "variants": [],
+      "kind": "root",
       "order": 279,
       "words": [
         {
@@ -21809,6 +22085,7 @@
       "meaning": "父辈、祖国",
       "etymology": "源自拉丁语pater父亲。古代是父系氏族社会，家族靠父辈传承，族群扎根的土地、先祖<br>发源的故土，就升级为“祖国”。由单个父亲，延伸出家、族、国的宏大概念。",
       "variants": [],
+      "kind": "prefix",
       "order": 280,
       "words": [
         {
@@ -21895,6 +22172,7 @@
       "meaning": "钱财",
       "etymology": "源自拉丁语pecus牛羊。在原始农耕时代，没有纸币，牛羊就是硬通货。牛羊数量越多、<br>财富越多，牲畜直接等于资产，因此pec固化为钱财、财富本义。",
       "variants": [],
+      "kind": "root",
       "order": 281,
       "words": [
         {
@@ -21976,6 +22254,7 @@
       "meaning": "脚、步行",
       "etymology": "源自拉丁语pes/pedis双脚。古人无交通工具，行军、劳作、迁徙全靠双脚，脚是一切行<br>动的基础，所有行走、行进、足部相关词汇全部由此衍生。",
       "variants": [],
+      "kind": "root",
       "order": 282,
       "words": [
         {
@@ -22061,6 +22340,7 @@
       "meaning": "推、驱动、驱使",
       "etymology": "源自拉丁语pellere用力推、驱赶。本义是外力主动向前推送，推物体移动、驱赶人前进，<br>延伸出驱动、逼迫、驱使、鼓动的抽象含义。",
       "variants": [],
+      "kind": "root",
       "order": 283,
       "words": [
         {
@@ -22146,6 +22426,7 @@
       "meaning": "悬挂、称重、花费",
       "etymology": "溯源故事：源自拉丁语pendere悬挂。古代天平没有刻度，是悬挂砝码称重。称重交易必<br>须支付金银、付出代价，所以由“悬挂称重”自然引申出“花费、支出”。",
       "variants": [],
+      "kind": "root",
       "order": 284,
       "words": [
         {
@@ -22229,6 +22510,7 @@
       "meaning": "处罚",
       "etymology": "源自拉丁语poena刑罚、报应。古人认为犯错必有代价，做错事就要接受惩戒、承担报<br>应，因此词根固定指向责罚、惩治、处罚。",
       "variants": [],
+      "kind": "root",
       "order": 285,
       "words": [
         {
@@ -22314,6 +22596,7 @@
       "meaning": "追求、奔赴",
       "etymology": "源自拉丁语petere冲向、追逐。本义是主动冲向目标，动物追逐猎物、人奔赴理想、争<br>夺名次，都是主动追求、求取的动作。",
       "variants": [],
+      "kind": "root",
       "order": 286,
       "words": [
         {
@@ -22384,6 +22667,7 @@
       "meaning": "四处、周围走动",
       "etymology": "源自希腊语peri环绕、周身。描绘的是一个环形画面：绕着物体一圈、环绕四周、到处<br>游走，所以指代周围、四周、全方位。",
       "variants": [],
+      "kind": "root",
       "order": 287,
       "words": [
         {
@@ -22454,6 +22738,7 @@
       "meaning": "爱",
       "etymology": "源自希腊语phone嗓音、声响。古人认为声音是生命的气息，人说话、鸟兽鸣叫、万物<br>响动，一切声波震动都归为phon本义。",
       "variants": [],
+      "kind": "root",
       "order": 288,
       "words": [
         {
@@ -22587,6 +22872,7 @@
       "meaning": "绘画、描画",
       "etymology": "源自拉丁语pingere上色、描绘。古人最早画画不是线条，是涂色、印染、涂抹上色，通<br>过着色勾勒形象，由此衍生绘画、描摹、图案含义。",
       "variants": [],
+      "kind": "root",
       "order": 289,
       "words": [
         {
@@ -22653,6 +22939,7 @@
       "meaning": "取悦、使高兴",
       "etymology": "源自拉丁语placere令人心安、使人舒适。本义是言行让人内心平静、满意、舒服，顺着<br>别人心意、安抚情绪，就是取悦、使人愉悦。",
       "variants": [],
+      "kind": "root",
       "order": 290,
       "words": [
         {
@@ -22717,6 +23004,7 @@
       "meaning": "捶胸、诉苦",
       "etymology": "源自拉丁语planctus捶胸哀叹。古罗马人悲伤、委屈、申诉冤屈时，会捶打胸口宣泄情绪，<br>这个标志性动作，引申为诉苦、哀怨、捶胸动作。",
       "variants": [],
+      "kind": "root",
       "order": 291,
       "words": [
         {
@@ -22796,6 +23084,7 @@
       "meaning": "移植、植物",
       "etymology": "源自拉丁语plantare扎根、栽种。古人耕作：把幼苗移栽入土、扎根生长，所有扎根生长<br>的生命体，统称为植物，移栽动作就是移植。",
       "variants": [],
+      "kind": "root",
       "order": 292,
       "words": [
         {
@@ -22875,6 +23164,7 @@
       "meaning": "打、击、鼓掌、拍",
       "etymology": "源自拉丁语plaudere拍手击打。本义是双手互相拍打、击打发声，热烈拍手就是鼓掌，<br>延伸出拍打、轰击、撞击的含义。",
       "variants": [],
+      "kind": "root",
       "order": 293,
       "words": [
         {
@@ -22958,6 +23248,7 @@
       "meaning": "充满、满的",
       "etymology": "源自拉丁语plenus饱满充盈。容器填满、数量充足、状态圆满，没有空缺、没有匮乏，<br>是满、充足、完备的核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 294,
       "words": [
         {
@@ -23039,6 +23330,7 @@
       "meaning": "折叠、重叠",
       "etymology": "源自拉丁语plicare对折、缠绕。古人叠衣服、叠布匹、缠绕麻绳，层层叠加、反复弯折，<br>由此引申重叠、复杂、多层反复之义。",
       "variants": [],
+      "kind": "root",
       "order": 295,
       "words": [
         {
@@ -23116,6 +23408,7 @@
       "meaning": "城邦",
       "etymology": "源自希腊语polis独立城邦。古希腊不是统一国家，是一个个自治小城邦。城邦需要管理、<br>律法、治理，因此由“城邦”延伸出治理、政治、公共事务。",
       "variants": [],
+      "kind": "root",
       "order": 296,
       "words": [
         {
@@ -23191,6 +23484,7 @@
       "meaning": "放置、安放",
       "etymology": "源自拉丁语ponere稳稳安放。把物体平稳放下、安置、定位，动作安稳、固定，衍生安<br>置、摆放、扎根定位的抽象含义。",
       "variants": [],
+      "kind": "root",
       "order": 297,
       "words": [
         {
@@ -23261,6 +23555,7 @@
       "meaning": "民众、大众",
       "etymology": "源自拉丁语populus平民群体。指代一座城邦、一个社会里的普通百姓、全体大众，是公<br>共、群众、平民的本源。",
       "variants": [],
+      "kind": "root",
       "order": 298,
       "words": [
         {
@@ -23325,6 +23620,7 @@
       "meaning": "搬运、携带、运输",
       "etymology": "源自拉丁语portare背负、扛运。古人靠肩膀扛货、携带物资移动，海边扛货的地方就是<br>港口，由此延伸搬运、进出口、运输。",
       "variants": [],
+      "kind": "root",
       "order": 299,
       "words": [
         {
@@ -23406,6 +23702,7 @@
       "meaning": "能力、力量",
       "etymology": "源自拉丁语potis有权势、有能力。本义是人具备支配、掌控、做事的力量，既指身体力<br>量，也指权力、潜能、实力。",
       "variants": [],
+      "kind": "root",
       "order": 300,
       "words": [
         {
@@ -23485,6 +23782,7 @@
       "meaning": "价值",
       "etymology": "源自拉丁语pretium定价、价值。古人交易前先估价、定价，评判珍贵程度，因此词根代<br>表价值、珍贵、评价、定价。",
       "variants": [],
+      "kind": "root",
       "order": 301,
       "words": [
         {
@@ -23568,6 +23866,7 @@
       "meaning": "捉、握取",
       "etymology": "溯源故事：源自拉丁语prehendere伸手牢牢抓住。主动伸手、精准握住、捕捉事物，实<br>物抓住是捉拿，道理抓住是理解、掌握。",
       "variants": [],
+      "kind": "root",
       "order": 302,
       "words": [
         {
@@ -23647,6 +23946,7 @@
       "meaning": "最初、首要、第一",
       "etymology": "源自拉丁语privus，本义为“单独的、专属个人、不属于公共群体”。由此衍生两条核<br>心语义：一是归个人所有即“私人、私有”；二是把本该拥有的东西拿走，使他人失去专属权益，引申<br>为“剥夺”。常见变体无，搭配前缀de-、in-构成考研高频词汇。",
       "variants": [],
+      "kind": "root",
       "order": 303,
       "words": [
         {
@@ -23800,6 +24100,7 @@
       "meaning": "拿住、抓住",
       "etymology": "脱胎于prehend抓取，强调扣住、留住、禁锢。一旦抓住就不放开，牢牢扣留、定格、锁<br>住。",
       "variants": [],
+      "kind": "root",
       "order": 304,
       "words": [
         {
@@ -23862,6 +24163,7 @@
       "meaning": "检验、证明",
       "etymology": "源自拉丁语probare甄别、验真。古人筛选物资、查验人品、验证真假，经过反复试验确<br>认好坏、证实真伪。",
       "variants": [],
+      "kind": "root",
       "order": 305,
       "words": [
         {
@@ -23941,6 +24243,7 @@
       "meaning": "拥有",
       "etymology": "源自拉丁语proprius专属、私有的。明确属于自己、专属独有、不可剥夺，引申拥有、占<br>有、专属产权。",
       "variants": [],
+      "kind": "root",
       "order": 306,
       "words": [
         {
@@ -24005,6 +24308,7 @@
       "meaning": "传播、繁衍",
       "etymology": "源自拉丁语propagare，本义为扦插育苗。古人将植物枝条剪下插土，使其蔓延抽枝、繁<br>育新株；后由植物枝条向外延伸生长的具象动作，抽象延伸为思想、文化大范围扩散传播，兼具“生物<br>繁衍增殖”与“信息广泛散播”两层核心含义。",
       "variants": [],
+      "kind": "root",
       "order": 307,
       "words": [
         {
@@ -24078,6 +24382,7 @@
       "meaning": "按压、挤压",
       "etymology": "源自拉丁语premere用力下压。从上至下施压、压缩体积、挤出水气与空间，是压迫、按<br>压、挤压最本源动作。",
       "variants": [],
+      "kind": "root",
       "order": 308,
       "words": [
         {
@@ -24127,6 +24432,7 @@
       "meaning": "接近",
       "etymology": "源自拉丁语proximus邻近、贴近。空间距离不断缩短、慢慢靠拢，从远到近、贴近主体，<br>引申接近、临近、逼近。",
       "variants": [],
+      "kind": "root",
       "order": 310,
       "words": [
         {
@@ -24206,6 +24512,7 @@
       "meaning": "心灵、精神",
       "etymology": "源自希腊语psyche灵魂心性。古人认为灵魂是人的思维、情绪、意志来源，统指人的内<br>心、精神、心理、意识世界。",
       "variants": [],
+      "kind": "root",
       "order": 311,
       "words": [
         {
@@ -24283,6 +24590,7 @@
       "meaning": "战斗、打架",
       "etymology": "源自拉丁语pugnare近身搏击。本义是贴身对抗、徒手争斗、冲突对抗，是打斗、争斗、<br>交战的核心词根。",
       "variants": [],
+      "kind": "root",
       "order": 312,
       "words": [
         {
@@ -24358,6 +24666,7 @@
       "meaning": "刺、点",
       "etymology": "源自拉丁语pungere尖锐戳刺。尖物扎入、戳出小点、刺痛皮肤，点状穿刺动作，引申打<br>点、穿刺、尖锐刺激。",
       "variants": [],
+      "kind": "root",
       "order": 313,
       "words": [
         {
@@ -24422,6 +24731,7 @@
       "meaning": "纯净、洁净",
       "etymology": "源自拉丁语purus纯粹干净。去除杂质、扫除污秽、净化污渍，让事物回归干净、纯粹、<br>无杂质的状态。",
       "variants": [],
+      "kind": "root",
       "order": 314,
       "words": [
         {
@@ -24486,6 +24796,7 @@
       "meaning": "思考、估算",
       "etymology": "源自拉丁语putare清算、盘算。古人最早用来算账、清算数目，反复盘算推演，后升级<br>为大脑思考、判断、估算、评判。",
       "variants": [],
+      "kind": "root",
       "order": 315,
       "words": [
         {
@@ -24563,6 +24874,7 @@
       "meaning": "旁、平行、辅助、相悖",
       "etymology": "希腊语palaios古老久远。专门指代人类文明之前、远古史前的时代，专指古老、原始、<br>史前事物。",
       "variants": [],
+      "kind": "prefix",
       "order": 317,
       "words": [
         {
@@ -24703,6 +25015,7 @@
       "meaning": "儿童",
       "etymology": "希腊语pais孩童。专门指向幼年、未成年、儿童群体，所有少儿、幼儿教育类词汇均源<br>于此。",
       "variants": [],
+      "kind": "prefix",
       "order": 318,
       "words": [
         {
@@ -24778,6 +25091,7 @@
       "meaning": "穿过、全程、完全、每",
       "etymology": "拉丁语per贯穿通透。从头到尾穿透、走完全程，通透无遗漏，引申完全、逐一、每一个、<br>彻底。",
       "variants": [],
+      "kind": "prefix",
       "order": 319,
       "words": [
         {
@@ -24853,6 +25167,7 @@
       "meaning": "石头、石油",
       "etymology": "希腊语petros岩石。本义天然岩石，因石油储藏在岩层之中，后来延伸指代岩石中开采<br>的石油。",
       "variants": [],
+      "kind": "prefix",
       "order": 320,
       "words": [
         {
@@ -24928,6 +25243,7 @@
       "meaning": "光、影像",
       "etymology": "源自希腊语phos光亮。古代没有镜头，古人最早理解：有光才有影像，黑暗中无物可见。<br>光线投射形成画面，因此词根同时包含“光”和“成像”两层含义。",
       "variants": [],
+      "kind": "prefix",
       "order": 321,
       "words": [
         {
@@ -25003,6 +25319,7 @@
       "meaning": "数个、多",
       "etymology": "拉丁语pluralis多数。数量不止单一，泛指多个、复数、众多、数量叠加。",
       "variants": [],
+      "kind": "prefix",
       "order": 322,
       "words": [
         {
@@ -25078,6 +25395,7 @@
       "meaning": "多、多重",
       "etymology": "希腊语polys繁多复杂。强调多层、多样、多重、复杂叠加，比plur-更侧重复杂多样。",
       "variants": [],
+      "kind": "prefix",
       "order": 323,
       "words": [
         {
@@ -25153,6 +25471,7 @@
       "meaning": "在…之后、后置",
       "etymology": "拉丁语post后方时序。时间、顺序、位置排在后面，代表滞后、后续、后置、事后。",
       "variants": [],
+      "kind": "prefix",
       "order": 324,
       "words": [
         {
@@ -25230,6 +25549,7 @@
       "meaning": "预先、在前、前置",
       "etymology": "源自拉丁语介词prae，本义为“在时间/位置/顺序上居于前方、提前发生”。古人区<br>分先后行为时，凡是动作提前开展、事物置于主体之前，均加前缀pre-；衍生两层核心逻辑：①时间上“预<br>先、提前”；②空间/次序上“前置、在先”，是考研阅读、写作最高频前缀之一。",
       "variants": [],
+      "kind": "prefix",
       "order": 325,
       "words": [
         {
@@ -25315,6 +25635,7 @@
       "meaning": "前缀向前、支持、代理、公开",
       "etymology": "源自拉丁语pro，基础本义“往前、向外”，演化四层考研核心含义：1.空间/ 时间向<br>前；2.支持、赞同；3.代理、代为；4.向外公开。与前缀pre-（提前）区分：pre侧重时间预先，pro 侧<br>重行动向前、拥护。",
       "variants": [],
+      "kind": "prefix",
       "order": 327,
       "words": [
         {
@@ -25400,6 +25721,7 @@
       "meaning": "原始、初代、原型",
       "etymology": "希腊语protos，意为“第一个、最开端”，特指事物最初原始形态、初代原型，多用于<br>科技、生物、历史类词汇。",
       "variants": [],
+      "kind": "prefix",
       "order": 329,
       "words": [
         {
@@ -25466,6 +25788,7 @@
       "meaning": "假、伪、冒充",
       "etymology": "源自拉丁语plectere（折叠），-plex表多层叠加缠绕，引申“复杂、多重结构”，对应<br>词根plic（折叠）。",
       "variants": [],
+      "kind": "prefix",
       "order": 330,
       "words": [
         {
@@ -25791,6 +26114,7 @@
       "meaning": "四、四方、四倍",
       "etymology": "quad/quadr源自拉丁语 quattuor，数字“四”。古罗马丈量土地、划分军营时常用该前缀指<br>代四方区域、四等分事物；几何、建筑、统计类考研阅读高频识别前缀，常搭配角、年、侧、周期构成复<br>合词，与数字词根tri（三）、oct（八）成套记忆。",
       "variants": [],
+      "kind": "prefix",
       "order": 331,
       "words": [
         {
@@ -25829,6 +26153,7 @@
       "meaning": "数量、多少",
       "etymology": "quantus拉丁语，用于询问事物体量、数值大小，古人统计粮食、人口、赋税依靠quant测<br>算总量；所有量化、定量、数量相关词汇本源，图表作文核心词根，描述数据、统计、定量分析专用。",
       "variants": [],
+      "kind": "root",
       "order": 332,
       "words": [
         {
@@ -25884,6 +26209,7 @@
       "meaning": "抱怨",
       "etymology": "拉丁语词根quadraria，本源来自拉丁语quadrare（凿成方形石块），原始含义为开凿石头。<br>古罗马修建城池、神庙时，工匠进山采石的场地称作quarry。词义逐步延伸：从采掘石材，引申为搜寻、<br>追捕目标猎物；现代同时兼具「采石场；猎物；追查目标」多层含义。词根变体quarr是quarry专属词<br>根分支，和quer/quest/quire同源印欧语根（追寻、搜寻），一条侧重口头探寻质询（quer/quest/quire），<br>一条侧重实地挖掘、追捕搜寻（quarr），考研熟词僻义重点词根。",
       "variants": [],
+      "kind": "root",
       "order": 333,
       "words": [
         {
@@ -25943,6 +26269,7 @@
       "meaning": "寻求、询问、追寻",
       "etymology": "querere拉丁语核心动词，本义主动追寻、打探、索要。古罗马民众向官员质询诉求、学<br>者探寻真理、商人索要货物均使用该词根；衍生三套变体：quire（动词索取/询问）、quest（名词追寻、<br>探索）、quer（质询、争辩），考研阅读、完形词义辨析最高频Q词根，教育、科研、法律、职场全覆盖。",
       "variants": [],
+      "kind": "root",
       "order": 334,
       "words": [
         {
@@ -25985,6 +26312,7 @@
       "meaning": "类似、准、半、近似",
       "etymology": "quasi-源自拉丁语副词quasi，本义“仿佛、好像、近似”，修饰名词/形容词表示不完全等<br>同、近似同类事物，议论文描述模糊分类、近似属性专用前缀，语气弱于pseudo（虚假），仅表“近似而<br>非完全”。",
       "variants": [],
+      "kind": "prefix",
       "order": 335,
       "words": [
         {
@@ -26008,6 +26336,7 @@
       "meaning": "安静、休憩、静止",
       "etymology": "quietus拉丁语，本义停下劳作、静止休憩。古罗马农忙结束后田地静止、民众休息均用<br>qui；引申两层词义：①环境安静无噪音；②冲突平息、情绪安定，心理健康、社会治理、环境类阅读核心<br>词根。",
       "variants": [],
+      "kind": "root",
       "order": 336,
       "words": [
         {
@@ -26067,6 +26396,7 @@
       "meaning": "五、五重",
       "etymology": "quin/quint源自拉丁语quinque数字“五”，几何、历法、统计小众前缀，考研仅图表、科普<br>篇章出现，用于描述五等分、五年周期、五边形等词汇。",
       "variants": [],
+      "kind": "prefix",
       "order": 337,
       "words": [
         {
@@ -26118,6 +26448,7 @@
       "meaning": "份额、次数、份数",
       "etymology": "-que源自拉丁古法语后缀，现代英语仅保留少量书面、外来词，多用于文学、艺术类词汇，<br>考研阅读文史篇章偶尔出现，仅需识别词义，无需主动默写。",
       "variants": [],
+      "kind": "root",
       "order": 338,
       "words": [
         {
@@ -26221,6 +26552,7 @@
       "meaning": "刮擦、根除；擦掉、磨除、连根铲除",
       "etymology": "源自拉丁语radere「刮、擦、磨去」。古罗马人用金属刮刀刮掉羊皮纸上的旧墨迹重写，<br>刮胡子、刮树皮、磨掉表层锈迹都用radere。把表面一层刮掉就是擦除，连根部都刮干净就是彻底根除，<br>erase擦掉字面就是「刮出去、刮没了」。",
       "variants": [],
+      "kind": "root",
       "order": 341,
       "words": [
         {
@@ -26311,6 +26643,7 @@
       "meaning": "根、Rader（雷达）放射，一根根",
       "etymology": "拉丁语radix「树根、根部」。古罗马农学家认为根是植物的生命本源，所有养分从根往<br>上输送，引申为万事万物的根源根基。radical激进的就是「从根上改、连根拔起」的彻底变革，radish小<br>萝卜本身就是一种粗壮可食用的植物块根。",
       "variants": [],
+      "kind": "root",
       "order": 342,
       "words": [
         {
@@ -26400,6 +26733,7 @@
       "meaning": "排列、范围、等级；行列、山脉、射程",
       "etymology": "源自古法语rangier「排成行列」，来自原始日耳曼语 hrengaz「圆环、队列」。古罗马士<br>兵出征排成整齐队列，连绵山脉排成一条线，官职等级按高低排成序列，都叫range。射程、范围就是队<br>列延伸出去能抵达的最远边界。",
       "variants": [],
+      "kind": "root",
       "order": 343,
       "words": [
         {
@@ -26490,6 +26824,7 @@
       "meaning": "抓取、掠夺、着迷；抢夺、攫取、狂喜",
       "etymology": "拉丁语rapere「猛抓、抢夺、掳走」。古罗马战争中士兵劫掠财物、把战俘抓走，都是rapere<br>猛扑过去一把攫走的动作。rapt字面是「被夺走的」，心神被夺走就是神魂颠倒、着迷狂喜，rapture狂<br>喜、rape 掠夺都源于「一把抓走、攫取」的核心动作。",
       "variants": [],
+      "kind": "root",
       "order": 344,
       "words": [
         {
@@ -26532,6 +26867,7 @@
       "meaning": "推理、计算；理性、比例、账目",
       "etymology": "拉丁语reri「盘算、思考、估算」，名词ratio就是「理性、计算、比例」。古罗马人算<br>账、立法、辩论都靠ratio，认为人区别于动物就是拥有理性思考能力。rate比率、ratify批准（经过审慎<br>考量后认可）都来自「计算思考、做出判断」的本义。",
       "variants": [],
+      "kind": "root",
       "order": 345,
       "words": [
         {
@@ -26622,6 +26958,7 @@
       "meaning": "统治、王；规则、指引、正直",
       "etymology": "拉丁语regere「统治、指引、拉直」，rex就是国王。古罗马国王与执政官负责统治国家、<br>为民众指引方向，规则就是统治者定下的行事标准。correct正确是把弯的掰直，region区域是国王管辖的<br>地盘，正直与统治都源自「把方向拉直」的意象。",
       "variants": [],
+      "kind": "root",
       "order": 346,
       "words": [
         {
@@ -26696,6 +27033,7 @@
       "meaning": "爬行；匍匐、爬虫、悄然行进",
       "etymology": "拉丁语repere「爬行、匍匐前进」。古罗马人形容蛇、虫子贴着地面蠕动，或士兵偷偷匍<br>匐摸进敌营，都用repere。reptile爬行动物就是贴着地爬行的冷血动物，subreptitious偷偷摸摸的就是像<br>虫子一样悄悄爬过来的样子。",
       "variants": [],
+      "kind": "root",
       "order": 347,
       "words": [
         {
@@ -26784,6 +27122,7 @@
       "meaning": "笑、嘲笑；讥笑、嘲讽、可笑",
       "etymology": "拉丁语ridere「大笑、发笑」。古罗马人开怀大笑、看戏时哄笑、嘲讽别人时的讥笑，都<br>归在ridere下。ridicule嘲笑、ridiculous 可笑的都是笑出来的反应，risible爱笑的、引人发笑的也源于<br>此，核心就是「发出笑声」。",
       "variants": [],
+      "kind": "root",
       "order": 348,
       "words": [
         {
@@ -26874,6 +27213,7 @@
       "meaning": "河流、溪流；河岸、比邻、竞争",
       "etymology": "拉丁语rivus「小溪、河流」。古罗马人依河而居，住在同一条河两岸的人是邻居，抢水<br>源时就成了对手。rival对手原本就是「同饮一河水的邻居」，derive源自就是从河流源头分流下来，所有<br>引申义都和溪水河流紧密相关。",
       "variants": [],
+      "kind": "root",
       "order": 349,
       "words": [
         {
@@ -26948,6 +27288,7 @@
       "meaning": "询问、乞求；提议、质问、请求",
       "etymology": "拉丁语rogare「询问、提问、恳请」。古罗马公民大会上提出法案叫rogatio，本质就是<br>向民众提问请大家表决。interrogate审问是反复质问，prerogative特权是优先被询问的尊贵身份，全都和<br>「开口提问、郑重请求」有关。",
       "variants": [],
+      "kind": "root",
       "order": 350,
       "words": [
         {
@@ -27038,6 +27379,7 @@
       "meaning": "腐蚀、咬烂；腐烂、侵蚀、啮咬",
       "etymology": "拉丁语rodere「啃、啮、一点点咬坏」。老鼠啃木头、虫子咬衣服、酸液腐蚀金属，都是<br>rodere一点点啃咬的慢动作。rot腐烂就是被微生物慢慢咬烂变质，corrode腐蚀是合力咬坏，erosion侵<br>蚀就是咬掉表层物质。",
       "variants": [],
+      "kind": "root",
       "order": 351,
       "words": [
         {
@@ -27128,6 +27470,7 @@
       "meaning": "摩擦、粗糙；揉搓、擦伤、红肿",
       "etymology": "拉丁语rubere「发红、摩擦变红」，rudis表示粗糙。皮肤反复揉搓摩擦就会发红变糙，<br>rub揉搓、rubber橡胶（用来摩擦擦除字迹）都来自摩擦动作。粗糙表面摸起来凹凸不平，也是反复摩擦<br>磨损后的质感。",
       "variants": [],
+      "kind": "root",
       "order": 352,
       "words": [
         {
@@ -27202,6 +27545,7 @@
       "meaning": "原始、未开化；粗鲁、初步、未加工",
       "etymology": "拉丁语rudis「未打磨的、粗糙的、蒙昧的」。古罗马人形容没受过教育的野蛮人、没加<br>工的原材料，都叫rudis。rude粗鲁是没教养的原始状态，rudimentary基础的就是还停留在初步原始阶段，<br>erudite博学字面就是「走出蒙昧原始状态」的有学问的人。",
       "variants": [],
+      "kind": "root",
       "order": 353,
       "words": [
         {
@@ -27292,6 +27636,7 @@
       "meaning": "破裂、断裂；打断、毁坏、突发",
       "etymology": "拉丁语rumpere「打破、折断、撕裂」，ruptus是被打断的状态。古罗马人摔碎陶器、打<br>断别人说话、堤坝决口，都用这个词根。interrupt打断、corrupt腐败（整体烂掉坏掉）、bankrupt破产<br>（银行资金断裂）全都来自「断裂、碎掉」的核心意象。",
       "variants": [],
+      "kind": "root",
       "order": 354,
       "words": [
         {
@@ -27363,6 +27708,7 @@
       "meaning": "乡村、田野；农村、乡土、铁锈",
       "etymology": "拉丁语rus「乡下、田野、农田」，ruralis就是乡村的。古罗马人认为乡村就是泥土、农<br>田、自然质朴的地方，rust铁锈颜色和乡野泥土相近也归在这一族。rustic乡巴佬、rural乡村的，都带着<br>农田乡野的泥土气。",
       "variants": [],
+      "kind": "root",
       "order": 355,
       "words": [
         {
@@ -27452,6 +27798,7 @@
       "meaning": "回、再次、反向、彻底；重新、相反、加强",
       "etymology": "拉丁语前缀re-「回、再、向后」，是拉丁语最高产的前缀之一。return返回是转回来，rebuild<br>重建是再建一次，reverse反转是反过来转，还能作加强语气用，如refine精炼就是「彻底提纯」，用法<br>灵活覆盖多重语义。",
       "variants": [],
+      "kind": "prefix",
       "order": 356,
       "words": [
         {
@@ -27543,6 +27890,7 @@
       "meaning": "直、正、矫正；正确、正直、矩形",
       "etymology": "拉丁语rectus「直的、端正的、正确的」，源自regere「拉直」。古罗马人认为笔直就是<br>端正、就是正确，correct纠正就是把弯的掰直，rectangle矩形就是全是直角的图形，erect竖立就是直直<br>地立起来，核心都是「笔直端正」。",
       "variants": [],
+      "kind": "prefix",
       "order": 357,
       "words": [
         {
@@ -27633,6 +27981,7 @@
       "meaning": "向后、追溯、复古；回顾、倒退、怀旧",
       "etymology": "拉丁语retro「向后、往后退」。retrospect回顾是往身后看，retroactive溯及既往是法律<br>效力往回生效，retro复古就是审美往回走、重新流行旧东西，核心方向统一是「向后、往过去」。",
       "variants": [],
+      "kind": "prefix",
       "order": 358,
       "words": [
         {
@@ -27723,6 +28072,7 @@
       "meaning": "流动；水流、电流、流变",
       "etymology": "希腊语rheos「水流、流动」，对应希腊神话里的女神瑞亚（Rhea），她掌管世间江河溪<br>流的流动。rheology流变学研究物质流动规律，rheostat变阻器控制电流流动，都和「液体、电流的流动<br>状态」相关。",
       "variants": [],
+      "kind": "prefix",
       "order": 359,
       "words": [
         {
@@ -27797,6 +28147,7 @@
       "meaning": "旋转、滚动；转动、轮回、圆胖",
       "etymology": "拉丁语后缀-ria传入古法语后演变为-ry，是极高产的名词后缀。bakery面包房是做面包<br>的场所，forestry林业是一门行业，jewelry珠宝是物品总称，poultry家禽是集合名词，覆盖场所、行业、<br>集合三大类用法。",
       "variants": [],
+      "kind": "root",
       "order": 360,
       "words": [
         {
@@ -27948,6 +28299,7 @@
       "meaning": "神圣的；献祭、圣化、不可侵犯",
       "etymology": "源自拉丁语sacra「献祭之物」与sancire「使神圣、封圣」。古罗马祭祀大典上，祭司会<br>亲手宰杀白色公牛献祭朱庇特，将牛羊血洒在祭坛圣石上，念诵祝祷词让器物、场所沾染神性，被圣化过<br>的事物凡人不可触碰，由此引申出神圣、圣洁、不可侵犯的完整含义。",
       "variants": [],
+      "kind": "root",
       "order": 361,
       "words": [
         {
@@ -28038,6 +28390,7 @@
       "meaning": "盐；咸味、腌制保存",
       "etymology": "拉丁语sal本义就是盐。古罗马时代盐是顶级硬通货，政府专门修建了通往盐场的「盐路」<br>（Via Salaria），士兵军饷不发钱直接发盐，叫作salarium「盐钱」，后来演变成英语salary 薪水。盐能<br>防腐保鲜，是家家户户的保命物资，珍贵程度堪比黄金。",
       "variants": [],
+      "kind": "root",
       "order": 362,
       "words": [
         {
@@ -28127,6 +28480,7 @@
       "meaning": "健康的；完好、健全、平安无恙",
       "etymology": "拉丁语salus「健康、安全」与sanus「完好无病」同源。古罗马人深信健康是神赐的完好<br>状态——身体没病没伤、五脏六腑完整无损才算sanus。罗马广场上建有萨卢斯（Salus）健康女神庙，百<br>姓生病就去庙里祈福求平安，盐能防腐保全食物的特性也和「完好无损」的内核完美呼应。",
       "variants": [],
+      "kind": "root",
       "order": 363,
       "words": [
         {
@@ -28217,6 +28571,7 @@
       "meaning": "血；血脉、血统、生命力",
       "etymology": "源自拉丁语sanguis「血液」。古罗马人视血液为生命的本源，家族血脉就是祖先血液的<br>传承，战场上流血牺牲是最高荣耀。罗马神话里战神马尔斯的鲜血化作罗马人的祖先，sanguis既指血管<br>里流动的殷红鲜血，也象征血缘、血性与蓬勃生命力。",
       "variants": [],
+      "kind": "root",
       "order": 364,
       "words": [
         {
@@ -28304,6 +28659,7 @@
       "meaning": "安全、拯救；问候、保全、救赎",
       "etymology": "拉丁语salvus「完好、平安」，salutare「打招呼、祝安好」。古罗马人见面第一句喊salve<br>「你好」，字面意思就是「愿你平安」，是祝福对方安然无恙的问候语。士兵从战场活着回来叫salvo获<br>救，salv从「平安打招呼」延伸出拯救、保全性命、救赎等深层含义。",
       "variants": [],
+      "kind": "root",
       "order": 365,
       "words": [
         {
@@ -28394,6 +28750,7 @@
       "meaning": "充足、满足；饱足、足够、填满",
       "etymology": "拉丁语satis本义「够了、满了」，源自原始印欧语sa-「满足」。古罗马农夫收割完麦<br>子，看着粮仓堆满就会说satis est「够了够了」。吃饱喝足、欲望被填满的状态就是满足，引申出充足、<br>饱和、满意等含义，核心是「需求被填到不缺了」。",
       "variants": [],
+      "kind": "root",
       "order": 366,
       "words": [
         {
@@ -28484,6 +28841,7 @@
       "meaning": "攀爬、上升；攀登、攀升、登上",
       "etymology": "源自拉丁语scandere「手脚并用向上爬」。古罗马士兵攻城时搭云梯攀城墙，登山者徒手<br>爬岩壁，都是scando的动作。爬上去就意味着位置升高、等级提升，由此引申为上升、攀升、晋升，甚<br>至诗歌韵律的上扬也用这个词根。",
       "variants": [],
+      "kind": "root",
       "order": 367,
       "words": [
         {
@@ -28571,6 +28929,7 @@
       "meaning": "知晓、懂得；分辨、认知、学问",
       "etymology": "拉丁语scire「知道、懂得」，源自原始印欧语skei-「切开、分辨」。古人认为知识的本<br>质就是分辨——能把黑与白、对与错、此物与彼物切开分清楚，才算真正懂了。science科学、conscience 良<br>知都源于此，核心是「明辨是非的认知能力」。",
       "variants": [],
+      "kind": "root",
       "order": 368,
       "words": [
         {
@@ -28660,6 +29019,7 @@
       "meaning": "书写、文字；记录、文稿、刻写",
       "etymology": "拉丁语scribere「写、刻」。古罗马没有纸，人们在蜡板上用铁笔刻字，或在羊皮纸上抄<br>写经文，scriptum就是刻写出来的文字。抄写员（scriba）是古罗马专门的职业，负责记录法律条文、抄<br>写典籍，scrib从「刻字动作」延伸出书写、记录、手稿、剧本等全部含义。",
       "variants": [],
+      "kind": "root",
       "order": 369,
       "words": [
         {
@@ -28750,6 +29110,7 @@
       "meaning": "切割；分割、派别、切片",
       "etymology": "拉丁语secare「用刀切割、砍断」。古罗马屠夫切肉、园丁修剪枝条、医生做手术切开伤<br>口，都用secare。一刀切下去把整体分成几块，引申出分段、章节、宗派派别——宗教团体切分出去的小<br>分支就是sect教派。",
       "variants": [],
+      "kind": "root",
       "order": 370,
       "words": [
         {
@@ -28840,6 +29201,7 @@
       "meaning": "跟随、接续；顺序、结果、追随",
       "etymology": "拉丁语sequi「跟着走、跟随」。古罗马贵族出门，侍从（sequi）寸步不离跟在身后走，<br>一个紧跟着一个。随从跟在主人身后是顺序，事情跟着原因发生就是结果，consequence后果就是跟着前<br>因走出来的后续。",
       "variants": [],
+      "kind": "root",
       "order": 371,
       "words": [
         {
@@ -28927,6 +29289,7 @@
       "meaning": "种子；萌芽、起源、精液",
       "etymology": "拉丁语semen「种子、精液」，源自原始印欧语 sē-「播种」。古罗马是农业社会，农夫春天<br>播下种子秋天才有收获，人们相信种子是一切生命的起点。植物的种籽、动物的生殖细胞、事物的发端萌<br>芽，都归在semin「生命种子」的范畴里。",
       "variants": [],
+      "kind": "root",
       "order": 372,
       "words": [
         {
@@ -29000,6 +29363,7 @@
       "meaning": "老的、年长的；资深、元老、衰老",
       "etymology": "拉丁语senex「年老的、老人」。古罗马元老院（Senate）就是由白发苍苍的年长贵族组<br>成，他们资历深、阅历足，被认为有智慧决断国事。sen自带「年长=权威」的意味，老人、衰老、资深<br>元老都和「年纪大」挂钩。",
       "variants": [],
+      "kind": "root",
       "order": 373,
       "words": [
         {
@@ -29058,6 +29422,7 @@
       "meaning": "感受、知觉；感官、情绪、觉察",
       "etymology": "拉丁语sentire「用感官去感知」。古罗马人认为人靠五官感受世界——皮肤触到冷暖、鼻<br>子闻到气味、心里泛起情绪，全都是sentire。触觉、听觉、喜怒哀乐都属于感知的范畴，sense感觉、sentiment<br>情绪都源于这个词根。",
       "variants": [],
+      "kind": "root",
       "order": 374,
       "words": [
         {
@@ -29129,6 +29494,7 @@
       "meaning": "结合、放置；插入、断言、串联",
       "etymology": "拉丁语servus「奴隶、仆人」。古罗马奴隶的两大职责：一是伺候主人饮食起居，也就是<br>服务；二是替主人看管仓库、看守财物，也就是保存、守卫。serv从「奴隶干活」分化出两层核心意思：<br>服务伺候、看守保全，server服务器本质就是替人看管数据的仆人。",
       "variants": [],
+      "kind": "root",
       "order": 375,
       "words": [
         {
@@ -29296,6 +29662,7 @@
       "meaning": "坐、停留、坐落；定居、占据、开会",
       "etymology": "拉丁语sedere「坐着」。古罗马人开会、审判、议事都是坐着进行，元老院的元老们坐在<br>席位上讨论国事。坐下来就不走了，引申为停留、坐落、定居，城市坐落在某地、人定居某处，都是「坐<br>下扎根不动」的意象。",
       "variants": [],
+      "kind": "root",
       "order": 376,
       "words": [
         {
@@ -29386,6 +29753,7 @@
       "meaning": "标记、信号；符号、征兆、签名",
       "etymology": "拉丁语signum「记号、标志」。古罗马人用印章、纹章做标记，在货物上打符号辨认归<br>属，军队用旗语传递信号。sign既是看得见的识别记号，也引申为征兆预兆——天上出现的奇异现象是神<br>给的信号，签名也是个人身份的记号。",
       "variants": [],
+      "kind": "root",
       "order": 377,
       "words": [
         {
@@ -29460,6 +29828,7 @@
       "meaning": "相同、相似、同时；模拟、类似、单一",
       "etymology": "拉丁语similis「相像的、相似的」，源自原始印欧语sem-「一、同一」。同一个模子刻<br>出来的东西自然长得像，similar相似、simulate模拟都是「长得一样」。sem变体表「单一」，同一个就<br>是只有一个，核心都来自「一、同一」的原始含义。",
       "variants": [],
+      "kind": "root",
       "order": 378,
       "words": [
         {
@@ -29531,6 +29900,7 @@
       "meaning": "弯曲、弯折；凹陷、海湾、正弦",
       "etymology": "拉丁语sinus「弯曲、海湾、胸膛」。古罗马人形容海岸凹进去的弧形海湾叫sinus，人胸<br>口凹陷的曲线也是sinus，甚至衣服的褶皱、线条的弯折都用它。数学里的正弦曲线弯弯绕绕，也借用了<br>这个「弯曲凹陷」的词根。",
       "variants": [],
+      "kind": "root",
       "order": 379,
       "words": [
         {
@@ -29604,6 +29974,7 @@
       "meaning": "同伴、结交；社会、联盟、社交",
       "etymology": "拉丁语socius「同伴、盟友、合伙人」。古罗马人组队打仗、合伙做生意的伙伴都叫socius，<br>大家结伴同行、利益共享。人和人结伴形成社群就是社会（society），公司联合就是联盟，社交的本质就<br>是结交同伴。",
       "variants": [],
+      "kind": "root",
       "order": 380,
       "words": [
         {
@@ -29694,6 +30065,7 @@
       "meaning": "单一、独自；太阳、唯一",
       "etymology": "两层古老词源汇合：一是拉丁语solus「单独的、唯一的」，独自一人、别无其他；二是<br>拉丁语sol「太阳神索尔」，天上只有一个太阳，是独一份的存在。两层意思殊途同归，都指向「独一、<br>仅有一个」的核心内涵。",
       "variants": [],
+      "kind": "root",
       "order": 381,
       "words": [
         {
@@ -29768,6 +30140,7 @@
       "meaning": "松开、解开、溶解；解决、解除、融化",
       "etymology": "拉丁语solvere「松开绳子、解开束缚」，solutus 是被解开的自由状态。古罗马人把绑东<br>西的绳子解开，把囚犯的锁链松开，都叫solve。引申为解决问题——把死结一样的难题解开；物质在水<br>里散开就是溶解，核心都是「松绑、化开」。",
       "variants": [],
+      "kind": "root",
       "order": 382,
       "words": [
         {
@@ -29855,6 +30228,7 @@
       "meaning": "睡眠；困倦、催眠、梦游",
       "etymology": "拉丁语somnus「睡眠」，对应罗马神话里的睡神索姆努斯（Somnus）。他住在黑暗的地<br>底洞穴里，手中拿着罂粟花枝，轻轻一挥就能让人沉沉睡去。somn就和睡觉、困倦、催眠、梦游所有睡<br>眠状态牢牢绑定。",
       "variants": [],
+      "kind": "root",
       "order": 383,
       "words": [
         {
@@ -29943,6 +30317,7 @@
       "meaning": "声音；声响、声调、共鸣",
       "etymology": "拉丁语sonus「声音、声响」，源自原始印欧语swen-「发出声响」。自然界一切能听见<br>的响动——风声、水声、人说话的声音，都叫sonus。引申出声调、音色、共鸣，甚至诗歌的韵律节奏，<br>所有听觉相关的都归它管。",
       "variants": [],
+      "kind": "root",
       "order": 384,
       "words": [
         {
@@ -30033,6 +30408,7 @@
       "meaning": "分类、种类；命运、抽签、排序",
       "etymology": "拉丁语sors「签、命运、种类」。古罗马人遇事爱抽签占卜，把写着不同结果的签混在一<br>起抽，抽出来的签分不同类别，就是sort种类。抽到什么签就是什么命，所以 sort也带「命运、运气」<br>的意味，分类排序本质就是按类别归堆。",
       "variants": [],
+      "kind": "root",
       "order": 385,
       "words": [
         {
@@ -30123,6 +30499,7 @@
       "meaning": "智慧；学识、诡辩、聪明",
       "etymology": "希腊语sophia「智慧、精深学问」。古希腊有一群被称为「智者」（Sophist）的人靠教授<br>辩论术谋生，philosopher哲学家就是「爱智慧的人」。soph既指真正的大智慧大学问，也带点「卖弄小<br>聪明、诡辩」的贬义，是个褒贬兼具的词根。",
       "variants": [],
+      "kind": "root",
       "order": 386,
       "words": [
         {
@@ -30195,6 +30572,7 @@
       "meaning": "看、观测；外观、期望、审视",
       "etymology": "拉丁语specere「看、观察」，源自原始印欧语spek-「仔细看」。古罗马人用眼睛打量、<br>审视、观察事物，spectacle眼镜就是帮人看得更清楚的工具。看的引申义极广：外观是被看的样子，期望<br>是心里盼着看到，怀疑是反复打量拿不准。",
       "variants": [],
+      "kind": "root",
       "order": 387,
       "words": [
         {
@@ -30269,6 +30647,7 @@
       "meaning": "希望；期望、繁荣、绝望",
       "etymology": "拉丁语spes「希望」，sperare「怀抱希望」。古罗马神话里有希望女神斯佩斯（Spes），<br>她手捧花朵代表对未来的期许。sper就是心里盼着好事发生，despair绝望就是de- 拿走+ spes 希望—<br>—希望被抽走了，只剩绝望。",
       "variants": [],
+      "kind": "root",
       "order": 388,
       "words": [
         {
@@ -30311,6 +30690,7 @@
       "meaning": "撒；散播、喷洒、稀疏",
       "etymology": "拉丁语spargere「撒、洒、散开」。古罗马农夫播种时把种子一把撒出去，祭司祭祀时洒<br>圣水，都是spargo的动作。东西撒出去就分散开了，引申为散播消息、散布谣言，稀疏也是撒开后间距<br>变大的样子。",
       "variants": [],
+      "kind": "root",
       "order": 389,
       "words": [
         {
@@ -30383,6 +30763,7 @@
       "meaning": "呼吸、灵魂；精神、灵感、志气",
       "etymology": "拉丁语spirare「呼吸」，spiritus既是呼吸也是灵魂。古罗马人坚信：人活着就是因为身<br>体里有一口气，呼吸停止灵魂就离体而去。inspire灵感就是神把气吹进你脑子里，spirit精神、spirited朝<br>气蓬勃，全都来自「呼吸=生命=灵魂」的古老认知。",
       "variants": [],
+      "kind": "root",
       "order": 390,
       "words": [
         {
@@ -30425,6 +30806,7 @@
       "meaning": "承诺、答复；担保、婚约、主办",
       "etymology": "拉丁语spondere「郑重承诺、答应」。古罗马订婚仪式上，双方父亲当着证人的面郑重许<br>诺婚事，sponsus就是未婚夫、sponsa是未婚妻，都是「承诺过的人」。sponsor赞助商也是做出担保承<br>诺的人，核心是「郑重其事地答应、担责」。",
       "variants": [],
+      "kind": "root",
       "order": 391,
       "words": [
         {
@@ -30499,6 +30881,7 @@
       "meaning": "稳固、设立、站立；存在、机构、坚持",
       "etymology": "拉丁语stare「站立」，源自原始印欧语sta-「站住」，是印欧语最古老的核心词根之一。<br>人站着不动就是稳定，把东西立起来就是设立，机构本质就是立在那里运转的组织。站得住、不动摇就是<br>坚持、恒定，几乎所有带「站立、稳定」意味的词都源于此。",
       "variants": [],
+      "kind": "root",
       "order": 392,
       "words": [
         {
@@ -30589,6 +30972,7 @@
       "meaning": "星；星辰、星形、明星",
       "etymology": "拉丁语stella「星星」，源自原始印欧语ster-「星」。古罗马人夜观星象占卜吉凶，认为<br>星辰是天神的眼睛。stell既指天上闪烁的星辰，也引申为星形图案、星座，连舞台上耀眼的明星（star）<br>也和这个词根同源。",
       "variants": [],
+      "kind": "root",
       "order": 393,
       "words": [
         {
@@ -30646,6 +31030,7 @@
       "meaning": "滴；滴落、蒸馏、静止",
       "etymology": "拉丁语stillare「滴水、一滴滴落下」，stillicidium 就是水滴不断往下掉。蒸馏就是液体加<br>热蒸发后一滴一滴滴下来，所以叫distill。水滴慢悠悠往下落、节奏极慢，引申出静止、寂静——安静得<br>只剩水滴声。",
       "variants": [],
+      "kind": "root",
       "order": 394,
       "words": [
         {
@@ -30736,6 +31121,7 @@
       "meaning": "刺；刺激、激励、蛰针",
       "etymology": "拉丁语stingere「刺、叮、扎」。蜜蜂蜇人、针扎皮肤、荆棘刺到手，都是sting的刺痛<br>感。刺激、激励的本质就是用尖刺扎一下，让人从麻木中惊醒动起来，instinct本能就是刻在骨子里的刺<br>激反应。",
       "variants": [],
+      "kind": "root",
       "order": 395,
       "words": [
         {
@@ -30826,6 +31212,7 @@
       "meaning": "拉紧；严格、压力、束缚",
       "etymology": "拉丁语stringere「拉紧、绷紧」，strictus是被拉得紧紧的状态。把绳子、弓弦用力绷紧就<br>是string，引申出严格要求——对人收紧标准不放松；压力stress就是整个人被绷得很紧的感受，束缚、<br>压缩都是拉紧的变体。",
       "variants": [],
+      "kind": "root",
       "order": 396,
       "words": [
         {
@@ -30852,6 +31239,7 @@
       "meaning": "拉紧",
       "etymology": "",
       "variants": [],
+      "kind": "root",
       "order": 397,
       "words": [
         {
@@ -30910,6 +31298,7 @@
       "meaning": "建筑；建造、结构、组织",
       "etymology": "拉丁语struere「堆积、搭建」，structum是建造完成的东西。古罗马人盖房子、筑城墙，<br>就是把石头砖块一层层堆起来搭建成型。引申为结构——建筑的骨架，组织——搭建起来的机构，甚至抽<br>象的理论建构也用这个词根。",
       "variants": [],
+      "kind": "root",
       "order": 398,
       "words": [
         {
@@ -30984,6 +31373,7 @@
       "meaning": "劝告；说服、劝导、劝阻",
       "etymology": "拉丁语suadere「劝说、使信服」，和sweet甜是远亲。古罗马演说家靠甜言蜜语、娓娓<br>道来让听众改变想法，劝人要说好听的才听得进去。persuade是彻底说服，dissuade是反向劝人别做，核<br>心都是「用言语引导他人心意」。",
       "variants": [],
+      "kind": "root",
       "order": 399,
       "words": [
         {
@@ -31074,6 +31464,7 @@
       "meaning": "拿取；消耗、假设、承担",
       "etymology": "拉丁语sumere「拿起来、取用」。拿起来用掉就是consume消费、消耗，把观点拿到自<br>己这边当前提就是assume假设，把责任揽到自己身上就是承担。sumpt是被拿走的部分，核心动作都是<br>「伸手取用、拿过来」。",
       "variants": [],
+      "kind": "root",
       "order": 400,
       "words": [
         {
@@ -31148,6 +31539,7 @@
       "meaning": "最高、总和；总结、顶峰、顶点",
       "etymology": "拉丁语summus「最上面的、最高的」，summa 是总数、顶点。古罗马人算账时把数字从<br>下往上一列列加，加到最顶端就是总和sum。summary总结就是把内容提炼到最核心的顶点，summit顶<br>峰、summon召集到最高处，都来自「最上面」的本义。",
       "variants": [],
+      "kind": "root",
       "order": 401,
       "words": [
         {
@@ -31238,6 +31630,7 @@
       "meaning": "超过、在上、额外；附加、过剩、上面",
       "etymology": "拉丁语super传入古法语后拼写简化为sur-，保留「在上、超过」的核心含义，额外附加<br>的意味更突出。surplus盈余是多出来的部分，surcharge附加费是正常费用之外额外加的钱，多用于从法<br>语借入的英语词汇。",
       "variants": [],
+      "kind": "root",
       "order": 402,
       "words": [
         {
@@ -31328,6 +31721,7 @@
       "meaning": "升起、涌出；激增、手术、复兴",
       "etymology": "拉丁语surgere「从下面升起来、涌上来」，由sub「底下」+ regere「引导」组成。海浪<br>从海底涌起、人从座位上站起来、病人被抬上手术台操作，都是升起来的意象。surge激增是数量往上冒，<br>resurrect复活是死了又重新站起来。",
       "variants": [],
+      "kind": "root",
       "order": 403,
       "words": [
         {
@@ -31418,6 +31812,7 @@
       "meaning": "悬挂、悬置；暂停、悬念、怀疑",
       "etymology": "拉丁语suspendere「悬挂、吊起来」，由sub「在下」+ pendere「挂」组成。把东西吊在<br>半空中，上不着天下不着地，就是悬着。事务悬着没落地就是暂停，故事悬着没结局就是悬念，心里悬着<br>拿不准就是怀疑，核心都是「没落定、悬空」。",
       "variants": [],
+      "kind": "root",
       "order": 404,
       "words": [
         {
@@ -31508,6 +31903,7 @@
       "meaning": "发热、膨胀；肿胀、闷热、高涨",
       "etymology": "源自古英语swellan「肿胀、鼓起来」，原始日耳曼语 swelnan。东西受热体积鼓胀变大，<br>人受伤水肿鼓包，天气闷热浑身发胀，都是swell。情绪高涨、数量激增也是抽象的「膨胀起来」，核心<br>是体积或程度变大鼓胀。",
       "variants": [],
+      "kind": "root",
       "order": 405,
       "words": [
         {
@@ -31566,6 +31962,7 @@
       "meaning": "联合、群体；综合征、财团、联结",
       "etymology": "希腊语syn「一起」的变体，syndesmos本义是「韧带、绑在一起的东西」。把多个个体、<br>多个症状绑到一起组成整体，就是联合。syndrome综合征是多个症状绑在一起出现，syndicate财团是多<br>家机构联合成的利益集团。",
       "variants": [],
+      "kind": "root",
       "order": 406,
       "words": [
         {
@@ -31654,6 +32051,7 @@
       "meaning": "分开、脱离、离去；分离、撇开、独立",
       "etymology": "拉丁语se「自己、独自」，源自原始印欧语s(w)e-「自身」。把自己从整体里抽离出去、<br>和大部队分开，就是se-的核心含义。separate分离是分开各归各，secede退出是脱离组织自己单干，<br>seclude隐居是把自己和外界隔开。",
       "variants": [],
+      "kind": "prefix",
       "order": 407,
       "words": [
         {
@@ -31744,6 +32142,7 @@
       "meaning": "第二、次要、跟随；次级、二等、继起",
       "etymology": "拉丁语secundus「第二的、跟随的」，源自sequi「跟随」。跟在第一名后面、排在首位<br>之后的就是第二名，引申为次要、二等、次级。second既表顺序第二，也表重要性次一等，都是「跟在第<br>一后面」的延伸。",
       "variants": [],
+      "kind": "prefix",
       "order": 408,
       "words": [
         {
@@ -31833,6 +32232,7 @@
       "meaning": "半、一半；部分、不完全",
       "etymology": "拉丁语semi「一半」，源自原始印欧语semi-「半」，是印欧语最古老的数词前缀之一。<br>把完整的东西切成两半，semicircle半圆就是半个圆，semifinal半决赛就是决赛前的半程赛事，也引申为<br>不完全、半成品的意思。",
       "variants": [],
+      "kind": "prefix",
       "order": 409,
       "words": [
         {
@@ -31907,6 +32307,7 @@
       "meaning": "序列、接续；连续、系列、后续",
       "etymology": "拉丁语series「一连串、系列」，源自serere「连接串联」。一个接一个串起来排成队，<br>就是系列、连续。serial连载是一集接一集更新，consecutive连续是一个跟着一个不间断，核心是「按顺<br>序接连出现」。",
       "variants": [],
+      "kind": "prefix",
       "order": 410,
       "words": [
         {
@@ -31997,6 +32398,7 @@
       "meaning": "七；第七、七年周期",
       "etymology": "拉丁语septem「七」，源自原始印欧语septm「七」。古罗马最初的历法只有十个月，September<br>原本是七月，后来历法改革加了两个月，就顺延成了九月，但词根sept-依然保留「七」的古老本义。",
       "variants": [],
+      "kind": "prefix",
       "order": 411,
       "words": [
         {
@@ -32068,6 +32470,7 @@
       "meaning": "六；六角、六倍、六年",
       "etymology": "拉丁语sex「六」，源自原始印欧语s(w)eks「六」，是人类语言里最古老的数词之一。sextant<br>六分仪刻度是圆周的六分之一，sexangle六边形有六个角，所有和「六」这个数量相关的构词都用它。",
       "variants": [],
+      "kind": "prefix",
       "order": 412,
       "words": [
         {
@@ -32157,6 +32560,7 @@
       "meaning": "无、缺乏；没有、缺少",
       "etymology": "拉丁语sine「没有、无」，源自原始印欧语seni-「分离、缺少」。法律常用语sine die<br>「无限期休会」字面就是「没有确定日期」，sinecure闲职就是sine无 + cure事务——没什么正经事可<br>干的职位，核心就是「缺了、不存在」。",
       "variants": [],
+      "kind": "prefix",
       "order": 413,
       "words": [
         {
@@ -32230,6 +32634,7 @@
       "meaning": "立体、固体；三维、立体声、固定",
       "etymology": "希腊语stereos「坚硬的、有体积的」。古希腊人认为固体是有三维体积的实在物质，不是<br>平面薄片。stereotype刻板印象就是固定不变的固化印象，stereo立体声是声音从三维空间传来的听觉效<br>果，核心都围绕「立体、稳固」。",
       "variants": [],
+      "kind": "prefix",
       "order": 415,
       "words": [
         {
@@ -32318,6 +32723,7 @@
       "meaning": "继、后、非原生亲属；后任、接替",
       "etymology": "古英语steop-「失去双亲后重组的」，本义是「顶替、接替位置」。stepchild原指亲生父<br>母离世后，由继父或继母抚养的孩子，step-代表「非原生、后续接替上来的」亲属关系，不是血缘而是<br>身份顶替。",
       "variants": [],
+      "kind": "prefix",
       "order": 416,
       "words": [
         {
@@ -32343,6 +32749,7 @@
       "meaning": "在下、次要、低于、暗中；次级、地下、秘密",
       "etymology": "拉丁语sub「在下面、底下」，源自原始印欧语upo「从下方」。后面跟着不同辅音字母<br>时会发生同化变形：c前变suc、f前变 suf、p 前变sup等，核心含义统一：位置在下方、级别次一等、<br>暗地里进行不公开。",
       "variants": [],
+      "kind": "prefix",
       "order": 417,
       "words": [
         {
@@ -32417,6 +32824,7 @@
       "meaning": "超、在上、超越、过多；超级、上层、过度",
       "etymology": "拉丁语super「在上方、超过」，源自原始印欧语 uper「在上」。位置在上面就是超级、<br>优越，超过正常尺度就是过多、过度。superman超人是能力远超常人，supervise监督是站在高处往下看，<br>是英语最高产的前缀之一。",
       "variants": [],
+      "kind": "prefix",
       "order": 418,
       "words": [
         {
@@ -32490,6 +32898,7 @@
       "meaning": "上层、超（正式学术）；上述、在上、超国家",
       "etymology": "拉丁语supra「在上面、之上」，和super同源但语体更正式庄重，多用于法律、医学、<br>学术等书面语。supranational超国家是层级在国家之上，supra-不用于日常口语，是典型的学术正式前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 419,
       "words": [
         {
@@ -32577,6 +32986,7 @@
       "meaning": "共同、一起、同步；合成、对称、系统",
       "etymology": "希腊语syn「一起、共同」，源自原始印欧语ksun-「汇合」。后面跟不同辅音会变形：<br>b/m/p前变sym，t前常变 sys。核心是把多个东西合到一起：sympathy共情是感情相通，sy stem系统是<br>部件组成整体，synchronize同步是时间一致。",
       "variants": [],
+      "kind": "prefix",
       "order": 421,
       "words": [
         {
@@ -32667,6 +33077,7 @@
       "meaning": "自我、自身；自动、自主、亲自",
       "etymology": "希腊语sphaira「圆球、球体」。古希腊天文学家认为天是一层层水晶球包裹着地球，sphere既<br>指物理球体，也引申为圈层、领域——atmosphere大气圈、biosphere 生物圈，都是某个范围的圈层地带，<br>是天文地理常用后缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 422,
       "words": [
         {
@@ -32882,6 +33293,7 @@
       "meaning": "触碰、接触；触觉、相切、感染",
       "etymology": "拉丁语tangere「触摸、碰到」，tactus就是触觉。古罗马人认为身体接触能传递温度、甚至传<br>染疾病，tangent切线是刚好碰到圆的线，contagious传染的就是接触后染上的，核心动作都是「皮肤相碰、<br>触碰到」。",
       "variants": [],
+      "kind": "root",
       "order": 423,
       "words": [
         {
@@ -32972,6 +33384,7 @@
       "meaning": "切割、裁剪；尾巴、切片、限定",
       "etymology": "拉丁语talea「细棒、切口、切段」，古英语tægl 尾巴。尾巴原本就是身体末端切下来的一截，<br>裁剪就是把布料切下一段、修掉多余部分，tailor裁缝就是专门裁剪布料的人，都和「切段、修剪」相关。",
       "variants": [],
+      "kind": "root",
       "order": 424,
       "words": [
         {
@@ -33046,6 +33459,7 @@
       "meaning": "拉、抽取、拖拽；牵引、吸引、提取",
       "etymology": "拉丁语trahere「拉、拖、拽」，tractus是被拉动的。古罗马人拉车、拔河、把重物拖走都用trahere，<br>attract吸引是把东西拉过来，extract提取是抽拉出来，核心动作都是往自己这边拉。",
       "variants": [],
+      "kind": "root",
       "order": 425,
       "words": [
         {
@@ -33136,6 +33550,7 @@
       "meaning": "握住、容纳、坚守；保持、拥有、驻扎",
       "etymology": "拉丁语tenere「握住、拿着、保持」，tentus是被握住的。古罗马士兵守住阵地、人手里攥着<br>东西、容器装下物品，都是tenere的状态。contain 容纳是一起握住，maintain维持是牢牢拿住不松手。",
       "variants": [],
+      "kind": "root",
       "order": 426,
       "words": [
         {
@@ -33226,6 +33641,7 @@
       "meaning": "技艺、技术；手艺、工艺、科技",
       "etymology": "希腊语techne「技艺、手艺」。古希腊人把工匠、木匠、诗人的手艺都叫techne，认为技术是<br>人造出来的实用技艺。technology技术就是关于技艺的学问，technician技术员就是掌握手艺的人。",
       "variants": [],
+      "kind": "root",
       "order": 427,
       "words": [
         {
@@ -33316,6 +33732,7 @@
       "meaning": "遮蔽；覆盖、屋顶、保护",
       "etymology": "拉丁语tegere「遮盖、覆盖」，tectum就是屋顶。古罗马房子的屋顶用来遮风挡雨，detect发<br>现字面就是「拿掉盖子」——揭开遮蔽看到真相，protect保护就是上前替人遮风挡雨。",
       "variants": [],
+      "kind": "root",
       "order": 428,
       "words": [
         {
@@ -33406,6 +33823,7 @@
       "meaning": "看护、教导；讲述、辅导、监护",
       "etymology": "拉丁语tueri「看护、照看」，tutor就是监护人、家庭教师。古罗马贵族家庭请tutor专门照<br>看教导孩子，tell讲述也是把知识讲给别人听、照管对方的认知，都来自「看护、照料成长」的本义。",
       "variants": [],
+      "kind": "root",
       "order": 429,
       "words": [
         {
@@ -33431,6 +33849,7 @@
       "meaning": "看护、教导",
       "etymology": "",
       "variants": [],
+      "kind": "root",
       "order": 430,
       "words": [
         {
@@ -33470,6 +33889,7 @@
       "meaning": "时间、调和；节制、脾气、时态",
       "etymology": "拉丁语tempus「时间」，temperare就是按时间调配、调和。古罗马人认为做事要把握时机、<br>调配得当，temper脾气是情绪调和的状态，temporary暂时的就是有时间限制的，都和「时间、调配分寸」<br>相关。",
       "variants": [],
+      "kind": "root",
       "order": 431,
       "words": [
         {
@@ -33525,6 +33945,7 @@
       "meaning": "尝试；试探、诱惑、企图",
       "etymology": "拉丁语temptare「试探、尝试、触摸考验」。古罗马人试探水深、考验对方实力都用temptare，<br>本质是伸手去摸一摸试试看。tempt诱惑也是引诱人伸手去试，attempt企图就是动手尝试去做。",
       "variants": [],
+      "kind": "root",
       "order": 432,
       "words": [
         {
@@ -33551,6 +33972,7 @@
       "meaning": "尝试",
       "etymology": "",
       "variants": [],
+      "kind": "root",
       "order": 433,
       "words": [
         {
@@ -33606,6 +34028,7 @@
       "meaning": "伸展、趋向、拉紧",
       "etymology": "",
       "variants": [],
+      "kind": "root",
       "order": 435,
       "words": [
         {
@@ -33664,6 +34087,7 @@
       "meaning": "细薄的；纤细、稀薄、贫乏",
       "etymology": "拉丁语tenuis「细的、薄的、稀薄的」，源自tenere 拉伸。东西被拉得越长就越细越薄，tenuous<br>纤细稀薄就是拉长后的状态，attenuate稀释就是拉得更细更淡，核心是「拉伸后变薄变细」。",
       "variants": [],
+      "kind": "root",
       "order": 436,
       "words": [
         {
@@ -33754,6 +34178,7 @@
       "meaning": "边界、期限、术语；终点、限定、学期",
       "etymology": "拉丁语terminus「边界、终点、界石」。古罗马人在领地边界立界石标记范围，term期限就是<br>时间的边界，terminate终止就是走到边界到头了，术语就是特定领域内有界定范围的专用词。",
       "variants": [],
+      "kind": "root",
       "order": 437,
       "words": [
         {
@@ -33845,6 +34270,7 @@
       "meaning": "土地；恐惧、恐吓、地震",
       "etymology": "两层词源汇合：一是拉丁语terra「土地、大地」，领土、梯田都源于此；二是拉丁语terrere<br>「使害怕、恐吓」，地震（terror）从大地传来令人恐惧，terrible可怕的也来自这层，土地与恐惧两层意<br>象并存。",
       "variants": [],
+      "kind": "root",
       "order": 438,
       "words": [
         {
@@ -33903,6 +34329,7 @@
       "meaning": "见证、检验",
       "etymology": "拉丁语testis「证人、见证者」，testum是陶罐。古罗马人作证时要对着陶罐宣誓，说假话会<br>受神罚，test测试就是用事实验证真伪，testimony证词就是证人说的话，都来自「见证、作证」本义。",
       "variants": [],
+      "kind": "root",
       "order": 439,
       "words": [
         {
@@ -33977,6 +34404,7 @@
       "meaning": "编织、文本",
       "etymology": "拉丁语texere「编织、纺织」，textum就是织好的布料。古罗马人把纱线纵横交错织成布，引<br>申为文字编排成文章，text文本就是文字编织出来的东西，texture质感、context上下文都和「编织结构」<br>有关。",
       "variants": [],
+      "kind": "root",
       "order": 441,
       "words": [
         {
@@ -34032,6 +34460,7 @@
       "meaning": "神、神学；神圣、天主、神性",
       "etymology": "希腊语theos「神、神明」。古希腊人信奉奥林匹斯众神，theology神学就是研究神的学问，<br>atheist无神论者就是不信神的人，所有带「神、神圣」意味的词都源于这个古老词根。",
       "variants": [],
+      "kind": "root",
       "order": 443,
       "words": [
         {
@@ -34122,6 +34551,7 @@
       "meaning": "观察、理论；思辨、学说、定理",
       "etymology": "希腊语theoria「观察、沉思、理论」，theoros是去神庙观礼的观察员。古希腊哲学家坐在那<br>里沉思观察世界规律，就形成了theory理论，theorem定理就是观察总结出的规律。",
       "variants": [],
+      "kind": "root",
       "order": 444,
       "words": [
         {
@@ -34212,6 +34642,7 @@
       "meaning": "置放；论题、设定、合成",
       "etymology": "希腊语tithenai「放置、安放」，thesis就是放出来的论点。古希腊辩论时把观点摆出来讨论就<br>是thesis，hypothesis假设是放在底下的前提，synthesis合成就是放到一起组合起来。",
       "variants": [],
+      "kind": "root",
       "order": 445,
       "words": [
         {
@@ -34302,6 +34733,7 @@
       "meaning": "害怕；恐惧、胆怯、腼腆",
       "etymology": "拉丁语timere「害怕、畏惧」。古罗马人说timor 就是恐惧，timid胆怯的就是心里充满害怕，<br>intimidate恐吓就是让别人心里产生恐惧，核心都是「心里发怵、感到害怕」。",
       "variants": [],
+      "kind": "root",
       "order": 446,
       "words": [
         {
@@ -34392,6 +34824,7 @@
       "meaning": "音调、声调、吨位；音色、腔调、重量",
       "etymology": "希腊语tonos「音调、弦的张力」，拉丁语tonus 语气、腔调。古希腊里拉琴弦拉紧程度决定<br>音调高低，引申为说话的腔调、语气，ton吨位也和拉紧承重有关，都来自「张力、声调」的本义。",
       "variants": [],
+      "kind": "root",
       "order": 447,
       "words": [
         {
@@ -34466,6 +34899,7 @@
       "meaning": "扭曲、弯折；折磨、侵权、拧转",
       "etymology": "拉丁语torquere「拧、扭、绞」，tortus是被拧弯的。古罗马人拧绳子、折磨犯人拧身体，都<br>用torquere。torture折磨就是把人扭来扭去，tort侵权在法律里就是「把正义扭歪了」，核心都是拧转变<br>形。",
       "variants": [],
+      "kind": "root",
       "order": 448,
       "words": [
         {
@@ -34553,6 +34987,7 @@
       "meaning": "转动、绕行；环游、迂回、车床",
       "etymology": "拉丁语tornare「用车床旋转、转圈」，tornus是车床。古罗马工匠车木头时工件不停旋转，引<br>申为绕圈旅行、环游世界，tour旅游就是绕一圈再回来，turn转动也是同源变体。",
       "variants": [],
+      "kind": "root",
       "order": 449,
       "words": [
         {
@@ -34611,6 +35046,7 @@
       "meaning": "毒；毒药、中毒、弓术",
       "etymology": "希腊语toxon「弓、箭」，toxikon是箭头上涂的毒药。古希腊武士在箭头上涂抹毒药射杀敌人，<br>毒药就和弓箭绑定在了一起，toxic有毒的、toxin毒素都来自「箭毒」这个古老来源。",
       "variants": [],
+      "kind": "root",
       "order": 450,
       "words": [
         {
@@ -34698,6 +35134,7 @@
       "meaning": "拖拽、区域；地带、论文、对待",
       "etymology": "拉丁语trahere拉拽的变体，tractus既是拉出来的一段距离，也指一片地带。treat对待、论述<br>也是「把话题拉出来讨论」，treaty条约就是拉扯商量出来的协议，都和「拉出来、延展」相关。",
       "variants": [],
+      "kind": "root",
       "order": 451,
       "words": [
         {
@@ -34772,6 +35209,7 @@
       "meaning": "传递、通行；传统、过境、移交",
       "etymology": "拉丁语tradere「交出去、传递」，transitus就是通过、过境。古罗马人把东西递过去、把知识<br>一代代传下去，都是tradere。tradition传统就是代代传下来的东西，transit过境就是穿过去通行。",
       "variants": [],
+      "kind": "root",
       "order": 452,
       "words": [
         {
@@ -34875,6 +35313,7 @@
       "meaning": "颤抖、震动；发抖、战栗、地震",
       "etymology": "拉丁语tremere「发抖、震颤」。古罗马人害怕时浑身发抖、地震时大地震动，都用tremere。<br>tremble颤抖、tremor震颤都是身体或大地不停小幅抖动，核心是「控制不住地摇晃」。",
       "variants": [],
+      "kind": "root",
       "order": 453,
       "words": [
         {
@@ -34949,6 +35388,7 @@
       "meaning": "给予、捐献、付；贡品、赋税、归属",
       "etymology": "拉丁语tribuere「分配、给予、缴纳」，tribus是部落。古罗马各个部落要向国家缴税进贡，tribute<br>贡品就是献给上位者的东西，attribute归因就是把功劳归给谁，都来自「分配、交付」本义。",
       "variants": [],
+      "kind": "root",
       "order": 454,
       "words": [
         {
@@ -35039,6 +35479,7 @@
       "meaning": "推、逼迫；推进、闯入、挤出",
       "etymology": "拉丁语trudere「推、挤、踹」，trusus是被推出去的。古罗马人推重物、挤开人群、把人赶出<br>去，都用trudere。intrude闯入就是推进去，extrude 挤出就是往外推，核心动作都是用力推。",
       "variants": [],
+      "kind": "root",
       "order": 455,
       "words": [
         {
@@ -35113,6 +35554,7 @@
       "meaning": "旋转、涡轮、高速；搅动、混乱、骚乱",
       "etymology": "拉丁语turba「混乱、人群骚动」，turbare就是搅乱、使旋转。古罗马人群骚动、水流被搅浑、<br>漩涡快速旋转，都和turb相关。turbine涡轮就是高速旋转的机器，disturb打扰就是把平静搅乱。",
       "variants": [],
+      "kind": "prefix",
       "order": 456,
       "words": [
         {
@@ -35216,6 +35658,7 @@
       "meaning": "模型、典型、样式；类型、打字、象征",
       "etymology": "希腊语typos「印记、模型、样式」。古希腊人用印章盖出图案、用模具铸造型号，type类型<br>就是同一个模子出来的样式，typewriter打字机就是敲出字印，typical典型的就是符合某类样式的。",
       "variants": [],
+      "kind": "root",
       "order": 457,
       "words": [
         {
@@ -35306,6 +35749,7 @@
       "meaning": "相同、同一；同样、同义、反复",
       "etymology": "希腊语tauto「同一个」，由to auto「那个本身」缩合而来。tautology 同义反复就是翻来覆去<br>说同一件事，taut 拉紧也是同一个力绷住的状态，核心都是「同一个、本身不变」。",
       "variants": [],
+      "kind": "prefix",
       "order": 458,
       "words": [
         {
@@ -35396,6 +35840,7 @@
       "meaning": "远、远程、远距离；电视、电信、望远",
       "etymology": "希腊语tele「远的、远方的」。古希腊人说远隔千里的地方就用tele，telephone电话是传远方<br>声音，television电视是看远方画面，telescope望远镜是看远处天体，统一表示「远距离的」。",
       "variants": [],
+      "kind": "prefix",
       "order": 459,
       "words": [
         {
@@ -35486,6 +35931,7 @@
       "meaning": "热、温度；保暖、热力、恒温",
       "etymology": "希腊语therme「热、热量」，对应神话里的火神赫淮斯托斯掌管热力。thermometer温度计是<br>测量热度的，thermal温泉就是热水，thermostat恒温器是保持温度稳定的，都和「热、温度」相关。",
       "variants": [],
+      "kind": "prefix",
       "order": 460,
       "words": [
         {
@@ -35560,6 +36006,7 @@
       "meaning": "四；四角、四面、四倍",
       "etymology": "希腊语tetra「四」，是古老的数词。tetragon四边形有四个角，tetrahedron四面体有四个面，<br>tetralogy四部曲是四部组成的系列，所有和「四」数量相关的构词都用它。",
       "variants": [],
+      "kind": "prefix",
       "order": 461,
       "words": [
         {
@@ -35650,6 +36097,7 @@
       "meaning": "朝向、趋向；去、往、接近",
       "etymology": "原始印欧语to-「到、向」，是最古老的方向前缀之一。表示动作朝向某个方向去、往某个目<br>标走，today今天就是朝向这一天，toward朝向也同源，核心是「方向指向某处」。",
       "variants": [],
+      "kind": "prefix",
       "order": 462,
       "words": [
         {
@@ -35724,6 +36172,7 @@
       "meaning": "地点、地形；局部、拓扑、地貌",
       "etymology": "希腊语topos「地方、地点」。古希腊人描述某个地方的地形地貌就用topo，topography地形<br>学是研究地表样貌的，topology拓扑学是研究空间位置关系的，都和「地点、位置」相关。",
       "variants": [],
+      "kind": "prefix",
       "order": 463,
       "words": [
         {
@@ -35814,6 +36263,7 @@
       "meaning": "跨越、穿过、转换、转移；横穿、转变、翻译",
       "etymology": "拉丁语trans「穿过、越过、另一边」。古罗马人穿过河流、越过边境，都用trans。transfer转<br>移是从这边拿到那边，translate翻译是跨语言转换，transform变形是穿过形态变成另一种，核心都是「从<br>一边到另一边」。",
       "variants": [],
+      "kind": "prefix",
       "order": 464,
       "words": [
         {
@@ -35888,6 +36338,7 @@
       "meaning": "三、三重；三角、三轮、三倍",
       "etymology": "拉丁语/希腊语共用的数词tri-「三」，源自原始印欧语trei-，是人类语言最古老的数词之一。<br>triangle三角形有三个角，triple三倍就是乘以三，trilogy三部曲由三部组成，所有「三」相关构词都用它。",
       "variants": [],
+      "kind": "prefix",
       "order": 465,
       "words": [
         {
@@ -35978,6 +36429,7 @@
       "meaning": "双、孪生；双胞胎、成对、双重",
       "etymology": "古英语getwin「双胞胎」，源自原始日耳曼语twīhna-「两个一起」。twin双胞胎就是同一胎<br>生的两个，twine缠绕也是两股线拧在一起，核心都是「成对的两个」。",
       "variants": [],
+      "kind": "prefix",
       "order": 466,
       "words": [
         {
@@ -36068,6 +36520,7 @@
       "meaning": "形容词后缀：有…倾向的；易于…的",
       "etymology": "拉丁语-tudo「状态、性质」，是非常正式的书面名词后缀。attitude态度是心理状态，gratitude<br>感激是情绪状态，magnitude大小是程度状态，用来把形容词转化为正式抽象名词。",
       "variants": [],
+      "kind": "root",
       "order": 467,
       "words": [
         {
@@ -36318,6 +36771,7 @@
       "meaning": "末尾、最终、极致；最远的、终极的、底线",
       "etymology": "拉丁语ultimus「最末尾的、最远的、终极的」，源自uls「超出、那边」。古罗马人把道<br>路尽头、战线最远端、事物发展到极点都叫ultim，ultimatum最后通牒就是「最终的话」，说到头不再退<br>让的底线要求。",
       "variants": [],
+      "kind": "root",
       "order": 468,
       "words": [
         {
@@ -36408,6 +36862,7 @@
       "meaning": "阴影、遮蔽；影子、树荫、伞状",
       "etymology": "拉丁语umbra「阴影、影子、树荫」。古罗马人夏天在梧桐树荫下乘凉遮阳，umbrella雨<br>伞字面就是「小影子」——撑起来给自己遮出一小片阴影。umbrage树荫、umbrous多荫的，都和「影子、<br>遮挡光线」相关。",
       "variants": [],
+      "kind": "root",
       "order": 469,
       "words": [
         {
@@ -36498,6 +36953,7 @@
       "meaning": "波浪、起伏、泛滥；波动、潮涌、环绕",
       "etymology": "拉丁语unda「波浪、水波」。古罗马人观察海面波浪起伏、河水涨落泛滥，都用unda形<br>容。abound大量存在就是波浪一样涌出来多得满溢，redundant冗余是浪翻回来多出来的，核心都是「波<br>浪涌动、涨起来」。",
       "variants": [],
+      "kind": "root",
       "order": 470,
       "words": [
         {
@@ -36588,6 +37044,7 @@
       "meaning": "城市、城区；都市、市政、公民",
       "etymology": "拉丁语urbs「城市、城邦」，罗马城本身就是古罗马人心目中的「城」。urban城市的、<br>suburb郊区（城市下面的周边地带）都源于此，urbane彬彬有礼的，原指城里人的文雅气质，和乡野粗<br>朴相对。",
       "variants": [],
+      "kind": "root",
       "order": 471,
       "words": [
         {
@@ -36678,6 +37135,7 @@
       "meaning": "利用、使用、效用；有用的、实用、益处",
       "etymology": "拉丁语uti「使用、利用」，usus就是使用，utilis 是有用的。古罗马人衡量物品价值就看<br>有没有实际用处，utility效用、useful有用的都来自「使用、发挥作用」的本义，核心是「能拿来用、有<br>实际价值」。",
       "variants": [],
+      "kind": "root",
       "order": 472,
       "words": [
         {
@@ -36768,6 +37226,7 @@
       "meaning": "取用、利用；子宫、容器、工具",
       "etymology": "拉丁语uterus「子宫、袋子、容器」，是util的同源变体，本义是「装东西、孕育生命的<br>容器」。子宫就像一个孕育生命的口袋，用来承载和滋养胎儿，引申为可利用的容纳器具，和「取用、盛<br>放」的功能相关。",
       "variants": [],
+      "kind": "root",
       "order": 473,
       "words": [
         {
@@ -36858,6 +37317,7 @@
       "meaning": "超、极端、超出常规；过激、以外、极致",
       "etymology": "拉丁语ultra「在另一边、超出、越过」。本义是越过边界到了另一边，ultraviolet紫外线<br>是超出紫色光谱以外的光，ultra极端就是超出正常尺度，ultramodern超现代就是远超当下的前卫风格。",
       "variants": [],
+      "kind": "prefix",
       "order": 474,
       "words": [
         {
@@ -36948,6 +37408,7 @@
       "meaning": "无、不、否定；反向、移除、解开",
       "etymology": "原始印欧语n̥-「不、非」，是印欧语最古老的否定前缀，几乎所有印欧语言都有同源否定<br>前缀。unhappy不开心、undo撤销（反向做回去）、unlock解锁（移除锁），覆盖否定、反向、移除三<br>层核心含义。",
       "variants": [],
+      "kind": "prefix",
       "order": 475,
       "words": [
         {
@@ -37006,6 +37467,7 @@
       "meaning": "在下方、不足、次级、低于；底下、不够、从属",
       "etymology": "古英语under「在下面、底下」，是最古老的方位前缀之一。underground地下在地面下<br>方，underestimate低估就是估得不够、低于实际，underling下属就是级别在底下的人，表位置、程度、<br>级别三重「低于」。",
       "variants": [],
+      "kind": "prefix",
       "order": 476,
       "words": [
         {
@@ -37096,6 +37558,7 @@
       "meaning": "单一、独一、统一；唯一、整体、一致",
       "etymology": "拉丁语unus「一、一个」，源自原始印欧语oi-no-「一」，是最古老的数词之一。universe<br>宇宙字面就是「转成一个整体」，uniform制服是统一款式，unique独一无二就是只有一个，全部围绕「单<br>一、唯一」展开。",
       "variants": [],
+      "kind": "prefix",
       "order": 477,
       "words": [
         {
@@ -37186,6 +37649,7 @@
       "meaning": "向上、升高、增强；朝上、增加、完结",
       "etymology": "古英语upp「向上、在上面」，源自原始日耳曼语 upp-，是最基础的方位前缀。upgrade升<br>级就是往上升等级，uphold支撑就是从下面往上托，up也引申为增强、做完，如eat up吃光。",
       "variants": [],
+      "kind": "prefix",
       "order": 478,
       "words": [
         {
@@ -37276,6 +37740,7 @@
       "meaning": "原始、初代（希腊前缀）；原型、最早的、本源",
       "etymology": "拉丁语-ura「行为、结果、状态」，是高产的名词后缀。pressure压力是按压的结果，culture<br>文化是培育出来的成果，legislature立法机构是行使立法职能的机关，覆盖行为、结果、机构三类抽象名<br>词。",
       "variants": [],
+      "kind": "prefix",
       "order": 479,
       "words": [
         {
@@ -37350,6 +37815,7 @@
       "meaning": "空（V开头同源前缀）；空洞、空缺、闲置",
       "etymology": "拉丁语vacare「空着、空闲」，和vacuum真空同源。古罗马人说房子空着、职位空缺、<br>人没事闲着，都用vac-，核心是「里面没东西、没人占着」的空荡状态，是V系列表「空」的核心同源<br>前缀。",
       "variants": [],
+      "kind": "prefix",
       "order": 480,
       "words": [
         {
@@ -37437,6 +37903,7 @@
       "meaning": "空、空缺；空闲、虚无、假期",
       "etymology": "拉丁语-vant / -vient，由动词现在分词演变而来。表示具有某种倾向、正处于某种状态，<br>advantageous有利的、evasive逃避的都带这层属性，本质是「具备某种特质与趋向」的形容词词尾。",
       "variants": [],
+      "kind": "prefix",
       "order": 481,
       "words": [
         {
@@ -37607,6 +38074,7 @@
       "meaning": "行走；行进、侵入、撤退",
       "etymology": "拉丁语vadere「走、迈步、前进」。古罗马士兵行军开进、入侵敌境，都用vadere。invade<br>入侵是往里走，evade逃避是往外走，wade涉水也是一步步往前走，核心都是「迈步前行」的动作。",
       "variants": [],
+      "kind": "root",
       "order": 482,
       "words": [
         {
@@ -37681,6 +38149,7 @@
       "meaning": "流浪、漂泊；漫游、偏离、模糊",
       "etymology": "拉丁语vagari「漫游、游荡、到处走」。古罗马流浪汉、游吟诗人四处漂泊没有定所，就<br>叫vagus。vague模糊的就是心思飘走不定，vagrant流浪者就是到处游荡没有固定居所的人。",
       "variants": [],
+      "kind": "root",
       "order": 483,
       "words": [
         {
@@ -37784,6 +38253,7 @@
       "meaning": "强壮、价值、有效；英勇、值得、盛行",
       "etymology": "拉丁语valere「强壮、有力、有价值」。古罗马人认为身体强壮才有价值，valid有效的<br>就是有力量站得住脚，value价值就是东西值钱有分量，prevail盛行就是力量压过别人占上风。",
       "variants": [],
+      "kind": "root",
       "order": 484,
       "words": [
         {
@@ -37874,6 +38344,7 @@
       "meaning": "变化、多样；不同、变异、斑驳",
       "etymology": "拉丁语varius「多样的、不同的、斑驳的」。古罗马人形容颜色杂、种类多、总在变的事<br>物，都用varius。vary变化、variable可变的、variety 多样性，都来自「不一样、时时变动」的本义。",
       "variants": [],
+      "kind": "root",
       "order": 485,
       "words": [
         {
@@ -37964,6 +38435,7 @@
       "meaning": "包、裹；缠绕、包裹、发育",
       "etymology": "法语veloper「包裹、卷起来」，源自拉丁语volupa「卷、裹」。把东西用布包起来卷好<br>就是velop，develop发展字面是「拆开包裹」——把潜力展开释放出来，envelop信封就是把信纸包在里<br>面。",
       "variants": [],
+      "kind": "root",
       "order": 486,
       "words": [
         {
@@ -38054,6 +38526,7 @@
       "meaning": "来到、发生；到来、事件、冒险",
       "etymology": "拉丁语venire「来、到来」，ventus是到来的结果。古罗马人说事情发生、人来到某地，<br>都用venire。event大事就是发生出来的事，adventure冒险就是朝着未知走去、迎接发生的事，convention<br>大会就是大家一起来。",
       "variants": [],
+      "kind": "root",
       "order": 487,
       "words": [
         {
@@ -38128,6 +38601,7 @@
       "meaning": "来到、发生",
       "etymology": "拉丁语ventus「风」，对应罗马神话里的风神温图斯（Ventus）。风是空气流动过来的，<br>vent通风口就是风进出的通道，vent也引申为发泄情绪——把心里的气像风一样放出来。",
       "variants": [],
+      "kind": "root",
       "order": 488,
       "words": [
         {
@@ -38186,6 +38660,7 @@
       "meaning": "报仇；复仇、报复、伸张",
       "etymology": "拉丁语vindicare「报仇、惩罚、维护权利」。古罗马人认为报仇是讨回公道、伸张正义，<br>revenge复仇是回敬对方的仇，avenge报仇是替受害者讨公道，核心都是「报复、讨回正义」。",
       "variants": [],
+      "kind": "root",
       "order": 490,
       "words": [
         {
@@ -38276,6 +38751,7 @@
       "meaning": "真实的、确实的；真相、诚实、验证",
       "etymology": "拉丁语verus「真的、真实的」。古罗马人说真话、确有其事就用verus，verify核实就是<br>查验真假，very非常本义是「真正的」，verdict裁决就是「说真话、给出真实判断」。",
       "variants": [],
+      "kind": "root",
       "order": 491,
       "words": [
         {
@@ -38366,6 +38842,7 @@
       "meaning": "字、词；动词、言辞、谚语",
       "etymology": "拉丁语verbum「词、话语、动词」。古罗马人说出口的单个字词就是verbum，verb动<br>词是词语里的核心类别，proverb谚语就是广为流传的话，verbal口头的就是用言辞表达的。",
       "variants": [],
+      "kind": "root",
       "order": 492,
       "words": [
         {
@@ -38456,6 +38933,7 @@
       "meaning": "转动、转换、翻转；转向、版本、颠倒",
       "etymology": "拉丁语vertere「转、转动、翻转」，versus是转过去的状态。古罗马人转身、翻车、改变<br>方向都用vertere。convert转变是一起转过去，reverse反转是往回转，version版本就是转一次改出来的<br>样子。",
       "variants": [],
+      "kind": "root",
       "order": 493,
       "words": [
         {
@@ -38546,6 +39024,7 @@
       "meaning": "穿衣、衣服",
       "etymology": "拉丁语vestire「穿衣服、给…穿衣」，vestis就是衣服。古罗马人给官员穿上官服代表授<br>予职权，invest投资字面是「穿上装备」——投入资金赋予身份，vest马甲就是穿在外面的衣服。",
       "variants": [],
+      "kind": "root",
       "order": 494,
       "words": [
         {
@@ -38620,6 +39099,7 @@
       "meaning": "副、次、代理；邪恶、恶习",
       "etymology": "两层含义：一是拉丁语vice「代替、代理」，vice-president副总统就是代理总统行事；二<br>是拉丁语vitium「过错、邪恶」，vice恶习、vicious恶毒的源于这层，「副职代理」与「邪恶缺德」两<br>层意象并存。",
       "variants": [],
+      "kind": "prefix",
       "order": 496,
       "words": [
         {
@@ -38662,6 +39142,7 @@
       "meaning": "道路、途径；路线、旅途、经过",
       "etymology": "拉丁语via「道路、路」。古罗马有著名的罗马大道Via Appia亚壁古道，via经由就是<br>走某条路，voyage航行是远行的路，deviate偏离就是走偏了离开正道，核心都是「路径、路途」。",
       "variants": [],
+      "kind": "root",
       "order": 498,
       "words": [
         {
@@ -38752,6 +39233,7 @@
       "meaning": "征服、战胜；胜利、克服、说服",
       "etymology": "拉丁语vincere「征服、战胜」，victus是被征服的。古罗马凯旋式就是庆祝victor胜利<br>者打了胜仗，convince说服就是把对方辩赢、征服对方的想法，invincible不可战胜就是打不赢的。",
       "variants": [],
+      "kind": "root",
       "order": 499,
       "words": [
         {
@@ -38826,6 +39308,7 @@
       "meaning": "看见、观察；视觉、面貌、显现",
       "etymology": "拉丁语videre「看、看见」，visus就是视觉。古罗马人用眼睛看世界，video视频是看的<br>画面，visible可见的是能被看见的，vision视野、远见也是眼睛看到的范围，引申为眼光。",
       "variants": [],
+      "kind": "root",
       "order": 500,
       "words": [
         {
@@ -38916,6 +39399,7 @@
       "meaning": "看（前缀型构词）；视觉、可视、视频",
       "etymology": "拉丁语videre「看」的前缀变体，放在词首表示「与视觉、观看相关」。visual视觉的、<br>video视频都以它开头，语体上更偏向技术与感官类构词，和词根vid/vis完全同源。",
       "variants": [],
+      "kind": "prefix",
       "order": 501,
       "words": [
         {
@@ -39006,6 +39490,7 @@
       "meaning": "生命、存活；活力、生长、旺盛",
       "etymology": "拉丁语vita「生命」、vivere「活着」、vigere「精力旺盛」、vegetare「生长」四族同源。<br>古罗马人认为活着就要有活力，vital至关重要的就是和生命一样重要，vigorous精力充沛的就是生命力旺<br>盛的。",
       "variants": [],
+      "kind": "root",
       "order": 502,
       "words": [
         {
@@ -39096,6 +39581,7 @@
       "meaning": "生命、活（前缀词根通用）；鲜活、生动、活体",
       "etymology": "拉丁语vivus「活的、活着的」，前缀词根两用。vivid生动的就是像活的一样，vivisection<br>活体解剖就是在活的生物身上动刀，survive幸存就是活下来，核心都是「活着的、有生命的」。",
       "variants": [],
+      "kind": "root",
       "order": 503,
       "words": [
         {
@@ -39186,6 +39672,7 @@
       "meaning": "呼喊、发声；声音、召唤、职业",
       "etymology": "拉丁语vocare「叫、呼喊」，vox就是声音。古罗马人喊话、召唤人、大声呼叫都用vocare。<br>vocal发声的就是用声音的，vocabulary词汇是能叫出名字的词，invoke祈求就是喊神的名字召唤神。",
       "variants": [],
+      "kind": "root",
       "order": 504,
       "words": [
         {
@@ -39276,6 +39763,7 @@
       "meaning": "意愿、滚动；意志、自愿、转动",
       "etymology": "两层古老词源汇合：一是拉丁语velle「愿意、想要」，voluntas意愿；二是拉丁语volvere<br>「滚动、转」。will意愿、volume卷册分别从两层发展而来，「意志力」与「滚动」两大意象都归在vol-<br>下。",
       "variants": [],
+      "kind": "prefix",
       "order": 505,
       "words": [
         {
@@ -39350,6 +39838,7 @@
       "meaning": "滚动、意愿；卷动、旋转、意志",
       "etymology": "拉丁语volvere「滚、卷、转动」，volutus是卷起来的。古罗马书卷成圆筒存放叫volume<br>卷，evolve进化是往外展开滚动，involve卷入是卷进去，和「意愿」族的vol同源远亲，核心动作是「卷、<br>滚」。",
       "variants": [],
+      "kind": "prefix",
       "order": 506,
       "words": [
         {
@@ -39440,6 +39929,7 @@
       "meaning": "发誓、承诺；许愿、宣誓、献祭",
       "etymology": "拉丁语vovere「发誓、许愿」，votum就是誓言。古罗马人向神许愿、郑重承诺都用vovere，<br>vote投票本义是「宣誓效忠」，vow誓言、devote奉献都是郑重发誓把自己交出去。",
       "variants": [],
+      "kind": "root",
       "order": 507,
       "words": [
         {
@@ -39530,6 +40020,7 @@
       "meaning": "吃；吞食、贪婪、吞噬",
       "etymology": "拉丁语vorare「吞吃、狼吞虎咽」。古罗马人形容猛兽大口吞食、人饿极了猛吃，都用vorare。<br>herbivore食草动物就是吃草的，devour吞噬是全部吃光，voracious贪吃的就是很能吃的。",
       "variants": [],
+      "kind": "root",
       "order": 508,
       "words": [
         {
@@ -39556,6 +40047,7 @@
       "meaning": "大众、平民；粗俗、普及、人群",
       "etymology": "拉丁语vulgus「平民、老百姓、乌合之众」。古罗马贵族眼里普通大众就是vulgus，vulgar<br>粗俗的就是平民的、不高雅的，divulge泄露就是把消息散播给广大民众，让所有人都知道。",
       "variants": [],
+      "kind": "root",
       "order": 509,
       "words": [
         {
