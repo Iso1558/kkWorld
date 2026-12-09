@@ -1,10 +1,11 @@
 <script setup lang="ts">
+import { ref, watch } from 'vue';
 import type { Root } from '@/types/dictionary';
 import EmptyState from '@/components/common/EmptyState.vue';
 import RootDetail from '@/components/root/RootDetail.vue';
 import WordCard from '@/components/word/WordCard.vue';
 
-defineProps<{
+const props = defineProps<{
   /** 今日待背词根 */
   roots: Root[];
 }>();
@@ -12,6 +13,40 @@ defineProps<{
 const emit = defineEmits<{
   (e: 'complete'): void;
 }>();
+
+/** 当前展示的词根下标（按词根分页，一页一个词根及其衍生单词） */
+const currentIndex = ref(0);
+
+// 词根列表变化（如跨天切批）时复位到第一页，避免下标越界
+watch(
+  () => props.roots,
+  () => {
+    if (currentIndex.value >= props.roots.length) {
+      currentIndex.value = 0;
+    }
+  },
+);
+
+/** 是否最后一页（此时展示「完成今日学习」按钮） */
+const isLast = () => currentIndex.value === props.roots.length - 1;
+
+function goPrev(): void {
+  if (currentIndex.value > 0) {
+    currentIndex.value -= 1;
+  }
+}
+
+function goNext(): void {
+  if (currentIndex.value < props.roots.length - 1) {
+    currentIndex.value += 1;
+  }
+}
+
+function goTo(index: number): void {
+  if (index >= 0 && index < props.roots.length) {
+    currentIndex.value = index;
+  }
+}
 
 function handleComplete(): void {
   emit('complete');
@@ -27,14 +62,63 @@ function handleComplete(): void {
     />
 
     <template v-else>
-      <div v-for="root in roots" :key="root.id" class="daily-plan__root">
-        <RootDetail :root="root" />
-        <div class="daily-plan__words">
-          <WordCard v-for="word in root.words" :key="word.id" :hit="{ word, root }" />
+      <div class="daily-plan__viewport">
+        <button
+          type="button"
+          class="daily-plan__arrow daily-plan__arrow--prev"
+          :disabled="currentIndex === 0"
+          aria-label="上一个词根"
+          @click="goPrev"
+        >
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+
+        <div class="daily-plan__root">
+          <RootDetail :root="roots[currentIndex]" />
+          <div class="daily-plan__words">
+            <WordCard
+              v-for="word in roots[currentIndex].words"
+              :key="word.id"
+              :hit="{ word, root: roots[currentIndex] }"
+            />
+          </div>
         </div>
+
+        <button
+          type="button"
+          class="daily-plan__arrow daily-plan__arrow--next"
+          :disabled="isLast()"
+          aria-label="下一个词根"
+          @click="goNext"
+        >
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
       </div>
 
-      <button type="button" class="daily-plan__complete" @click="handleComplete">
+      <!-- 圆点指示器 -->
+      <div class="daily-plan__dots">
+        <button
+          v-for="(root, index) in roots"
+          :key="root.id"
+          type="button"
+          class="daily-plan__dot"
+          :class="{ 'daily-plan__dot--active': index === currentIndex }"
+          :aria-label="`第 ${index + 1} 个词根：${root.root}`"
+          :aria-current="index === currentIndex ? 'page' : undefined"
+          @click="goTo(index)"
+        />
+      </div>
+
+      <button
+        v-if="isLast()"
+        type="button"
+        class="daily-plan__complete"
+        @click="handleComplete"
+      >
         完成今日学习
       </button>
     </template>
@@ -48,7 +132,16 @@ function handleComplete(): void {
   gap: 24px;
 }
 
+.daily-plan__viewport {
+  display: flex;
+  align-items: center;
+}
+
+/* 内容两侧预留箭头空间，避免被固定定位的箭头遮挡 */
 .daily-plan__root {
+  flex: 1;
+  min-width: 0;
+  padding: 0 76px;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -58,6 +151,100 @@ function handleComplete(): void {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+/* 箭头：固定在视口两侧、始终屏幕垂直居中 */
+.daily-plan__arrow {
+  position: fixed;
+  top: 50%;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  color: var(--accent);
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transform: translateY(-50%);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.daily-plan__arrow--prev {
+  left: 16px;
+}
+
+.daily-plan__arrow--next {
+  right: 16px;
+}
+
+.daily-plan__arrow:hover:not(:disabled) {
+  background: var(--accent);
+  color: #0f2a24;
+  border-color: var(--accent);
+}
+
+.daily-plan__arrow:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.daily-plan__arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.daily-plan__dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.daily-plan__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border);
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.daily-plan__dot--active {
+  background: var(--accent);
+  transform: scale(1.3);
+}
+
+.daily-plan__dot:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* 窄屏：箭头缩小、贴边，避免遮挡词根内容 */
+@media (max-width: 767px) {
+  .daily-plan__root {
+    padding: 0 60px;
+  }
+
+  .daily-plan__arrow {
+    width: 44px;
+    height: 44px;
+  }
+
+  .daily-plan__arrow--prev {
+    left: 8px;
+  }
+
+  .daily-plan__arrow--next {
+    right: 8px;
+  }
 }
 
 .daily-plan__complete {
