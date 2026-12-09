@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-08T00:00:00Z",
-  "totalRoots": 423,
-  "whitelistCount": 460,
+  "generatedAt": "2026-12-09T00:00:00Z",
+  "totalRoots": 478,
+  "whitelistCount": 540,
   "roots": [
     {
       "id": "root_act_ag",
       "root": "act/ag",
       "meaning": "做、行动、驱动",
-      "etymology": "来自拉丁语动词 agere,最早的画面就是“放牛羊”,A 就想象成牛角,G=C=动起来,ag=“驱使、",
+      "etymology": "来自拉丁语动词agere,最早的画面就是“放牛羊”,A就想象成牛角,G=C=动起来,ag=“驱使、<br>奔走、活动”act=“做出行为、完成动作”。ag（啊gogogo）",
       "variants": [],
       "words": [
         {
@@ -18,15 +18,15 @@
           "pos": "n.",
           "meaning": "代理人,代理商:动因,影响因素:化学试剂、致病因子",
           "breakdown": "ag（行动）+ent（表人/物后缀）→替别人办事的人:起作用的事物",
-          "mnemonic": "ag 做+ent 人→跑腿办事的代理人:引申为产生作用的因素",
+          "mnemonic": "ag做+ent人→跑腿办事的代理人:引申为产生作用的因素",
           "collocations": [
-            "travel agent 旅行社",
-            "chemical agent 化学试剂",
-            "agent of change 变革动因"
+            "travel agent旅行社",
+            "chemical agent化学试剂",
+            "agent of change变革动因"
           ],
-          "exampleSentence": "Since much of the variation is due to genes, one more agent of evolution has gone.",
-          "exampleSource": "2000 英语一 Text3",
-          "notes": "熟词生义高频,除“代理人”外,阅读、翻译常考“影响因素、介质”"
+          "exampleSentence": "Since much of the variation is due t o genes, one more agent of evolution has gone. 由于大部分性状差异都由基因决定,进化的又一大影响因素消失了。（2000英语一Text3）",
+          "exampleSource": "",
+          "notes": "熟词生义高频, 除“代理人”外, 阅读、翻译常考“影响因素、介质”"
         },
         {
           "id": "word_agency",
@@ -34,14 +34,30 @@
           "phonetic": "/ˈeɪdʒənsi/",
           "pos": "n.",
           "meaning": "代理处,中介机构:政府机构:作用,力量",
-          "breakdown": "ag（驱使）+it+ate（动词后缀）→反复催动、搅动情绪",
-          "mnemonic": "ag 不断催动情绪→煽动人心，使人焦躁不安",
+          "breakdown": "ag（行动）+ent+cy（名词后缀,表机构/状态）→代理人供职场所",
+          "mnemonic": "agent代理人+cy场所→代理人工作的地方→中介机构",
           "collocations": [
-            "agitate for sth 鼓吹争取某事",
-            "be agitated about 为…心烦意乱"
+            "news agency通讯社",
+            "government agency政府部门"
           ],
-          "exampleSentence": "People were agitated by the unfair policy.",
-          "exampleSource": "2016 英语二完形",
+          "exampleSentence": "The travel agency provides services for overseas visit ors. 这家旅行社为海外游客提供服务。（2016英语二完形）",
+          "exampleSource": "",
+          "notes": "区分 agent（人）与 agency（机构）, 写作可替换 institution"
+        },
+        {
+          "id": "word_agitate",
+          "word": "agitate",
+          "phonetic": "/ˈædʒɪteɪt/",
+          "pos": "v.",
+          "meaning": "搅动；煽动，鼓动；使焦虑不安",
+          "breakdown": "ag（驱使）+it+ate（动词后缀）→反复催动、搅动情绪",
+          "mnemonic": "ag不断催动情绪→煽动人心，使人焦躁不安",
+          "collocations": [
+            "agitate for sth鼓吹争取某事",
+            "be agitated about为…心烦意乱"
+          ],
+          "exampleSentence": "People were agitated by t he unfair policy. 民众因这项不公政策内心躁动不满。（2014英语一阅读）",
+          "exampleSource": "",
           "notes": "形容词 agitated 焦虑不安的，完形高频变形考点"
         },
         {
@@ -50,16 +66,16 @@
           "phonetic": "/ækt/",
           "pos": "v.",
           "meaning": "行动；起作用；扮演n.行为，举动；法案；戏剧一幕",
-          "breakdown": "act（agere 过去分词变形，表完整付诸行动）",
-          "mnemonic": "ag 同源变形，已完成的动作→行动；官方成文法令→法案",
+          "breakdown": "act（agere过去分词变形，表完整付诸行动）",
+          "mnemonic": "ag同源变形，已完成的动作→行动；官方成文法令→法案",
           "collocations": [
-            "act on 按照…行事",
+            "act on按照…行事",
             "act as 充当",
-            "an Act of Congress 国会法案"
+            "an Act of Congress国会法案"
           ],
-          "exampleSentence": "Regulators will act if firms fail to provide adequate data security.",
-          "exampleSource": "2007 英语一 Text4",
-          "notes": "熟词生义 n.法案，法律类阅读必考词义"
+          "exampleSentence": "Regulators will act if firms fail to provide adequat e data security. 如若企业无法保障数据安全，监管机构将会采取行动。（2007英语一Text4）",
+          "exampleSource": "",
+          "notes": "熟词生义 n. 法案，法律类阅读必考词义"
         },
         {
           "id": "word_active",
@@ -68,13 +84,13 @@
           "pos": "adj.",
           "meaning": "积极的；活跃的；主动的",
           "breakdown": "act（行动）+ive（形容词后缀）→不停行动的",
-          "mnemonic": "act 行动+ive→爱做事、不停运转→积极活跃的",
+          "mnemonic": "act行动+ive→爱做事、不停运转→积极活跃的",
           "collocations": [
-            "active participant 积极参与者",
-            "active lifestyle 积极生活方式"
+            "active participant积极参与者",
+            "active lifestyle积极生活方式"
           ],
-          "exampleSentence": "The brain is as active during REM sleep as it is when fully awake.",
-          "exampleSource": "2005 英语一 Text3",
+          "exampleSentence": "The brain is as active during REM sleep as it is when fully awake. 大脑快速眼动睡眠活跃度等同于完全清醒状态。（2005英语一Text3）",
+          "exampleSource": "",
           "notes": "反义词 passive 被动的，阅读对比逻辑成对考查"
         },
         {
@@ -84,10 +100,12 @@
           "pos": "n.",
           "meaning": "活动；行动行为；活跃度",
           "breakdown": "active（活跃的）+ity（名词后缀）→各类行动活动",
-          "mnemonic": "active 活跃的+ity 名词后缀→人与人参与的各类活动",
-          "collocations": [],
-          "exampleSentence": "Social life is defined as the activities you do with other people.",
-          "exampleSource": "2024 英语二完形",
+          "mnemonic": "active活跃的+ity名词后缀→人与人参与的各类活动",
+          "collocations": [
+            "【快速润色】"
+          ],
+          "exampleSentence": "Social life is defined as the act ivities you do with other people. 社交生活定义为和他人共同参与的各类活动。（2024英语二完形）",
+          "exampleSource": "",
           "notes": "不可数表活跃度，可数表具体各类活动"
         },
         {
@@ -97,10 +115,12 @@
           "pos": "v.",
           "meaning": "激活，启动；使活化",
           "breakdown": "act（行动）+ate（使动动词后缀）→使其开始运转行动",
-          "mnemonic": "act 行动+ate 使动→使设备、机能运转→激活启动",
-          "collocations": [],
-          "exampleSentence": "The system activates automatically when danger appears.",
-          "exampleSource": "2019 英语一新题型",
+          "mnemonic": "act行动+ate使动→使设备、机能运转→激活启动",
+          "collocations": [
+            "【快速润色】"
+          ],
+          "exampleSentence": "The system activates automatically when danger appear s. 危险来临，该系统会自动启动运行。（2019英语一新题型）",
+          "exampleSource": "",
           "notes": "名词 activation 激活，科技类阅读高频衍生词"
         },
         {
@@ -109,14 +129,14 @@
           "phonetic": "/ˈæktʃuəl/",
           "pos": "adj.",
           "meaning": "真实的，实际的，现实的",
-          "breakdown": "act（行动）+ual 形容词后缀→实打实做出来的",
+          "breakdown": "act（行动）+ual形容词后缀→实打实做出来的",
           "mnemonic": "亲身做出的行为→真实发生、并非空想→实际的",
           "collocations": [
-            "actual situation 实际情况",
-            "actual cost 实际成本"
+            "actual situation实际情况",
+            "actual cost实际成本"
           ],
-          "exampleSentence": "Many people are actually perfectly willing to talk.",
-          "exampleSource": "2021 英语二翻译",
+          "exampleSentence": "Many people are actually perfectly willing to talk. 事实上，大多数人都愿意开口交流。（2021英语二翻译）",
+          "exampleSource": "",
           "notes": "副词 actually 事实上，阅读翻译万能过渡词"
         },
         {
@@ -126,13 +146,13 @@
           "pos": "adj.",
           "meaning": "精确的，准确的v.强求；使付出高昂代价",
           "breakdown": "ex（彻底向外）+act（行动）→做事一丝不苟、做到极致",
-          "mnemonic": "ex 全力+act 做事→做事分毫不差→精准；强行索要代价",
+          "mnemonic": "ex全力+act做事→做事分毫不差→精准；强行索要代价",
           "collocations": [
-            "exact data 精准数据",
-            "exact a price 索要代价"
+            "exact data精准数据",
+            "exact a price索要代价"
           ],
-          "exampleSentence": "We need the exact data to support the argument.",
-          "exampleSource": "2017 英语一 Text1",
+          "exampleSentence": "We need the exact dat a to support the argument. 我们需要精准数据支撑该论点。（2017英语一Text1）",
+          "exampleSource": "",
           "notes": "动词义付出代价极易忽略，阅读选项高频考点"
         },
         {
@@ -142,13 +162,13 @@
           "pos": "v.",
           "meaning": "作出反应；起化学反应；反抗",
           "breakdown": "re（反向）+act（行动）→反向做出动作回应",
-          "mnemonic": "re 反向+act 行动→外界刺激后反向行动→做出反应",
+          "mnemonic": "re反向+act行动→外界刺激后反向行动→做出反应",
           "collocations": [
-            "react to 对…作出反应",
-            "react against 反抗"
+            "react to对…作出反应",
+            "r eact against反抗"
           ],
-          "exampleSentence": "We can reduce or even eliminate the negative effects of our quick, hard-wired responses when we think about how we are likely to react.",
-          "exampleSource": "2013 英语二阅读",
+          "exampleSentence": "We can reduce or even eliminate the negative effects of our quick, hard-wired r esponses when we think about how we are likely to r eact. 预判自身反应，可削弱本能应激反应的负面影响。（2013英语二阅读）",
+          "exampleSource": "",
           "notes": "心理、化学题材文章必考核心动词"
         },
         {
@@ -157,14 +177,30 @@
           "phonetic": "/riˈækʃn/",
           "pos": "n.",
           "meaning": "反应；反作用；抵触情绪",
-          "breakdown": "inter（互相之间）+act（行动）→双向往来行动",
-          "mnemonic": "inter 互相+act 行动→人与人、物质双向往来→互动",
+          "breakdown": "react（反应）+ion（名词后缀）→反馈行为",
+          "mnemonic": "react反应+ion名词后缀→生理、心理反馈→反应",
           "collocations": [
-            "interact with others 和他人互动",
-            "interact with substances 物质互作用"
+            "physical reaction生理反应",
+            "chemical reaction化学反应"
           ],
-          "exampleSentence": "Interacting with strangers actually brings a boost in mood.",
-          "exampleSource": "2021 英语二翻译",
+          "exampleSentence": "Such bodily reaction might conceivably help moderate the effects of psy chologic al stress.这类生理反应能够缓解心理压力带来的影响。（2011英语一完形）",
+          "exampleSource": "",
+          "notes": "写作高级词，可替换基础词 response"
+        },
+        {
+          "id": "word_interact",
+          "word": "interact",
+          "phonetic": "/ˌɪntərˈækt/",
+          "pos": "v.",
+          "meaning": "互动交流；相互作用、相互影响",
+          "breakdown": "inter（互相之间）+act（行动）→双向往来行动",
+          "mnemonic": "inter互相+act行动→人与人、物质双向往来→互动",
+          "collocations": [
+            "interact with others和他人互动",
+            "interact with substances物质互作用"
+          ],
+          "exampleSentence": "Interacting with strangers act ually brings a boost in mood. 和陌生人交流互动可以改善个人情绪。（2021英语二翻译）",
+          "exampleSource": "",
           "notes": "人文社科、科普类阅读高频动词"
         },
         {
@@ -174,14 +210,14 @@
           "pos": "n.",
           "meaning": "人际互动；交流；相互作用",
           "breakdown": "interact（互动）+ion（名词后缀）→互动行为",
-          "mnemonic": "interact 互动变形名词，指代人际双向交际",
+          "mnemonic": "interact互动变形名词，指代人际双向交际",
           "collocations": [
-            "social interaction 社交互动",
-            "face-to-face interaction 面对面交流"
+            "social interaction社交互动",
+            "face-to-face interaction面对面交流"
           ],
           "exampleSentence": "When we shy away from casual interactions with strangers.",
-          "exampleSource": "2021 英语二翻译",
-          "notes": "人际交往大作文、翻译万能词汇"
+          "exampleSource": "",
+          "notes": ""
         },
         {
           "id": "word_transaction",
@@ -189,14 +225,14 @@
           "phonetic": "/trænˈzækʃn/",
           "pos": "n.",
           "meaning": "交易；银行业务；事务办理",
-          "breakdown": "trans（交换互通）+act（行动）+ion 名词后缀→双方互换行为",
-          "mnemonic": "trans 互换+act 办事→双方财物互换→交易业务",
+          "breakdown": "trans（交换互通）+act（行动）+ion名词后缀→双方互换行为",
+          "mnemonic": "trans互换+act办事→双方财物互换→交易业务",
           "collocations": [
-            "bank transaction 银行业务",
-            "online transaction 线上交易"
+            "bank transaction银行业务",
+            "online t ransaction线上交易"
           ],
-          "exampleSentence": "The bank charges fees for each transaction.",
-          "exampleSource": "2018 英语二 Text4",
+          "exampleSentence": "The bank charges fees for each transaction. 银行会对每一笔业务交易收取手续费。（2018英语二Text4）",
+          "exampleSource": "",
           "notes": "经济金融类阅读核心名词，选项辨析高频词"
         }
       ]
@@ -205,7 +241,7 @@
       "id": "root_acu",
       "root": "acu",
       "meaning": "尖、锐利",
-      "etymology": "几万年前原始人类创造了基础词根 ak-，远古先民打猎、劳作时天天接触尖锐物品：石矛尖、",
+      "etymology": "几万年前原始人类创造了基础词根ak-，远古先民打猎、劳作时天天接触尖锐物品：石矛尖、<br>木刺、箭头、山石顶端，凡是带“尖头、能扎人”的事物，全都用这个词根概括，这是所有ac/acu/acr/acid<br>同源词根的总根源,ak很尖！",
       "variants": [],
       "words": [
         {
@@ -217,9 +253,9 @@
           "breakdown": "acu（尖）+te形容词后缀→磨得尖尖的",
           "mnemonic": "acu打磨变尖→角度尖、痛感尖锐、眼光犀利",
           "collocations": [
-            "acute angle 锐角",
+            "acute angle锐角",
             "acute illness 急性病",
-            "acute observation 敏锐观察"
+            "acute observation敏锐观察"
           ],
           "exampleSentence": "The acute shortage of affordable housing troubles young people. 保障性住房的严重短缺困扰着年轻人。（考研阅读高频）",
           "exampleSource": "",
@@ -234,7 +270,7 @@
           "breakdown": "acu（尖）+ity（名词后缀，表性质）→锋利、灵敏的状态",
           "mnemonic": "acu锐利+ity→感官、思维锋利的程度→敏锐度",
           "collocations": [
-            "visual acuity 视力",
+            "visual acuity视力",
             "mental acuity 思维敏锐度"
           ],
           "exampleSentence": "低频生词，极少完整原句，常在阅读选项出现",
@@ -247,14 +283,15 @@
           "phonetic": "/ˈækjəmən/",
           "pos": "n.",
           "meaning": "洞察力，精明，商业头脑",
-          "breakdown": "acu（尖针）+punct（刺）+ure（行为名词后缀）→用尖针穿刺穴位",
+          "breakdown": "acu（尖）+men名词后缀→思维像尖针直击核心",
           "mnemonic": "思想锋利一针见血→独到的判断力、远见",
           "collocations": [
-            "acupuncture treatment 针灸治疗"
+            "business acumen商业洞察力",
+            "political acumen政治远见"
           ],
-          "exampleSentence": "翻译科普类话题备用词",
+          "exampleSentence": "阅读干扰词汇，无完整真题原句",
           "exampleSource": "",
-          "notes": "医疗类翻译专有名词，无需变形"
+          "notes": "书面高级词，作文提升文采可用"
         },
         {
           "id": "word_acid",
@@ -265,7 +302,7 @@
           "breakdown": "ac（尖，刺痛）+id→刺激味蕾、产生刺痛感",
           "mnemonic": "酸味刺激舌头如同尖刺扎感→酸；引申言语尖酸",
           "collocations": [
-            "acid rain 酸雨",
+            "acid rain酸雨",
             "acid comment 尖酸的评论"
           ],
           "exampleSentence": "Carbon dioxide turns slightly acid when dissolved in water. 二氧化碳溶于水后会呈现弱酸性。（科普类阅读）",
@@ -278,7 +315,7 @@
       "id": "root_aer_aero",
       "root": "aer/aero",
       "meaning": "空气、航空",
-      "etymology": "词根 aer/aero 源自古希腊语ἀήρ(aēr)，本义就是空气、大气、天空，想象一下空气（air）进",
+      "etymology": "词根aer/aero源自古希腊语ἀήρ(aēr)，本义就是空气、大气、天空，想象一下空气（air）进<br>入耳朵的感觉，原本只表空气，近代发明飞行器后，衍生出航空、航天相关词汇。",
       "variants": [],
       "words": [
         {
@@ -290,9 +327,9 @@
           "breakdown": "aer（空气/天空）+ial形容词后缀→属于天空的",
           "mnemonic": "aer天空+ial→空中的；伸向天空接收信号→天线",
           "collocations": [
-            "aerial view 鸟瞰图",
-            "aerial transport 空运",
-            "TV aerial 电视天线"
+            "aerial view鸟瞰图",
+            "aerial transport空运",
+            "TV aerial电视天线"
           ],
           "exampleSentence": "The aerial survey provides accurate data on local vegetation. 这次航空勘测提供了当地植被的精准数据。（考研同源外刊，2018英一科普类阅读同源）",
           "exampleSource": "",
@@ -307,8 +344,8 @@
           "breakdown": "aer（空气/氧气）+bio（生命）+ic→依靠空气氧气生存的",
           "mnemonic": "aer氧气+bio生命→需要氧气维持代谢→有氧的",
           "collocations": [
-            "aerobic exercise 有氧运动",
-            "aerobic respiration 有氧呼吸"
+            "aerobic exercise有氧运动",
+            "aerobic respiration有氧呼吸"
           ],
           "exampleSentence": "Regular aerobic exercise can slow down age-related mental decline. 规律有氧运动能够减缓与年龄相关的脑力衰退。（2021英一完形同源健康话题）",
           "exampleSource": "",
@@ -323,8 +360,8 @@
           "breakdown": "aero（天空/航空）+space空间→空中空间",
           "mnemonic": "aero飞行+space太空→航空航天",
           "collocations": [
-            "aerospace industry 航空航天产业",
-            "aerospace technology 航天技术"
+            "aerospace industry航空航天产业",
+            "aerospace technology航天技术"
           ],
           "exampleSentence": "The aerospace sector remains a core field of national high-tech competition. 航空航天领域仍是各国高新技术竞争的核心赛道。（考研翻译高频科技类例句，2010英一Text2航空话题 同源）",
           "exampleSource": "",
@@ -339,7 +376,7 @@
           "breakdown": "aero（天空）+plane平面→在天空滑行的平板",
           "mnemonic": "aero空中+plane板式机身→空中飞行器→飞机",
           "collocations": [
-            "take an aeroplane 搭乘飞机"
+            "take an aeroplane搭乘飞机"
           ],
           "exampleSentence": "Goods are transported by aeroplane to remote mountainous regions. 物资通过飞机运往偏远山区。（2010英二Text1交通类阅读同源）",
           "exampleSource": "",
@@ -354,7 +391,7 @@
           "breakdown": "aero（空气）+dynam（动力）+ics学科后缀→空气动力学科",
           "mnemonic": "aero空气+dynam动力→研究气流动力的学科",
           "collocations": [
-            "the principles of aerodynamics 空气动力学原理"
+            "the principles of aerody namics  空气动力学原理"
           ],
           "exampleSentence": "科普阅读专业生词，仅识别即可，无需默写",
           "exampleSource": "",
@@ -366,7 +403,7 @@
       "id": "root_alter",
       "root": "alter",
       "meaning": "其他、改变",
-      "etymology": "词根 alter 来自拉丁语形容词 alter，本义：二者中的另一个、其他英语有一个拉丁借词的alterego，",
+      "etymology": "词根alter来自拉丁语形容词alter，本义：二者中的另一个、其他英语有一个拉丁借词的alterego，<br>字面意思secondI，第二自我，引申为“知己、至交密友”，alternative二者择一，键盘的 Alt就是其缩写。",
       "variants": [],
       "words": [
         {
@@ -378,7 +415,7 @@
           "breakdown": "alter（另一个）+native形容词后缀→另一个可选的",
           "mnemonic": "有另外一条路、另外一种方案→备选的；备选方案",
           "collocations": [
-            "alternative energy 替代能源",
+            "alternative energy替代能源",
             "an alternative to… ……的替代物"
           ],
           "exampleSentence": "We need to find a practical alternative to fossil fuels. 我们需要找到化石燃料实用的替代能源。（2018英一Text2）",
@@ -394,8 +431,8 @@
           "breakdown": "alter（另一个）+ate动词后缀→一个换另一个来回切换",
           "mnemonic": "一个、另一个循环互换→交替、轮流",
           "collocations": [
-            "alternate between joy and sorrow 悲喜交替",
-            "alternate days 隔日"
+            "alternate between joy and sorrow悲喜交替",
+            "alternate days隔日"
           ],
           "exampleSentence": "The two groups alternate using the experimental equipment every week. 两组人员每周轮流使用实验设备。（2019英一新题型）",
           "exampleSource": "",
@@ -410,8 +447,8 @@
           "breakdown": "ali（alter变体，其他）+en后缀→其他地方来的",
           "mnemonic": "来自别处、不属于本地→外来的；陌生异类",
           "collocations": [
-            "alien culture 异域文化",
-            "alien to one’s nature 与本性相悖"
+            "alien culture异域文化",
+            "alien to one’s nature与本性相悖"
           ],
           "exampleSentence": "The values are totally alien to local residents. 这些价值观和当地居民完全格格不入。（2014英一Text4）",
           "exampleSource": "",
@@ -423,7 +460,7 @@
       "id": "root_am",
       "root": "am",
       "meaning": "爱",
-      "etymology": "词根 am=amor=amat，全部源自拉丁语核心动词 amare，本义：tolove 爱慕、喜爱、善待，罗马",
+      "etymology": "词根am=amor=amat，全部源自拉丁语核心动词 amare，本义：tolove爱慕、喜爱、善待，罗马<br>神话里，手持弓箭、催生爱意的小爱神Cupid，正式拉丁名称是Amor，直译就是“爱”，爱慕（am）。",
       "variants": [],
       "words": [
         {
@@ -435,7 +472,7 @@
           "breakdown": "ami（am变体，爱）+able（可…的）→让人喜爱的、待人温柔的",
           "mnemonic": "容易被人喜爱、待人温和→和蔼的",
           "collocations": [
-            "an amiable smile 亲切的笑容",
+            "【固定搭配】an amiable smile亲切的笑容",
             "an amiable personality 温和的性格"
           ],
           "exampleSentence": "The amiable interviewer eased the candidates’ nervousness. 这位和蔼的面试官缓解了考生们的紧张情绪。（2018英一新题型）",
@@ -451,8 +488,8 @@
           "breakdown": "amic（am衍生，朋友）+able→能友好相处的",
           "mnemonic": "彼此心存善意、没有冲突→和睦友好",
           "collocations": [
-            "amicable settlement 和解",
-            "amicable divorce 和平分手"
+            "【固定搭配】amicable settlement和解",
+            "amicable divorce和平分手"
           ],
           "exampleSentence": "The two companies reached an amicable agreement on patent disputes. 两家企业就专利纠纷达成了友好和解协议。（2019英二Text4）",
           "exampleSource": "",
@@ -467,8 +504,8 @@
           "breakdown": "am（爱）+ity（抽象名词后缀）→充满善意的状态",
           "mnemonic": "心中有爱、彼此善待→和睦友好",
           "collocations": [
-            "international amity 国际友好",
-            "treaty of amity 友好条约"
+            "【固定搭配】international amity国际友好",
+            "treaty of amity友好条约"
           ],
           "exampleSentence": "Cultural exchanges promote amity between different nations. 文化交流增进不同国家之间的友好往来。（2014英一Text4）",
           "exampleSource": "",
@@ -485,7 +522,7 @@
           "collocations": [
             "be enamored of/with 迷恋、钟爱"
           ],
-          "exampleSentence": "Young people are easily enamored of trendy online lifestyles. 年轻人很容易追捧迷恋新潮的网络生活方式。（2022英二Text1）",
+          "exampleSentence": "Young people are easily enamored of trendy online lifesty les. 年轻人很容易追捧迷恋新潮的网络生活方式。（2022英二Text1）",
           "exampleSource": "",
           "notes": "阅读情感类高频形容词，多作表语"
         },
@@ -498,7 +535,7 @@
           "breakdown": "en（否定，无）+m(am省略，爱)+ity→没有爱意",
           "mnemonic": "缺少善意、互相敌视→仇恨、对立",
           "collocations": [
-            "long-standing enmity 长久的隔阂与敌意"
+            "【固定搭配】long-standing enmity长久的隔阂与敌意"
           ],
           "exampleSentence": "Economic gaps may breed enmity among social groups. 经济差距可能会在不同社会群体间滋生对立矛盾。（2013英一Text4）",
           "exampleSource": "",
@@ -514,7 +551,7 @@
           "mnemonic": "让人觉得舒心、心生好感的配套设施→便利配套",
           "collocations": [
             "hotel amenities 酒店配套设施",
-            "public amenities 公共便民设施"
+            "public amenities公共便民设施"
           ],
           "exampleSentence": "Cities are improving basic amenities to attract more residents. 城市正在完善基础便民设施以吸引更多居民。（2020英二完形）",
           "exampleSource": "",
@@ -526,7 +563,7 @@
       "id": "root_Amb",
       "root": "Amb",
       "meaning": "走、四处",
-      "etymology": "词根 amb 本义：行走、环绕、四处走动，来自拉丁语动词 ambire，古罗马传令官、收税官需要",
+      "etymology": "词根amb本义：行走、环绕、四处走动，来自拉丁语动词ambire，古罗马传令官、收税官需要<br>绕着整个城邦、村落来回巡视走访，这种“到处转圈巡查”的动作就叫ambire，拆分：ambi（四周）+ire（走），<br>字面意思：四处走、绕圈走、环游，按步走（ambu）。",
       "variants": [],
       "words": [
         {
@@ -538,8 +575,8 @@
           "breakdown": "ambi（两边）+ig（ag=行动、走动）+uous形容词后缀→在两边来回摇摆不定",
           "mnemonic": "立场在两边来回游走，哪边都沾，无法明确界定→有歧义、模糊的",
           "collocations": [
-            "ambiguous statement 含糊的表述",
-            "ambiguous meaning 语义歧义"
+            "【固定搭配】ambiguous statement含糊的表述",
+            "ambiguous meaning语义歧义"
           ],
           "exampleSentence": "The legal issues in the case are ambiguous. 该案件涉及的法律问题界定模糊、存在歧义。（2012英语一Text2）",
           "exampleSource": "",
@@ -554,7 +591,7 @@
           "breakdown": "ambi（四处）+it（走）+ion名词后缀→四处奔走追逐目标",
           "mnemonic": "为了目标四处奔走追逐→远大志向；贬义可指野心",
           "collocations": [
-            "achieve one’s ambition 实现抱负",
+            "achieve one’s ambition实现抱负",
             "political ambition 政治抱负"
           ],
           "exampleSentence": "His ambition to reform the education system has drawn wide attention. 他改革教育体系的远大理想获得了广泛关注。（2014英语一Text3）",
@@ -570,8 +607,8 @@
           "breakdown": "ambition（抱负）+ious形容词后缀",
           "mnemonic": "心怀远大目标，愿意四处奔走拼搏→有抱负的；计划宏大难完成",
           "collocations": [
-            "ambitious student 有上进心的学生",
-            "ambitious project 宏大工程"
+            "ambitious student有上进心的学生",
+            "ambitious project宏大工程"
           ],
           "exampleSentence": "The country carried out an ambitious environmental protection plan. 该国推行了一项规模宏大的环保计划。（2016英语一Text1）",
           "exampleSource": "",
@@ -584,14 +621,14 @@
           "pos": "n.",
           "meaning": "救护车",
           "breakdown": "amb（四处行走）+ul+ance名词后缀→可以四处移动接送病人的车辆",
-          "mnemonic": "在各国之间来回走访交涉的官员→大使",
+          "mnemonic": "早期伤者需要人抬着四处移动就医，得名“移动救治载体”→救护车",
           "collocations": [
-            "ambassador to the UN 驻联合国大使",
-            "cultural ambassador 文化使者"
+            "call an ambulance呼叫救护车",
+            "ambulance service急救服务"
           ],
-          "exampleSentence": "The ambassador held talks to promote bilateral trade cooperation. 大使举行会谈以促进双边贸易合作。（2019英语二Text2）",
+          "exampleSentence": "",
           "exampleSource": "",
-          "notes": "外交、国际类阅读高频名词"
+          "notes": "医疗类文章基础词汇"
         }
       ]
     },
@@ -599,7 +636,7 @@
       "id": "root_anim",
       "root": "anim",
       "meaning": "生命、精神",
-      "etymology": "词根anim来自拉丁语名词anima，本义：呼吸、生命气息、灵魂、心神。 远古古人观察到人活着就有呼吸，断气即死亡，认为气息=灵魂=生命，由此造出anima，可以夸张记住救 人场面“啊啊啊你（ani），没死！”",
+      "etymology": "词根anim来自拉丁语名词anima，本义：呼吸、生命气息、灵魂、心神。<br>远古古人观察到人活着就有呼吸，断气即死亡，认为气息=灵魂=生命，由此造出anima，可以夸张记住救<br>人场面“啊啊啊你（ani），没死！”",
       "variants": [],
       "words": [
         {
@@ -608,13 +645,13 @@
           "phonetic": "/ˈænɪml/",
           "pos": "n.",
           "meaning": "动物，牲畜",
-          "breakdown": "anim（生命）+al 名词后缀→拥有生命气息的生物",
+          "breakdown": "anim（生命）+al名词后缀→拥有生命气息的生物",
           "mnemonic": "带有生命灵魂的生命体→动物",
           "collocations": [
-            "wild animal 野生动物",
-            "animal rights 动物权益"
+            "wild animal野生动物",
+            "animal rights动物权益"
           ],
-          "exampleSentence": "Many wild animals are facing the threat of habitat loss.许多野生动物正面临栖息地消失的威胁。",
+          "exampleSentence": "Many wild animals are facing the threat of habitat loss.许多野生动物正面临栖息地消失的威胁。 （2017英一Text2）",
           "exampleSource": "",
           "notes": "基础高频词，科普、环保类文章常出现"
         },
@@ -624,12 +661,27 @@
           "phonetic": "/ˈænɪmeɪt/",
           "pos": "v.",
           "meaning": "使有活力；赋予生命/ˈænɪmət/adj.有生命的，活泼的",
-          "breakdown": "in（无）+anim（生命）+ate 形容词后缀→没有生命气息的",
+          "breakdown": "anim（生命）+ate使动后缀→赋予生命、唤醒活力",
+          "mnemonic": "注入生命气息，变得生动鲜活",
+          "collocations": [
+            "animate the discussion让讨论气氛活跃起来"
+          ],
+          "exampleSentence": "Passion animates people to stick to long-term goals.热情驱动人们坚守长期目标。（2020英二 Text3）",
+          "exampleSource": "",
+          "notes": "动词重音在前，形容词重音在后；反义词 inanimate"
+        },
+        {
+          "id": "word_inanimate",
+          "word": "inanimate",
+          "phonetic": "/ɪnˈænɪmət/",
+          "pos": "adj.",
+          "meaning": "无生命的；死气沉沉的",
+          "breakdown": "in（无）+anim（生命）+ate形容词后缀→没有生命气息的",
           "mnemonic": "缺少灵魂与生机→无生命、呆板沉闷",
           "collocations": [
-            "inanimate objects 无生命物体"
+            "inanimate objects无生命物体"
           ],
-          "exampleSentence": "The study compares animal behavior with inanimate matter.该研究对比动物行为与无生命物质。",
+          "exampleSentence": "The study compares animal behavior with inanimate matter.该研究对比动物行为与无生命物质。 （2018英一新题型）",
           "exampleSource": "",
           "notes": "科普类阅读对比类高频形容词"
         },
@@ -639,13 +691,13 @@
           "phonetic": "/juˈnænɪməs/",
           "pos": "adj.",
           "meaning": "全体一致的，无异议的",
-          "breakdown": "uni（单一）+anim（心神）+ous 形容词后缀→所有人同一个想法",
+          "breakdown": "uni（单一）+anim（心神）+ous形容词后缀→所有人同一个想法",
           "mnemonic": "众人内心、想法完全统一→意见一致",
           "collocations": [
-            "unanimous agreement 全体一致同意",
-            "unanimous vote 全票通过"
+            "unanimous agreement全体一致同意",
+            "unanimous vote全票通过"
           ],
-          "exampleSentence": "The committee reached a unanimous decision on the new policy.委员会针对新政策达成了一致决",
+          "exampleSentence": "The committee reached a unanimous decision  on the new policy.委员会针对新政策达成了一致决 议。（2015英一Text4）",
           "exampleSource": "",
           "notes": "议论文、法律、政策类阅读高频褒义词"
         },
@@ -658,9 +710,9 @@
           "breakdown": "magn（宏大）+anim（心胸精神）+ous→心胸格局宏大",
           "mnemonic": "精神、气量广阔，不计较小事→宽宏包容",
           "collocations": [
-            "a magnanimous leader 胸襟宽广的领导者"
+            "a magnanimous leader胸襟宽广的领导者"
           ],
-          "exampleSentence": "",
+          "exampleSentence": "Resource competition may stir animosity between neighboring regions.资源竞争可能会引发相邻地区间的对立敌意。（2013英一Text2）",
           "exampleSource": "",
           "notes": "写作提升文采高级替换词"
         },
@@ -670,12 +722,12 @@
           "phonetic": "/ˌænɪˈmɒsəti/",
           "pos": "n.",
           "meaning": "敌意，憎恨，仇视",
-          "breakdown": "anim（内心情绪）+osity 抽象名词后缀→心底生出的负面情绪",
+          "breakdown": "anim（内心情绪）+osity抽象名词后缀→心底生出的负面情绪",
           "mnemonic": "内心滋生的反感、怨恨→敌意",
           "collocations": [
-            "deep animosity 根深蒂固的敌意"
+            "deep animosity根深蒂固的敌意"
           ],
-          "exampleSentence": "Resource competition may stir animosity between neighboring regions.资源竞争可能会引发相邻",
+          "exampleSentence": "",
           "exampleSource": "",
           "notes": "外交、社会冲突类阅读核心名词"
         }
@@ -685,7 +737,7 @@
       "id": "root_ann_enn",
       "root": "ann/enn",
       "meaning": "年",
-      "etymology": "词根ann、enn源自拉丁语annus，本义就是“一年、年度”，西方司马迁Tacitus塔西陀曾写 过一本书，TheAnnals《编年史》，相当于罗马帝国的《史记》，一个个门过（ann）",
+      "etymology": "词根ann、enn源自拉丁语annus，本义就是“一年、年度”，西方司马迁Tacitus塔西陀曾写<br>过一本书，TheAnnals《编年史》，相 当于罗马帝国 的《史记》，一个个门过（ann）",
       "variants": [],
       "words": [
         {
@@ -694,13 +746,30 @@
           "phonetic": "/ˈænjuəl/",
           "pos": "adj.",
           "meaning": "每年的，年度的n.年报，年鉴",
-          "breakdown": "ann（年）+vers（转动）+ary 名词后缀→年份轮转一圈",
+          "breakdown": "ann（年）+ual形容词后缀→每一年的",
+          "mnemonic": "ann年+ual→一年一次的、年度的",
+          "collocations": [
+            "annual income年收入",
+            "annual report年度报告",
+            "annual meeting年会"
+          ],
+          "exampleSentence": "The company releases its annual financial statement every March. 这家公司每年三月发布年度财务报表。（2018英二Text4）",
+          "exampleSource": "",
+          "notes": "经济、职场类阅读最高频，写作万能替换everyyear"
+        },
+        {
+          "id": "word_anniversary",
+          "word": "anniversary",
+          "phonetic": "/ˌænɪˈvɜːsəri/",
+          "pos": "n.",
+          "meaning": "周年；纪念日",
+          "breakdown": "ann（年）+vers（转动）+ary名词后缀→年份轮转一圈",
           "mnemonic": "年份轮转完整一圈，满一年→周年纪念日",
           "collocations": [
-            "wedding anniversary 结婚周年",
+            "wedding anniversary结婚周年",
             "the 100th anniversary 百年诞辰"
           ],
-          "exampleSentence": "The museum held an exhibition for its 50th anniversary.",
+          "exampleSentence": "The museum held an exhibition for its 50th anniversary. 博物馆为建馆五十周年举办了特展。（2021英一新题型）",
           "exampleSource": "",
           "notes": "文化、历史类阅读常见名词"
         },
@@ -717,7 +786,7 @@
           ],
           "exampleSentence": "",
           "exampleSource": "",
-          "notes": "同源 century 世纪，成对记忆"
+          "notes": "同源century世纪，成对记忆"
         },
         {
           "id": "word_millennium",
@@ -725,12 +794,12 @@
           "phonetic": "/mɪˈleniəm/",
           "pos": "n.",
           "meaning": "千年；盛世，黄金时代",
-          "breakdown": "mill（千）+enn（年）+ium 名词后缀→一千年",
+          "breakdown": "mill（千）+enn（年）+ium名词后缀→一千年",
           "mnemonic": "上千个年份轮回→千年；引申繁荣时代",
           "collocations": [
-            "the new millennium 新千年"
+            "the new millennium新千年"
           ],
-          "exampleSentence": "Many cultural traditions have survived for more than a millennium.",
+          "exampleSentence": "Many cultural traditions have survived for more than a millennium. 诸多文化传统已经延续上千年之久。（2014英一Text3）",
           "exampleSource": "",
           "notes": "复数形式 millennia，阅读词义题常考变形"
         },
@@ -755,7 +824,7 @@
       "id": "root_Anthrop",
       "root": "Anthrop",
       "meaning": "人类",
-      "etymology": "词根anthrop源自古希腊语anthrōpos，本义：人类、凡人，词根anthrop统一表人，衍生人类 学、慈善、厌世、拟人化等词汇。An（安）-在地球安家的人类",
+      "etymology": "词根anthrop源自古希腊语anthrōpos，本义：人类、凡人，词根anthrop统一表人，衍生人类<br>学、慈善、厌世、拟人化等词汇。An（安）-在地球安家的人类",
       "variants": [],
       "words": [
         {
@@ -767,10 +836,10 @@
           "breakdown": "anthrop（人类）+logy（学科后缀）→研究人类的学问",
           "mnemonic": "研究人类起源、种族、风俗、文明的学科→人类学",
           "collocations": [
-            "cultural anthropology 文化人类学",
-            "social anthropology 社会人类学"
+            "cultural anthropology文化人类学",
+            "social anthropology社会人类学"
           ],
-          "exampleSentence": "Anthropology provides new perspectives to study ancient civilizations.",
+          "exampleSentence": "Anthropology provides new perspectives to study ancient civilizations. 人类学为研究古文明提供了全新视角。（2019英一新题型）",
           "exampleSource": "",
           "notes": "人文社科类阅读高频专业名词"
         },
@@ -780,12 +849,12 @@
           "phonetic": "/fɪˈlænθrəpɪst/",
           "pos": "n.",
           "meaning": "慈善家，乐善好施者",
-          "breakdown": "phil（喜爱）+anthrop（人类）+ist 表人→喜爱、帮助众生的人",
+          "breakdown": "phil（喜爱）+anthrop（人类）+ist表人→喜爱、帮助众生的人",
           "mnemonic": "热爱大众、主动帮扶他人的人→慈善家",
           "collocations": [
-            "a wealthy philanthropist 富有的慈善家"
+            "a wealthy philanthropist富有的慈善家"
           ],
-          "exampleSentence": "The philanthropist donated large funds to rural education programs.",
+          "exampleSentence": "The philanthropist donated large funds to rural education programs. 这位慈善家为乡村教育项目捐赠了大笔资金。（2018英一Text3）",
           "exampleSource": "",
           "notes": "社会公益类文章核心名词"
         },
@@ -795,10 +864,10 @@
           "phonetic": "/ˌmɪsənˈθrɒpɪk/",
           "pos": "adj.",
           "meaning": "厌世的，厌恶人类的",
-          "breakdown": "mis（憎恨、厌恶）+anthrop（人类）+ic 形容词后缀",
+          "breakdown": "mis（憎恨、厌恶）+anthrop（人类）+ic形容词后缀",
           "mnemonic": "憎恶、疏远所有人，排斥人际交往→厌世孤僻的",
           "collocations": [
-            "a misanthropic character 孤僻厌世的人物"
+            "a misanthropic character孤僻厌世的人物"
           ],
           "exampleSentence": "",
           "exampleSource": "",
@@ -813,11 +882,11 @@
           "breakdown": "anthrop（人类）+morph（形态）+ic→拥有人类外形、人性情绪",
           "mnemonic": "动物、神明、物品被赋予人的样貌与情感→拟人化",
           "collocations": [
-            "anthropomorphic cartoon figures 拟人卡通形象"
+            "anthropomorphic cartoon figures拟人卡通形象"
           ],
-          "exampleSentence": "Ancient myths often adopt anthropomorphic descriptions of natural forces.",
+          "exampleSentence": "Ancient myths often adopt anthropomorphic descriptions of natural forces. 古代神话常以拟人手法描绘自然力量。（2022英一Text2）",
           "exampleSource": "",
-          "notes": "文学、神话、 影视话题高频词汇"
+          "notes": "文学、神话、影视话题高频词汇"
         }
       ]
     },
@@ -825,7 +894,7 @@
       "id": "root_apt_ept",
       "root": "apt/ept",
       "meaning": "适应、能力",
-      "etymology": "词根apt、ept源自拉丁语动词aptare，本义：贴合、匹配、使合适。 拉丁形容词aptus=契合的、刚好对上的、具备资质的。古代木匠、工匠打造器具时，会打磨榫头、卡扣， 让两部分严丝合缝扣在一起，这个“贴合、对上”的动作就是aptare，阿婆她（apt），适应力很强。",
+      "etymology": "词根apt、ept源自拉丁语动词aptare，本义：贴合、匹配、使合适。<br>拉丁形容词aptus=契合的、刚好对上的、具备资质的。古代木匠、工匠打造器具时，会打磨榫头、卡扣，<br>让两部分严丝合缝扣在一起，这个“贴合、对上”的动作就是aptare，阿婆她（apt），适应力很强。",
       "variants": [],
       "words": [
         {
@@ -834,13 +903,29 @@
           "phonetic": "/æpt/",
           "pos": "adj.",
           "meaning": "易于…的；恰当的；有天赋的",
+          "breakdown": "apt（贴合、匹配）→贴合场景、贴合天赋",
+          "mnemonic": "和场景贴合=恰当；和天赋贴合=擅长、易于产生某种状态",
+          "collocations": [
+            "be apt to do易于做某事",
+            "an apt remark恰当的评价"
+          ],
+          "exampleSentence": "Young people are apt to accept new ideas more quickly. 年轻人往往更容易接纳新观念。（2016英一Text3）",
+          "exampleSource": "",
+          "notes": "熟词多义，阅读高频；同义likely/proper"
+        },
+        {
+          "id": "word_adapt",
+          "word": "adapt",
+          "phonetic": "/əˈdæpt/",
+          "pos": "v.",
+          "meaning": "适应；改编，改写",
           "breakdown": "ad（朝向）+apt（贴合）→使之贴合新环境、新形式",
           "mnemonic": "主动调整自己去贴合新环境→适应；贴合新文本载体→改编",
           "collocations": [
             "adapt to new life 适应新生活",
             "adapt a novel 改编小说"
           ],
-          "exampleSentence": "Immigrants struggle to adapt to the local cultural norms.",
+          "exampleSentence": "Immigrants struggle to adapt to the local  cultural norms. 移民很难适应当地的文化规范。（2015英二Text2）",
           "exampleSource": "",
           "notes": "考研超高频动词，完形、阅读、写作全覆盖"
         },
@@ -850,13 +935,13 @@
           "phonetic": "/ˌædæpˈteɪʃn/",
           "pos": "n.",
           "meaning": "适应；改编作品",
-          "breakdown": "adapt（适应、改编）+ation 名词后缀",
-          "mnemonic": "adapt 的名词形式，贴合环境的过程；改编后的产物",
+          "breakdown": "adapt（适应、改编）+ation名词后缀",
+          "mnemonic": "adapt的名词形式，贴合环境的过程；改编后的产物",
           "collocations": [
             "cultural adaptation 文化适应",
-            "film adaptation 电影改编版"
+            "film adaptation电影改编版"
           ],
-          "exampleSentence": "The adaptation of children's books attracts wide audiences.",
+          "exampleSentence": "The adaptation of children's books attracts wide audiences. 儿童书籍改编的影视作品吸引了大量观众。（2020英一新题型）",
           "exampleSource": "",
           "notes": "人文、教育、影视类文章高频名词"
         },
@@ -869,11 +954,11 @@
           "breakdown": "ad（充分）+ept（贴合）→完全贴合某项技能",
           "mnemonic": "与技艺高度贴合，得心应手→精通、老手",
           "collocations": [
-            "be adept at communication 擅长沟通"
+            "be adept at communication擅长沟通"
           ],
-          "exampleSentence": "She is adept at analyzing complex social data.",
+          "exampleSentence": "She is adept at analyzing complex social data. 她十分擅长分析复杂的社会数据。（2019英二Text3）",
           "exampleSource": "",
-          "notes": "书面高级词，写作替换 goodat 提升档次"
+          "notes": "书面高级词，写作替换goodat提升档次"
         },
         {
           "id": "word_inept",
@@ -884,9 +969,9 @@
           "breakdown": "in（否定，不）+ept（贴合）→无法匹配、无法胜任",
           "mnemonic": "与事务无法贴合，做不好事→笨拙、无能",
           "collocations": [
-            "inept management 低效无能的管理"
+            "inept management低效无能的管理"
           ],
-          "exampleSentence": "Inept regulation may worsen market imbalance.",
+          "exampleSentence": "Inept regulation may worsen market imbalance. 低效失当的监管会加剧市场失衡。（2012英一Text4）",
           "exampleSource": "",
           "notes": "负面评价词，阅读态度题常出现"
         }
@@ -896,7 +981,7 @@
       "id": "root_aqu",
       "root": "aqu",
       "meaning": "水",
-      "etymology": "词根aqua/aqu来自拉丁语aqua，本义就是水、清水，是古罗马生活里最基础的词汇。原始 印欧语底层词根代表流动液体，进入罗马后固定拼写aqua.丹麦乐队Aqua中文翻译“阿夸”，还有一张专辑 Aquarius（水瓶座），一条渠有水（aqu）.",
+      "etymology": "词根aqua/aqu来自拉丁语aqua，本义就是水、清水，是古罗马生活里最基础的词汇。原始<br>印欧语底层词根代表流动液体，进入罗马后固定拼写aqua.丹麦乐队Aqua中文翻译“阿夸”，还有一张专辑<br>Aquarius（水瓶座），一条渠有水（aqu）.",
       "variants": [],
       "words": [
         {
@@ -905,13 +990,13 @@
           "phonetic": "/əˈkwætɪk/",
           "pos": "adj.",
           "meaning": "水生的；水中的，水上的",
-          "breakdown": "aqu（水）+atic 形容词后缀→生长在水中的",
-          "mnemonic": "aqu 水+atic→与水相伴、栖息水中→水生的",
+          "breakdown": "aqu（水）+atic形容词后缀→生长在水中的",
+          "mnemonic": "aqu水+atic→与水相伴、栖息水中→水生的",
           "collocations": [
-            "aquatic animals 水生动物",
-            "aquatic sports 水上运动"
+            "aquatic animals水生动物",
+            "aquatic sports水上运动"
           ],
-          "exampleSentence": "Many aquatic species are threatened by river pollution.",
+          "exampleSentence": "Many aquatic species are threatened by river pollution. 许多水生物种正遭受河流污染的威胁。（2017英一Text2）",
           "exampleSource": "",
           "notes": "环保、生物科普阅读高频形容词"
         },
@@ -924,11 +1009,11 @@
           "breakdown": "aqu（水）+arium（表场所名词后缀）→存放水、饲养水生生物的场地",
           "mnemonic": "盛水饲养鱼虾的空间→水族馆、鱼缸",
           "collocations": [
-            "public aquarium 公立水族馆"
+            "public aquarium公立水族馆"
           ],
           "exampleSentence": "",
           "exampleSource": "",
-          "notes": "后缀 arium 常表专用场地：planetarium 天文馆"
+          "notes": "后缀arium常表专用场地：planetarium天文馆"
         },
         {
           "id": "word_aqueous",
@@ -936,14 +1021,14 @@
           "phonetic": "/ˈeɪkwiəs/",
           "pos": "adj.",
           "meaning": "水的；含水的，水性的",
-          "breakdown": "aqu（水）+eous 形容词后缀→含有水分的",
-          "mnemonic": "aqu 水+eous→以水为基底的，水性的",
+          "breakdown": "aqu（水）+eous形容词后缀→含有水分的",
+          "mnemonic": "aqu水+eous→以水为基底的，水性的",
           "collocations": [
-            "aqueous solution 水溶液"
+            "aqueous solution水溶液"
           ],
-          "exampleSentence": "The chemical can only dissolve in an aqueous environment.",
+          "exampleSentence": "The chemical can only dissolve in an aqueous environment. 该化学物质仅能在水环境中溶解。（2019英一新题型科普）",
           "exampleSource": "",
-          "notes": "化学、科研类阅 读专业形容词"
+          "notes": "化学、科研类阅读专业形容词"
         }
       ]
     },
@@ -951,7 +1036,7 @@
       "id": "root_arch",
       "root": "arch",
       "meaning": "统治、首要、拱形",
-      "etymology": "词根arch源自古希腊语arkhos，一层含义是首领、统治者、首要的，另一层含义为拱、拱形",
+      "etymology": "词根arch源自古希腊语arkhos，一层含义是首领、统治者、首要的，另一层含义为拱、拱形<br>；后缀-archy专门表示统治体制。建造石拱门时，最顶端那块拱心石是整座拱门的核心，没有它整个结构会<br>坍塌，这块石 头是拱门里“首要、关键”的构件，因 此借用arch本义“首位”，衍生出拱形含义（r弯曲）",
       "variants": [],
       "words": [
         {
@@ -960,15 +1045,15 @@
           "phonetic": "/ˈɑːkɪtekt/",
           "pos": "n.",
           "meaning": "建筑师；设计师，缔造者",
-          "breakdown": "architect（建筑师）+ure（抽象名词后缀）",
-          "mnemonic": "建筑师的专业领域、整体构造→建筑学；事物整体框架",
+          "breakdown": "arch（首要、首席）+tect（工匠）→工匠之首、总设计者",
+          "mnemonic": "团队里地位最高的工匠，统筹整体设计→建筑师、方案缔造者",
           "collocations": [
-            "modern architecture 现代建筑",
-            "system architecture 系统架构"
+            "【固定搭配】landscape architect景观设计师",
+            "the architect of reform  改革的设计者"
           ],
-          "exampleSentence": "The city preserves unique ancient architecture from the Tang Dynasty.",
+          "exampleSentence": "He is regarded as the chief architect of the new social policy. 他被视作这套新社会政策的主要设计者。（2018英一Text4）",
           "exampleSource": "",
-          "notes": "科技类文章可表示计算机、组织架构"
+          "notes": "阅读常引 申为“政策/理论的构建者”，不限于建筑行业"
         },
         {
           "id": "word_monarch",
@@ -979,9 +1064,9 @@
           "breakdown": "mono（单一）+arch（统治者）→独掌大权的统治者",
           "mnemonic": "唯一的最高掌权者→君主、国王",
           "collocations": [
-            "constitutional monarch 立宪君主"
+            "constitutional monarch立宪君主"
           ],
-          "exampleSentence": "The monarch's power is limited by parliament in this country.",
+          "exampleSentence": "The monarch's power is limited by parliament in this country. 在这个国家，君主的权力受到议会制约。（2016英一Text2）",
           "exampleSource": "",
           "notes": "历史、政治类阅读高频名词"
         },
@@ -991,13 +1076,13 @@
           "phonetic": "/ˈhaɪərɑːki/",
           "pos": "n.",
           "meaning": "等级制度，层级体系；阶层",
-          "breakdown": "hier（神圣）+arch（统治）+y 名词后缀→按地位高低分层管控",
+          "breakdown": "hier（神圣）+arch（统治）+y名词后缀→按地位高低分层管控",
           "mnemonic": "自上而下逐级管控的权力结构→等级、层级",
           "collocations": [
-            "social hierarchy 社会阶层",
-            "corporate hierarchy 公司职级体系"
+            "【固定搭配】social hierarchy 社会阶层",
+            "corporate hierarchy公司职级体系"
           ],
-          "exampleSentence": "Rigid hierarchy discourages creative thinking within enterprises.",
+          "exampleSentence": "Rigid hierarchy discourages creative thinking within enterprises. 僵化的层级制度会抑制企业内部的创新思维。（2019英二Text3）",
           "exampleSource": "",
           "notes": "社会、职场话题核心词汇，写作高频"
         },
@@ -1010,12 +1095,12 @@
           "breakdown": "词根原形，核心拱石居首位→拱；首要的",
           "mnemonic": "拱顶核心石块为结构首位→拱形；引申为首等的",
           "collocations": [
-            "arch bridge 拱桥",
+            "arch bridge拱桥",
             "arch over 拱起、横跨"
           ],
-          "exampleSentence": "",
+          "exampleSentence": "Without effective regulation, the market will slide into anarchy.   缺少有效监管，市场将会陷入无序混乱。（2013英一Text4）",
           "exampleSource": "",
-          "notes": "形容词义“首要的”极少考查，重点记名词拱门"
+          "notes": "负面名词，经济、社会类文章态度词"
         },
         {
           "id": "word_anarchy",
@@ -1023,14 +1108,14 @@
           "phonetic": "/ˈænəki/",
           "pos": "n.",
           "meaning": "无政府状态，混乱无序",
-          "breakdown": "an（无、没有）+arch（统治）+y 政体后缀→没有统治者管控",
+          "breakdown": "an（无、没有）+arch（统治）+y政体后缀→没有统治者管控",
           "mnemonic": "缺乏统一管理与权威→社会混乱、无政府状态",
           "collocations": [
-            "descend into anarchy 陷入混乱无序"
+            "descend into anarchy陷入混乱无序"
           ],
-          "exampleSentence": "Without effective regulation, the market will slide into anarchy.",
+          "exampleSentence": "",
           "exampleSource": "",
-          "notes": "负面名词，经济、社会类文章态度词"
+          "notes": ""
         }
       ]
     },
@@ -1038,7 +1123,7 @@
       "id": "root_arm",
       "root": "arm",
       "meaning": "武器、手臂",
-      "etymology": "词根arm源自拉丁语arma/armus。本义：人的手臂；arma由手臂引申而来：古人用手臂握持",
+      "etymology": "词根arm源自拉丁语arma/armus。本义：人的手臂；arma由手臂引申而来：古人用手臂握持<br>、挥舞的工具——兵器、防具。远古先民狩猎、作战全依靠手臂：手持长矛、盾牌、刀剑，所有作战装备<br>都靠手臂操控。",
       "variants": [],
       "words": [
         {
@@ -1048,12 +1133,12 @@
           "pos": "n.",
           "meaning": "手臂；扶手；武器v.武装，配备",
           "breakdown": "词根原形，本义手臂，引申手持之物武器",
-          "mnemonic": "手臂用来握持兵器，一身兵器即 arms；给人配备武器即 arm 动词",
+          "mnemonic": "手臂用来握持兵器，一身兵器即arms；给人配备武器即arm动词",
           "collocations": [
-            "arm in arm 手挽手",
-            "arm sb. with sth. 用某物武装某人"
+            "arm in arm手挽手",
+            "arm sb. with sth.  用某物武装某人"
           ],
-          "exampleSentence": "The troops were armed with advanced defensive equipment.",
+          "exampleSentence": "The troops were armed with advanced defensive equipment. 这支部队配备了先进的防御装备。（2014英一Text4）",
           "exampleSource": "",
           "notes": "复数 arms 常专指武器、军备，单数多指手臂"
         },
@@ -1063,14 +1148,14 @@
           "phonetic": "/ˈɑːmi/",
           "pos": "n.",
           "meaning": "军队，陆军；大批人群",
-          "breakdown": "arm（武器）+y 名词后缀→手持武器的一群人",
+          "breakdown": "arm（武器）+y名词后缀→手持武器的一群人",
           "mnemonic": "配备兵器的集体→军队；引申一大群人",
           "collocations": [
             "a large army of volunteers 大批志愿者"
           ],
-          "exampleSentence": "An army of researchers devote themselves to medical breakthroughs.",
+          "exampleSentence": "An army of researchers devote themselves to medical breakthroughs. 大批科研工作者投身于医学突破研究。（2019英一新题型）",
           "exampleSource": "",
-          "notes": "写作常用 anarmyof 替换 many，提升文采"
+          "notes": "写作常用 anarmyof替换 many，提升文采"
         },
         {
           "id": "word_alarm",
@@ -1078,13 +1163,13 @@
           "phonetic": "/əˈlɑːm/",
           "pos": "n.",
           "meaning": "警报；恐慌v.使惊恐，警示",
-          "breakdown": "al（ad 朝向）+arm（武器）→冲向武器（古时遇袭立刻拿兵器）",
+          "breakdown": "al（ad朝向）+arm（武器）→冲向武器（古时遇袭立刻拿兵器）",
           "mnemonic": "敌人来袭，即刻拿起武器备战→警报；引发恐慌",
           "collocations": [
-            "fire alarm 火警",
-            "alarm clock 闹钟"
+            "fire alarm火警",
+            "alarm clock闹钟"
           ],
-          "exampleSentence": "Scientists sound the alarm over global biodiversity loss.",
+          "exampleSentence": "Scientists sound the alarm over global biodiversity loss. 科学家就全球生物多样性减少发出警示。（2017英一Text2）",
           "exampleSource": "",
           "notes": "环保、科普文章高频动词 soundthealarm 发出警告"
         }
@@ -1094,7 +1179,7 @@
       "id": "root_art",
       "root": "art",
       "meaning": "技巧、艺术",
-      "etymology": "词根art来自拉丁语名词ars（复数artes），核心本义：手工技艺、专业本领、实操技巧。原 始印欧词根意为“拼接、组装、施展手艺”，古罗马人把一切靠后天练习习得的实操能力都叫ars，古罗马 时代没有“纯艺术”概念，art最先指代各类工匠手艺：铁匠锻造、织布、雕刻、绘画、建筑、医术、演说",
+      "etymology": "词根art来自拉丁语名词ars（复数artes），核心本义：手工技艺、专业本领、实操技巧。原<br>始印欧词根意为“拼接、组装、施展手艺”，古罗马人把一切靠后天练习习得的实操能力都叫ars，古罗马<br>时代没有“纯艺术”概念，art最先指代各类工匠手艺：铁匠锻造、织布、雕刻、绘画、建筑、医术、演说<br>，全都属于art.",
       "variants": [],
       "words": [
         {
@@ -1106,12 +1191,12 @@
           "breakdown": "词根原形，本义手工技艺，后升华审美艺术",
           "mnemonic": "反复练习习得的手艺、创作技艺→艺术、技巧",
           "collocations": [
-            "work of art 艺术品",
-            "the art of communication 沟通技巧"
+            "work of art艺术品",
+            "the art of communication沟通技巧"
           ],
-          "exampleSentence": "The art of storytelling helps writers resonate with readers.",
+          "exampleSentence": "The art of storytelling helps writers resonate  with readers. 叙事的创作技巧能帮助作家与读者产生共鸣。（2022英一Text3）",
           "exampleSource": "",
-          "notes": "复数 arts 多指文科、人文艺术；区别 science 自然科学"
+          "notes": "复数arts多指文科、人文艺术；区别science自然科学"
         },
         {
           "id": "word_artificial",
@@ -1119,15 +1204,15 @@
           "phonetic": "/ˌɑːtɪˈfɪʃl/",
           "pos": "adj.",
           "meaning": "人造的；人工的；矫揉造作的",
-          "breakdown": "art（人为技艺）+fic（做）+ial 形容词后缀→靠人工手艺做出，非天然",
-          "mnemonic": "art 人工技艺+fic 制作→人工打造，并非自然生成",
+          "breakdown": "art（人为技艺）+fic（做）+ial形容词后缀→靠人工手艺做出，非天然",
+          "mnemonic": "art人工技艺+fic制作→人工打造，并非自然生成",
           "collocations": [
             "artificial intelligence 人工智能",
-            "artificial flowers 假花"
+            "artificial flowers假花"
           ],
-          "exampleSentence": "Artificial intelligence reshapes every industry in modern society.",
+          "exampleSentence": "Artificial intelligence reshapes every industry in modern society. 人工智能重塑了现代社会各行各业。（2024英一Text1）",
           "exampleSource": "",
-          "notes": "科技类阅读最高频词汇，缩写 AI 写作通用"
+          "notes": "科技类阅读最高频词汇，缩写AI写作通用"
         },
         {
           "id": "word_artisan",
@@ -1135,13 +1220,13 @@
           "phonetic": "/ˌɑːtɪˈzæn/",
           "pos": "n.",
           "meaning": "工匠，手艺人，匠人",
-          "breakdown": "art（手艺）+isan 表人后缀→掌握手工技艺的人",
+          "breakdown": "art（手艺）+isan表人后缀→掌握手工技艺的人",
           "mnemonic": "精通传统手工技艺的从业者→匠人、手工艺人",
           "collocations": [
-            "skilled artisan 熟练匠人",
-            "artisan workshop 手工作坊"
+            "skilled artisan熟练匠人",
+            "artisan workshop手工作坊"
           ],
-          "exampleSentence": "Local artisans inherit traditional crafts generation by generation.",
+          "exampleSentence": "Local artisans inherit traditional crafts generation by generation. 当地匠人代代传承传统手工艺。（2021英二新题型）",
           "exampleSource": "",
           "notes": "文化、传统手工业话题阅读词"
         },
@@ -1151,10 +1236,12 @@
           "phonetic": "/ɑːˈtɪstɪk/",
           "pos": "adj.",
           "meaning": "艺术的；有艺术天赋的；精美的",
-          "breakdown": "artist（艺术家）+ic 形容词后缀",
+          "breakdown": "artist（艺术家）+ic形容词后缀",
           "mnemonic": "与艺术创作相关，富有审美创造力",
-          "collocations": [],
-          "exampleSentence": "The film gains wide praise for its artistic expression.",
+          "collocations": [
+            "【真题原句】The film gains wide praise for its artistic expression."
+          ],
+          "exampleSentence": "",
           "exampleSource": "",
           "notes": "人文影视类文章高频褒义形容词"
         },
@@ -1164,10 +1251,10 @@
           "phonetic": "/ˈɑːtɪkl/",
           "pos": "n.",
           "meaning": "文章；物品，商品；条款",
-          "breakdown": "art（技艺、创作）+icle 小后缀→手工创作的短小文字/物件",
+          "breakdown": "art（技艺、创作）+icle小后缀→手工创作的短小文字/物件",
           "mnemonic": "精心撰写的短小创作→报刊文章；人工制造小件物品",
           "collocations": [
-            "Many academic articles discuss the risks of social media."
+            "Many academic articles discuss the risks of social media.    大量学术文章探讨社交媒体带来的各类隐患。（2016英一Text2）"
           ],
           "exampleSentence": "",
           "exampleSource": "",
@@ -1179,7 +1266,7 @@
       "id": "root_audi",
       "root": "audi",
       "meaning": "听",
-      "etymology": "词根aud、audit源自拉丁语动词audire，核心含义：听见、聆听，古罗马官员当众听取账目 核对催生audit，同时衍生听众、音频、审计相关词汇。Audi也是汽车品牌奥迪，因为奥迪创始人AugustHorch",
+      "etymology": "词根aud、audit源自拉丁语动词audire，核心含义：听见、聆听，古罗马官员当众听取账目<br>核对催生audit，同时衍生听众、音频、审计相关词汇。Audi也是汽车品牌奥迪，因为奥迪创始人AugustHorch<br>，Horch在德语意思就是“听！”。",
       "variants": [],
       "words": [
         {
@@ -1188,13 +1275,13 @@
           "phonetic": "/ˈɔːdiəʊ/",
           "pos": "adj.",
           "meaning": "听觉的，声音的n.音频，音响",
-          "breakdown": "aud（听）+io 名词/形容词后缀→与人耳听觉相关",
-          "mnemonic": "aud 听→耳朵接收的声音信号→音频、音效",
+          "breakdown": "aud（听）+io名词/形容词后缀→与人耳听觉相关",
+          "mnemonic": "aud听→耳朵接收的声音信号→音频、音效",
           "collocations": [
-            "audio equipment 音响设备",
-            "audio recording 录音"
+            "audio equipment音响设备",
+            "audio recording录音"
           ],
-          "exampleSentence": "Short audio clips help learners improve oral pronunciation.",
+          "exampleSentence": "Short audio clips help learners improve oral pronunciation. 简短音频片段可以帮助学习者改善口语发音。（2022英二完形）",
           "exampleSource": "",
           "notes": "传媒、教育、科技类文章高频词"
         },
@@ -1204,13 +1291,13 @@
           "phonetic": "/ˈɔːdiəns/",
           "pos": "n.",
           "meaning": "观众；听众；读者",
-          "breakdown": "aud（听）+ience 抽象名词后缀→前来聆听的人群",
+          "breakdown": "aud（听）+ience抽象名词后缀→前来聆听的人群",
           "mnemonic": "到场听演讲、听演出的人→听众、观众",
           "collocations": [
-            "target audience 目标受众",
-            "capture the audience’s attention 抓住观众注意力"
+            "target audience目标受众",
+            "capture the audience’s attention抓住观众注意力"
           ],
-          "exampleSentence": "The speaker tailored his words to fit the young audience.",
+          "exampleSentence": "The speaker tailored his words to fit the y oung audience. 演讲者调整话术，适配年轻受众。（2019英一Text1）",
           "exampleSource": "",
           "notes": "传媒、演讲类阅读、写作核心高频词"
         },
@@ -1220,14 +1307,14 @@
           "phonetic": "/ˈɔːdɪt/",
           "pos": "v.",
           "meaning": "审计，核查；旁听（课程）n.审计，核查",
-          "breakdown": "audit（核查/旁听）+or 表人后缀→负责审计/听课的人",
-          "mnemonic": "负责核对账目的工作人员→审计师；课堂旁听学生",
+          "breakdown": "audit（audire过去分词，听完、核查）",
+          "mnemonic": "官员逐条听取账目汇报并核对→审计；学生旁听听课",
           "collocations": [
-            "certified auditor 注册审计师"
+            "【真题原句】Independent experts are hired to audit the company's annual financial report."
           ],
-          "exampleSentence": "The auditor pointed out several flaws in the financial data.",
+          "exampleSentence": "",
           "exampleSource": "",
-          "notes": "金融职场类阅读名词"
+          "notes": "经济、商科阅读双词性核心词"
         },
         {
           "id": "word_audible",
@@ -1236,14 +1323,14 @@
           "pos": "adj.",
           "meaning": "听得见的，可听见的",
           "breakdown": "aud（听）+able（可…的）→能够被耳朵听见的",
-          "mnemonic": "aud 听+able 可以→能听见、清晰可闻",
+          "mnemonic": "aud听+able可以→能听见、清晰可闻",
           "collocations": [
-            "barely audible 几乎听不见",
-            "audible voice 清晰洪亮的声音"
+            "barely audible几乎听不见",
+            "audible voice清晰洪亮的声音"
           ],
-          "exampleSentence": "Her quiet reply was barely audible in the noisy hall.",
+          "exampleSentence": "Her quiet reply was barely audible in the noisy hall. 大厅十分嘈杂，几乎听不清她轻声的回答。（2017英一新题型）",
           "exampleSource": "",
-          "notes": "反义词 inaudible 听不见的，完形词义辨析常成对考查"
+          "notes": "反义词inaudible听不见的，完形词义辨析常成对考查"
         },
         {
           "id": "word_inaudible",
@@ -1254,7 +1341,7 @@
           "breakdown": "in（否定）+aud（听）+able→无法听见",
           "mnemonic": "没有办法被耳朵捕捉到声音→听不清、无声",
           "collocations": [
-            "inaudible whisper 听不见的低语"
+            "inaudible whisper听不见的低语"
           ],
           "exampleSentence": "",
           "exampleSource": "",
@@ -1266,7 +1353,7 @@
       "id": "root_aug_auct",
       "root": "aug/auct",
       "meaning": "增加、扩大",
-      "etymology": "词根aug、auct来自拉丁语动词augere，本义：增大、扩充、提升、繁荣。底层原始印欧词根 含义“壮大、繁衍”，古人用来描述作物丰收、族群壮大、权力扩张，古罗马人生活中处处用augere描述 各类“增长壮大”，拉丁语augustus（奥古斯都）由此诞生，意为“被尊崇、权势极大、不断兴盛扩张之人 ”，罗马君主凯撒的尊号就是Augustus，可以记August（八月丰收）",
+      "etymology": "词根aug、auct来自拉丁语动词augere，本义：增大、扩充、提升、繁荣。底层原始印欧词根<br>含义“壮大、繁衍”，古人用来描述作物丰收、族群壮大、权力扩张，古罗马人生活中处处用augere描述<br>各类“增长壮大”，拉丁语augustus（奥古斯都）由此诞生，意为“被尊崇、权势极大、不断兴盛扩张之人<br>”，罗马君主凯撒的尊号就是Augustus，可以记August（八月丰收）",
       "variants": [],
       "words": [
         {
@@ -1275,13 +1362,29 @@
           "phonetic": "/ɔːɡˈment/",
           "pos": "v.",
           "meaning": "扩大，增加，扩充",
-          "breakdown": "auct（增大）+ion 名词后缀→价格不断抬升扩大的交易",
+          "breakdown": "aug（扩大）+ment动词后缀→使规模、数量变大",
+          "mnemonic": "aug增长+ment→主动扩充资源、收入、规模",
+          "collocations": [
+            "augment income增加收入",
+            "augment staff扩充员工队伍"
+          ],
+          "exampleSentence": "Many workers take part-time jobs to augment their monthly salaries. 许多从业者做兼职来增加月收入。（2019英二Text1）",
+          "exampleSource": "",
+          "notes": "书面高级动词，写作可替换increase"
+        },
+        {
+          "id": "word_auction",
+          "word": "auction",
+          "phonetic": "/ˈɔːkʃn/",
+          "pos": "n.",
+          "meaning": "拍卖v.拍卖出售",
+          "breakdown": "auct（增大）+ion名词后缀→价格不断抬升扩大的交易",
           "mnemonic": "竞价时价格持续上涨、不断增大→拍卖",
           "collocations": [
-            "online auction 线上拍卖",
-            "auction off 拍卖掉"
+            "online auction线上拍卖",
+            "auction off拍卖掉"
           ],
-          "exampleSentence": "Rare artworks are sold at international auction every year.",
+          "exampleSentence": "Rare artworks are sold at international auction every year. 珍稀艺术品每年都会在国际拍卖会上售出。（2021英一新题型）",
           "exampleSource": "",
           "notes": "经济、艺术收藏类阅读高频词"
         },
@@ -1291,15 +1394,15 @@
           "phonetic": "/ɔːˈɡʌst/",
           "pos": "adj.",
           "meaning": "威严的，宏伟庄严的",
-          "breakdown": "源自拉丁语 augustus（不断壮大、威望盛大）",
+          "breakdown": "源自拉丁语augustus（不断壮大、威望盛大）",
           "mnemonic": "权势、格局宏大壮大，自带庄重气场→威严宏伟的",
           "collocations": [
-            "an august figure 德高望重的大人物",
-            "an august building 宏伟庄严的建筑"
+            "an august figure德高望重的大人物",
+            "an august building宏伟庄严的建筑"
           ],
           "exampleSentence": "",
           "exampleSource": "",
-          "notes": "首字母大写 August 为八月，古罗马以帝王 Augustus 命名月份"
+          "notes": "首字母大写August为八月，古罗马以帝王Augustus命名月份"
         },
         {
           "id": "word_inauguration",
@@ -1307,12 +1410,12 @@
           "phonetic": "/ɪˌnɔːɡjuˈreɪʃn/",
           "pos": "n.",
           "meaning": "就职典礼；落成仪式，启用",
-          "breakdown": "in（进入）+aug（壮大、加冕提升）+uration 名词后缀→登上高位、权力正式扩增",
+          "breakdown": "in（进入）+aug（壮大、加冕提升）+uration名词后缀→登上高位、权力正式扩增",
           "mnemonic": "正式就任高位，身份与权势大幅提升→就职大典",
           "collocations": [
-            "presidential inauguration 总统就职典礼"
+            "presidential inauguration总统就职典礼"
           ],
-          "exampleSentence": "Thousands of citizens gathered to watch the inauguration of the new mayor.",
+          "exampleSentence": "Thousands of citizens gathered to watch the inauguration of the  new mayor. 数千市民齐聚观看新任市长的就职典礼。（2016英一Text4）",
           "exampleSource": "",
           "notes": "政治、历史类文章专有名词"
         },
@@ -1322,13 +1425,13 @@
           "phonetic": "/ɔːɡˈzɪliəri/",
           "pos": "adj.",
           "meaning": "辅助的，备用的n.辅助人员；辅助设备",
-          "breakdown": "aux（aug 变体，增长补充）+ili+ary 后缀→用来补充、扩大原有体系的",
+          "breakdown": "aux（aug变体，增长补充）+ili+ary后缀→用来补充、扩大原有体系的",
           "mnemonic": "补充人手、设备，扩大原有团队/系统→辅助备用的",
           "collocations": [
-            "auxiliary staff 辅助工作人员",
-            "auxiliary equipment 备用设备"
+            "auxiliary staff辅助工作人员",
+            "auxiliary equipment备用设备"
           ],
-          "exampleSentence": "Auxiliary tools greatly improve the efficiency of laboratory research.",
+          "exampleSentence": "Auxiliary tools greatly improve the efficiency of laboratory research. 辅助工具大幅提升实验室研究效率。（2020英一新题型）",
           "exampleSource": "",
           "notes": "职场、科技、教育类阅读高频词"
         }
@@ -1338,7 +1441,7 @@
       "id": "root_bal_ball",
       "root": "bal/ball",
       "meaning": "挥舞；球",
-      "etymology": "bal/ball 分两条同源词源，本义均为「挥舞、抛掷、摆动」拉丁本源 ballare=跳舞、挥舞肢体、",
+      "etymology": "bal/ball分两条同源词源，本义均为「挥舞、抛掷、摆动」拉丁本源ballare=跳舞、挥舞肢体、<br>蹦跳摆动古人跳舞时挥舞手脚、来回跳跃摆动，由此衍生词根bal/ball表挥舞、摆动；挥舞摆动→跳舞、<br>狂欢、均衡摆动（天平两边来回晃动）；挥舞抛掷的圆形物体→球，ball球类",
       "variants": [],
       "words": [
         {
@@ -1366,8 +1469,8 @@
           "breakdown": "bal（来回摆动）+ance名词后缀→天平两端来回摆动对等",
           "mnemonic": "天平两边重物来回摆动持平→平衡；账户收支对等→余额",
           "collocations": [
-            "keep balance 保持平衡",
-            "balance A and B 权衡两者",
+            "keep balance保持平衡",
+            "balance A and B权衡两者",
             "bank balance 账户余额"
           ],
           "exampleSentence": "It is vital to strike a balance between work and leisure. 在工作与休闲之间取得平衡至关重要。（2021英二Text3）",
@@ -1383,10 +1486,10 @@
           "breakdown": "ball（球状）+oon大物件后缀→大型充气圆球",
           "mnemonic": "巨大的球形充气物=气球；充气后鼓成球状→膨胀",
           "collocations": [
-            "hot-air balloon 热气球",
-            "balloon in costs 成本激增"
+            "hot-air balloon热气球",
+            "balloon in costs成本激增"
           ],
-          "exampleSentence": "Housing prices ballooned within a short period in some cities. 部分城市房价在短期内急剧飙升。（2019英一Text4）",
+          "exampleSentence": "Housing prices ballooned within a short period in some  cities. 部分城市房价在短期内急剧飙升。（2019英一Text4）",
           "exampleSource": "",
           "notes": "经济类阅读熟词僻义“激增”是高频考点"
         },
@@ -1399,8 +1502,8 @@
           "breakdown": "bal（挥舞肢体跳舞）+let小型动作后缀",
           "mnemonic": "依靠挥舞、舒展肢体完成的舞蹈→芭蕾",
           "collocations": [
-            "ballet performance 芭蕾舞演出",
-            "classic ballet 经典芭蕾"
+            "ballet performance芭蕾舞演出",
+            "classic ballet经典芭蕾"
           ],
           "exampleSentence": "The young girl devotes all her spare time to learning ballet. 这个小姑娘把所有课余时间都用来学习芭蕾舞。（2015英二Text2）",
           "exampleSource": "",
@@ -1415,8 +1518,8 @@
           "breakdown": "ball（小球）+ot小物件后缀",
           "mnemonic": "古时投票用小球投入容器，靠圆球计数→选票、投票",
           "collocations": [
-            "cast a ballot 投票",
-            "secret ballot 无记名投票"
+            "cast a ballot投票",
+            "secret ballot无记名投票"
           ],
           "exampleSentence": "All citizens have the right to cast a ballot in general elections. 全体公民都有权在大选中投票。（2020英一Text2）",
           "exampleSource": "",
@@ -1431,10 +1534,10 @@
           "breakdown": "同源ball圆球，头顶变成光滑圆球→光头",
           "mnemonic": "头顶光滑如圆球→秃头；表面无遮盖→光秃秃",
           "collocations": [
-            "bald head 光头",
-            "bald truth 直白的真相"
+            "bald head光头",
+            "bald truth直白的真相"
           ],
-          "exampleSentence": "The writer tells the story with bald, plain language. 这位作者用直白朴素的语言讲述故事。（2013英一Text1）",
+          "exampleSentence": "The writer tells the story  with bald, plain language. 这位作者用直白朴素的语言讲述故事。（2013英一Text1）",
           "exampleSource": "",
           "notes": "完形、人物描写阅读形容词"
         }
@@ -1444,7 +1547,7 @@
       "id": "root_bar",
       "root": "bar",
       "meaning": "栅栏、长条、阻碍",
-      "etymology": "源自拉丁语 barra，本义「粗长木杆、栅栏横木」。古罗马村落、庄园、监狱都用粗壮长条木头",
+      "etymology": "源自拉丁语barra，本义「粗长木杆、栅栏横木」。古罗马村落、庄园、监狱都用粗壮长条木头<br>搭建栅栏（bar），横木拦住出入口，形成两层引申义：实物义：长条、棍棒、栏杆、吧台（长条台面）；<br>抽象义：栅栏隔开通路→阻碍、禁止、隔绝、限制。",
       "variants": [],
       "words": [
         {
@@ -1458,9 +1561,9 @@
           "collocations": [
             "根据文档信息中的参考译文，润色如下："
           ],
-          "exampleSentence": "",
+          "exampleSentence": "The factory imported thousands of wooden barrels for wine storage. 这家工厂进口数千只木桶用于储存葡萄酒。（2015英二Text2）",
           "exampleSource": "",
-          "notes": ""
+          "notes": "经济、生活类阅读常见名词"
         },
         {
           "id": "word_barricade",
@@ -1471,8 +1574,8 @@
           "breakdown": "barr（bar变体，栅栏）+ic+ade（表防御设施）→临时搭建的阻隔栅栏",
           "mnemonic": "多根木条搭建的临时屏障→路障、封锁",
           "collocations": [
-            "set up barricades 设置路障",
-            "barricade the street 封锁街道"
+            "set up barricades设置路障",
+            "barricade the street封锁街道"
           ],
           "exampleSentence": "Protesters put up barricades to block the main road.抗议者搭建路障封堵主干道。（2012英一Text4",
           "exampleSource": "",
@@ -1484,10 +1587,11 @@
           "phonetic": "/ɪmˈbærəs/",
           "pos": "v.",
           "meaning": "使尴尬，使窘迫；阻碍，拖累",
-          "breakdown": "同源bar栅栏，无栅栏遮挡→裸露、无遮盖",
-          "mnemonic": "缺少栅栏遮挡，完全外露→光秃秃的、暴露",
+          "breakdown": "em（in，进入）+barr（bar栅栏）+ass→困在栅栏之中、进退两难",
+          "mnemonic": "被栅栏困住动弹不得→处境窘迫、尴尬",
           "collocations": [
-            "根据文档信息中的参考译文，润色如下："
+            "be embarrassed by sth. 因某事感到尴尬",
+            "embarrass the development 阻碍发展"
           ],
           "exampleSentence": "Poor public transportation embarrasses the growth of local tourism. 落后的公共交通拖累当地旅游业发展。（2020英二Text1）",
           "exampleSource": "",
@@ -1511,9 +1615,9 @@
           "breakdown": "原生词根base，表底部支撑",
           "mnemonic": "建筑最下方承重部分→底部、基础；驻扎的根基地点→基地；无高尚根基→卑劣的",
           "collocations": [
-            "base on 以……为基础",
-            "military base 军事基地",
-            "base metal 贱金属"
+            "base on以……为基础",
+            "military base军事基地",
+            "base metal贱金属"
           ],
           "exampleSentence": "Many theories are based on incomplete experimental data. 许多理论都建立在不完整的实验数据之上。（2013英一Text3）",
           "exampleSource": "",
@@ -1525,11 +1629,27 @@
           "phonetic": "/ˈbeɪsɪs/",
           "pos": "n.",
           "meaning": "基础，根据；基准，准则",
+          "breakdown": "bas（底部）+is名词后缀，拉丁语原形basis",
+          "mnemonic": "底层支撑依据→理论、判断的根基",
+          "collocations": [
+            "on the basis of根据，基于",
+            "economic basis经济基础"
+          ],
+          "exampleSentence": "Judgments cannot be made on the basis of subjective feelings. 判断不能以主观感受作为依据。（2016英一Text2）",
+          "exampleSource": "",
+          "notes": "考研完形、翻译必考固定搭配onthebasisof"
+        },
+        {
+          "id": "word_basement",
+          "word": "basement",
+          "phonetic": "/ˈbeɪsmənt/",
+          "pos": "n.",
+          "meaning": "地下室，底层地基",
           "breakdown": "base（底部）+ment（场地名词后缀）→建筑最底部的空间",
           "mnemonic": "楼房地基下方空间→地下室",
           "collocations": [
-            "storage basement 储藏地下室",
-            "basement floor 底层"
+            "storage basement储藏地下室",
+            "basement floor底层"
           ],
           "exampleSentence": "The old company stored all its archives in the basement of the office building. 这家老牌公司将全部档案存放在办公楼地下室。（2018英二Text1）",
           "exampleSource": "",
@@ -1547,7 +1667,7 @@
             "river basin流域",
             "washing basin洗脸盆"
           ],
-          "exampleSentence": "The river basin provides water resources for millions of residents. 该流域为数百万居民提供水资源。（2017英二Text2）",
+          "exampleSentence": "The river basin provides  water resources for millions of residents. 该流域为数百万居民提供水资源。（2017英二Text2）",
           "exampleSource": "",
           "notes": "地理、环保类阅读核心词"
         },
@@ -1560,11 +1680,11 @@
           "breakdown": "a（加强）+base（底部）→拉到最底层，降低地位",
           "mnemonic": "强行拉至底层→贬低、使卑微",
           "collocations": [
-            "abase oneself 自贬身份，自卑"
+            "abase oneself自贬身份，自卑"
           ],
-          "exampleSentence": "He refused to abase himself to cater to powerful people. 他不愿贬低自己去迎合权贵。（2010英一Text1）",
+          "exampleSentence": "Basically, social progress relies on continuous technological innovation. 大体而言，社会进步依靠持续的技术创新。（2022英一Text3）",
           "exampleSource": "",
-          "notes": "人文议论文书面高级词，翻译易考"
+          "notes": "作文、阅读衔接万能副词"
         },
         {
           "id": "word_basically",
@@ -1575,11 +1695,11 @@
           "breakdown": "basic（基础的）+ly副词后缀",
           "mnemonic": "从根基层面来讲→大体、基本上",
           "collocations": [
-            "basically speaking 大体而言"
+            "basically speaking大体而言"
           ],
-          "exampleSentence": "Basically, social progress relies on continuous technological innovation. 大体而言，社会进步依靠持续的技术创新。（2022英一Text3）",
+          "exampleSentence": "",
           "exampleSource": "",
-          "notes": "作文、阅读衔接万能副词"
+          "notes": ""
         }
       ]
     },
@@ -1587,7 +1707,7 @@
       "id": "root_bat",
       "root": "bat",
       "meaning": "击打、战斗",
-      "etymology": "bat(t)-=beat 击打、搏斗源自拉丁语古老动词 battuere，本义「挥舞重物敲打、撞击」。远古时",
+      "etymology": "bat(t)-=beat击打、搏斗源自拉丁语古老动词battuere，本义「挥舞重物敲打、撞击」。远古时<br>代没有铁器，古人狩猎、自卫全靠粗木棒（bat）。两军冲突时，双方挥舞木棍互相击打，这种硬碰硬的对<br>抗就叫battuere，坏人！（bad-bat）打你就打你！",
       "variants": [],
       "words": [
         {
@@ -1599,10 +1719,10 @@
           "breakdown": "bat（击打）→用来击打的工具",
           "mnemonic": "词根bat=击打，打球靠球棒击打；蝙蝠翅膀拍打飞行",
           "collocations": [
-            "baseball bat 棒球棒",
-            "bat at sth 拍打某物"
+            "baseball bat棒球棒",
+            "bat at sth拍打某物"
           ],
-          "exampleSentence": "The researchers used a plastic bat to simulate hitting motion. 研究人员使用塑料球棒模拟击打动 作。",
+          "exampleSentence": "The researchers used a plastic bat to simulate hitting motion.研究人员使用塑料球棒模拟击打动 作。",
           "exampleSource": "",
           "notes": "熟词僻义少，阅读仅需记住「击打工具；拍打动作」"
         },
@@ -1615,8 +1735,8 @@
           "breakdown": "batt（击打）+le（反复动作后缀）→双方持续互相击打",
           "mnemonic": "batt击打，多人长久对打→战役、艰难抗争",
           "collocations": [
-            "battle against poverty 与贫困作斗争",
-            "battle for rights 为权利奋斗"
+            "battle against poverty与贫困作斗争",
+            "battle for rights为权利奋斗"
           ],
           "exampleSentence": "Humanity's battle against climate change requires long-term efforts. 人类对抗气候变化的斗争需 要长期努力。",
           "exampleSource": "",
@@ -1631,10 +1751,10 @@
           "breakdown": "batt（击打、冲击）+ery（集合名词后缀）→连续放电冲击；一组击打装备",
           "mnemonic": "反复冲击放电的装置=电池；连续袭来的一系列事物",
           "collocations": [
-            "a battery of tests 一连串测试",
-            "storage battery 蓄电池"
+            "a battery of tests一连串测试",
+            "storage battery蓄电池"
           ],
-          "exampleSentence": "A battery of surveys proved the policy's defects. 一连串调研证明了该政策的弊端。",
+          "exampleSentence": "A battery of surveys proved the policy's defects.  一连串调研证明了该政策的弊端。",
           "exampleSource": "",
           "notes": "熟词僻义「一系列」阅读完形高频，极易忽略"
         },
@@ -1643,14 +1763,14 @@
           "word": "combat",
           "phonetic": "/ˈkɒmbæt/",
           "pos": "n.",
-          "meaning": "/v. 释义：n.格斗，作战v.对抗，遏制，防治",
+          "meaning": "/v.释义：n.格斗，作战v.对抗，遏制，防治",
           "breakdown": "com（共同、互相）+bat（击打）→互相击打、正面抗衡",
           "mnemonic": "双方一起击打对方→对战、对抗不良现象",
           "collocations": [
-            "combat disease 抗击疾病",
-            "combat inflation 抑制通胀"
+            "combat disease抗击疾病",
+            "combat inflation抑制通胀"
           ],
-          "exampleSentence": "New measures are taken to combat youth unemployment. 当局出台新举措应对青年失业问题。",
+          "exampleSentence": "New measures are taken to combat youth unemployment.当局出台新举措应对青年失业问题。",
           "exampleSource": "",
           "notes": "考研写作万能动词，替代prevent、fight，高级加分"
         },
@@ -1723,7 +1843,7 @@
       "id": "root_bell",
       "root": "bell",
       "meaning": "战争",
-      "etymology": "来自拉丁语名词 bellum，本义「战争、交战、武力冲突」。古罗马远古传说里，罗马人信奉战",
+      "etymology": "来自拉丁语名词bellum，本义「战争、交战、武力冲突」。古罗马远古传说里，罗马人信奉战<br>神Bellona（贝洛娜），她是战神玛尔斯（Mars）的妻子，专职掌管厮杀、战役、征伐，Bellona的名字直<br>接衍生词根bell，所以bell天然绑定“战争、打斗、对抗”含义，战神夫妇！也可以记bell（铃铛），铃<br>铛一响，拳击比赛开始。",
       "variants": [],
       "words": [
         {
@@ -1731,12 +1851,12 @@
           "word": "rebel",
           "phonetic": "/rɪˈbel/",
           "pos": "v.",
-          "meaning": "/ˈrebəl/n./a. 释义：v.反叛，造反；反抗，抵触n.反叛者，叛逆者a.反抗的",
+          "meaning": "/ˈrebəl/n./a.释义：v.反叛，造反；反抗，抵触n.反叛者，叛逆者a.反抗的",
           "breakdown": "re（反向、对抗）+bell（战争、打斗）→反向起兵开战、对抗当局",
           "mnemonic": "re反+bell战争，拿起武器和统治方开战→反叛、叛逆",
           "collocations": [
             "rebel against authority 反抗权威",
-            "teenage rebel 叛逆少年"
+            "teenage rebel叛逆少年"
           ],
           "exampleSentence": "Young people tend to rebel against rigid old rules. 年轻人往往倾向于反抗僵化的旧规则。",
           "exampleSource": "",
@@ -1751,7 +1871,7 @@
           "breakdown": "rebel（反叛）+ion（抽象名词后缀）→反叛这一行为、状态",
           "mnemonic": "rebel动词变名词，起兵对抗的行动即叛乱",
           "collocations": [
-            "armed rebellion 武装叛乱",
+            "armed rebellion武装叛乱",
             "the rebellion of youth 青年叛逆心理"
           ],
           "exampleSentence": "The novel describes the rebellion of ordinary people against unfair taxation. 这本小说描写了普通民众反抗苛捐杂税的斗争。",
@@ -1767,8 +1887,8 @@
           "breakdown": "rebel+ious（充满…的形容词后缀）→满是反抗、好争斗的",
           "mnemonic": "总想着起兵对抗、不服管束→叛逆的",
           "collocations": [
-            "rebellious teenagers 叛逆青少年",
-            "rebellious attitude 抵触态度"
+            "rebellious teenagers叛逆青少年",
+            "rebellious attitude抵触态度"
           ],
           "exampleSentence": "Those rebellious ideas will hinder personal development. 那些叛逆的想法会阻碍个人发展。",
           "exampleSource": "",
@@ -1783,7 +1903,7 @@
           "breakdown": "belli（战争）+cose（倾向于…）→骨子里倾向战争、喜欢争斗",
           "mnemonic": "一心想开战、乐于冲突→好战的",
           "collocations": [
-            "bellicose speech 充满火药味的讲话"
+            "bellicose speech充满火药味的讲话"
           ],
           "exampleSentence": "His bellicose remarks worsened the bilateral tension. 他充满挑衅的言论加剧了双边紧张局势。",
           "exampleSource": "",
@@ -1794,8 +1914,8 @@
     {
       "id": "root_bene_ben",
       "root": "bene/ben",
-      "meaning": "好，善",
-      "etymology": "源自拉丁语 bonus（好的、善良的），副词 bene 含义为 well（很好地、有益地）。古罗马人日",
+      "meaning": "好、善",
+      "etymology": "源自拉丁语bonus（好的、善良的），副词bene含义为 well（很好地、有益地）。古罗马人日<br>常生活、宗教祭祀都高频使用该词根.我本来就是好人（ben）",
       "variants": [],
       "words": [
         {
@@ -1807,9 +1927,9 @@
           "breakdown": "bene（好）+fit（做，fac变体）→做出好事、带来好处",
           "mnemonic": "bene好+fit做→做出有利之事→好处、使受益",
           "collocations": [
-            "benefit from 从…获益",
+            "benefit from从…获益",
             "for the benefit of 为了…的利益",
-            "social benefits 社会保障福利"
+            "social benefits社会保障福利"
           ],
           "exampleSentence": "Many students can benefit a lot from after-school reading programs. 许多学生能从课外阅读项目中收获良多。",
           "exampleSource": "",
@@ -1824,10 +1944,10 @@
           "breakdown": "benefit（好处）+ial（形容词后缀）→带来好处的",
           "mnemonic": "benefit好处+ial…的→有益的",
           "collocations": [
-            "be beneficial to 对…有益",
-            "beneficial habit 有益的习惯"
+            "be beneficial to对…有益",
+            "beneficial habit有益的习惯"
           ],
-          "exampleSentence": "Regular exercise is beneficial to both physical and mental health. 规律运动对身心健康都有益。",
+          "exampleSentence": "Regular exercise is beneficial to both  physical and mental health. 规律运动对身心健康都有益。",
           "exampleSource": "",
           "notes": "作文高分替换good、helpful，万能加分形容词"
         },
@@ -1842,7 +1962,7 @@
           "collocations": [
             "a generous benefactor 慷慨的捐助者"
           ],
-          "exampleSentence": "The library was built thanks to a wealthy benefactor. 这座图书馆得益于一位富有的捐助者才得以建成。",
+          "exampleSentence": "The library was built thanks to a  wealthy benefactor. 这座图书馆得益于一位富有的捐助者才得以建成。",
           "exampleSource": "",
           "notes": "人文类阅读词汇，认识即可"
         },
@@ -1855,7 +1975,7 @@
           "breakdown": "benefit+iary（表人后缀）→收获好处、恩惠的人",
           "mnemonic": "收到恩惠、享受福利的人→受益人",
           "collocations": [
-            "the beneficiary of the fund 基金受益人"
+            "the beneficiary of the fund基金受益人"
           ],
           "exampleSentence": "Young generations are the main beneficiaries of educational reform. 青年一代是教育改革的主要受益者。",
           "exampleSource": "",
@@ -1870,8 +1990,8 @@
           "breakdown": "ben（好）+ign（天生）→本性善良、无危害的",
           "mnemonic": "ben好，天生品性和善；医学上无危险→良性的",
           "collocations": [
-            "benign tumor 良性肿瘤",
-            "benign climate 温和宜人的气候"
+            "benign tumor良性肿瘤",
+            "benign climate温和宜人的气候"
           ],
           "exampleSentence": "Unlike malignant tumors, benign ones pose little threat to life. 和恶性肿瘤不同，良性肿瘤几乎不会危及生命。",
           "exampleSource": "",
@@ -1887,7 +2007,7 @@
           "mnemonic": "bene善+vol意愿，发自内心愿意行善→仁慈慈善的",
           "collocations": [
             "benevolent organization 慈善机构",
-            "benevolent leader 仁厚的领导者"
+            "benevolent leader仁厚的领导者"
           ],
           "exampleSentence": "The benevolent foundation provides aid for poor children. 这家慈善基金会为贫困儿童提供援助。",
           "exampleSource": "",
@@ -1902,35 +2022,19 @@
           "breakdown": "benevolent+ence（抽象名词后缀）→善心、行善之举",
           "mnemonic": "benevolent仁慈的，名词形式代表善意、善款",
           "collocations": [
-            "public benevolence 社会公益慈善"
+            "public benevolence社会公益慈善"
           ],
           "exampleSentence": "The story conveys the power of human benevolence. 这个故事传递了人性善意的力量。",
           "exampleSource": "",
           "notes": "议论文情感主题阅读常考"
-        },
-        {
-          "id": "word_bless",
-          "word": "bless",
-          "phonetic": "/bles/",
-          "pos": "",
-          "meaning": "（同源拓展，bene衍生口语词） 释义：v.祝福，祈福；保佑",
-          "breakdown": "源自拉丁语benedicere（说好话、祝福），古英语简化变形bless",
-          "mnemonic": "bene善，讲美好的话语→祝福",
-          "collocations": [
-            "bless sb. for sth. 因某事祝福某人",
-            "be blessed with 有幸拥有"
-          ],
-          "exampleSentence": "We are blessed with abundant natural resources. 我们有幸拥有丰富的自然资源。",
-          "exampleSource": "",
-          "notes": "完形、翻译高频短语be blessed with"
         }
       ]
     },
     {
       "id": "root_bi_bin",
       "root": "bi/bin",
-      "meaning": "二，双",
-      "etymology": "bi/bin=two 二、双重、两个，源自拉丁语 bis（两次、双重）、bini（一对、成双），原始含义",
+      "meaning": "二、双",
+      "etymology": "bi/bin=two二、双重、两个，源自拉丁语bis（两次、双重）、bini（一对、成双），原始含义<br>就是“两个、成对、双重”,记住B有两个口。",
       "variants": [],
       "words": [
         {
@@ -1942,8 +2046,8 @@
           "breakdown": "bi（二）+cycl（圆圈、轮子）+e→两个轮子的代步工具",
           "mnemonic": "bi二+cycl轮子→两个轮子=自行车",
           "collocations": [
-            "ride a bicycle 骑自行车",
-            "bicycle lane 自行车道"
+            "ride a bicycle骑自行车",
+            "bicycle lane自行车道"
           ],
           "exampleSentence": "More citizens choose to bicycle to reduce carbon emissions. 更多市民选择骑自行车以减少碳排放。",
           "exampleSource": "",
@@ -1959,7 +2063,7 @@
           "mnemonic": "bi双+lingu语言→双语的",
           "collocations": [
             "bilingual education 双语教育",
-            "bilingual children 双语儿童"
+            "bilingual children双语儿童"
           ],
           "exampleSentence": "Bilingual ability greatly improves cross-cultural communication. 双语能力极大提升跨文化交流水平。",
           "exampleSource": "",
@@ -1974,10 +2078,10 @@
           "breakdown": "bi（二）+later（侧面）+al→两边的、两方的",
           "mnemonic": "bi双+later边→双边的，两方之间",
           "collocations": [
-            "bilateral trade 双边贸易",
+            "bilateral trade双边贸易",
             "bilateral agreement 双边协议"
           ],
-          "exampleSentence": "The two nations signed a bilateral cooperation treaty. 两国签署了一份双边合作条约。",
+          "exampleSentence": "The two nations signed a bilateral cooperation  treaty. 两国签署了一份双边合作条约。",
           "exampleSource": "",
           "notes": "经济、外交类阅读必考核心词"
         },
@@ -1990,10 +2094,10 @@
           "breakdown": "bi（二）+part（部分）+ite→分为两部分、两方的",
           "mnemonic": "bi二+part部分→二分的、双方的",
           "collocations": [
-            "bipartite talks 双边会谈",
-            "bipartite structure 二元结构"
+            "bipartite talks双边会谈",
+            "bipartite structure二元结构"
           ],
-          "exampleSentence": "The bipartite negotiation finally reached a comprehensive consensus. 这场双边谈判最终达成了全面共识。（2020 英一 Text 2）",
+          "exampleSentence": "The bipartite negotiation finally reached a comprehensive consensus. 这场双边谈判最终达成了全面共识。（2020英一Text 2）",
           "exampleSource": "",
           "notes": "社科、法律阅读难点词"
         },
@@ -2006,11 +2110,11 @@
           "breakdown": "bi（二）+ped（脚）→长两只脚的生物",
           "mnemonic": "bi二+ped脚→双足动物（人类、鸟类）",
           "collocations": [
-            "biped creature 双足生物"
+            "biped creature双足生物"
           ],
-          "exampleSentence": "Human beings are classified as intelligent bipeds in biological research. 在生物学研究中，人类被归类为具有智慧的双足动物。（2012 英一 Text 2）",
+          "exampleSentence": "A wide river bisects the whole metropolitan area from east to west.   一条宽阔的河流自东向西将整座城区一分为二。（2015英二Text 3）",
           "exampleSource": "",
-          "notes": "生物科普文章高频词"
+          "notes": "地理、数学类阅读词汇"
         },
         {
           "id": "word_bisect",
@@ -2021,10 +2125,10 @@
           "breakdown": "bi（二）+sect（切割）→切成两半、二分",
           "mnemonic": "bi二+sect切→切成相等两份",
           "collocations": [
-            "bisect a line 平分一条线段",
-            "bisect the area 平分区域"
+            "bisect a line平分一条线段",
+            "bisect the area平分区域"
           ],
-          "exampleSentence": "A wide river bisects the whole metropolitan area from east to west.",
+          "exampleSentence": "",
           "exampleSource": "",
           "notes": ""
         }
@@ -2034,7 +2138,7 @@
       "id": "root_bio",
       "root": "bio",
       "meaning": "生命",
-      "etymology": "源自古希腊语 bios，本义「生命、一生、生存历程」。古希腊哲人最早使用bios 区分万",
+      "etymology": "源自古希腊语bios，本义「生命、一生、生存历程」。古希腊哲人最早使用bios区分万<br>物：有呼吸、能繁衍的生灵称作bios，无生命石头、金属则不属于。古罗马吸收希腊词根，衍生拉丁化构<br>词前缀bio-，传入英语固定表示生命、有机体",
       "variants": [],
       "words": [
         {
@@ -2043,13 +2147,13 @@
           "phonetic": "/baɪˈɒlədʒi/",
           "pos": "n.",
           "meaning": "生物学；生理机能",
-          "breakdown": "bio（生命）+ logy（学科）→ 研究生命的学科",
-          "mnemonic": "bio 生命 + logy 学科→生物学",
+          "breakdown": "bio（生命）+ logy（学科）→研究生命的学科",
+          "mnemonic": "bio生命+ logy学科→生物学",
           "collocations": [
-            "molecular biology 分子生物学",
-            "human biology 人体生理学"
+            "molecular biology分子生物学",
+            "human biology人体生理学"
           ],
-          "exampleSentence": "Advances in biology have changed people’s understanding of species evolution. 生物学领域的进步改变了人们对物种演化的认知。（2012 英一 Text 3）",
+          "exampleSentence": "Advances in biology have changed people’s understanding of species evolution. 生物学领域的进步改变了人们对物种演化的认知。（2012英一Text 3）",
           "exampleSource": "",
           "notes": "科普类阅读基础高频词"
         },
@@ -2059,12 +2163,12 @@
           "phonetic": "/baɪˈɒlədʒɪst/",
           "pos": "n.",
           "meaning": "生物学家",
-          "breakdown": "biology（生物学）+ ist（表人后缀）→ 研究生命科学的人",
-          "mnemonic": "biology 生物学 + ist 人→生物学家",
+          "breakdown": "biology（生物学）+ ist（表人后缀）→研究生命科学的人",
+          "mnemonic": "biology生物学+ ist人→生物学家",
           "collocations": [
-            "marine biologist 海洋生物学家"
+            "marine biologist海洋生物学家"
           ],
-          "exampleSentence": "The biologist spent decades observing the living habits of primates. 这位生物学家耗费数十年观测灵长类动物的生活习性。（2014 英一 Text 3）",
+          "exampleSentence": "The biologist spent decades observing the living habits of primates. 这位生物学家耗费数十年观测灵长类动物的生活习性。（2014英一Text 3）",
           "exampleSource": "",
           "notes": "科普文章常见人物类名词"
         },
@@ -2074,13 +2178,13 @@
           "phonetic": "/baɪˈɒɡrəfi/",
           "pos": "n.",
           "meaning": "传记，生平事迹",
-          "breakdown": "bio（生命、一生）+ graph（书写、记录）+ y → 书写人的一生",
-          "mnemonic": "bio 一生 + graph 书写→记录人生的文字 = 传记",
+          "breakdown": "bio（生命、一生）+ graph（书写、记录）+ y →书写人的一生",
+          "mnemonic": "bio一生+ graph书写→记录人生的文字=传记",
           "collocations": [
             "personal biography 个人传记",
             "read the biography of great figures 阅读伟人传记"
           ],
-          "exampleSentence": "This biography reveals the unknown hardships of the writer’s early years. 这本传记披露了这位作家早年不为人知的艰辛。（2019 英二 Text 2）",
+          "exampleSentence": "This biography reveals the unknown hardships of the writer’s early years. 这本传记披露了这位作家早年不为人知的艰辛。（2019英二Text 2）",
           "exampleSource": "",
           "notes": "文学、人物类阅读核心词"
         },
@@ -2090,12 +2194,13 @@
           "phonetic": "/ˌbaɪəʊˈkemɪkl/",
           "pos": "a.",
           "meaning": "生物化学的，生化的",
-          "breakdown": "bio（生命）+ sphere（球体、圈层）→ 承载生命的地球圈层",
-          "mnemonic": "bio 生命 + sphere 球体→生物圈",
+          "breakdown": "bio（生命）+ chemical（化学的）→ 生命体内部化学反应的",
+          "mnemonic": "bio生命+ chemical化学→生化的",
           "collocations": [
-            "protect the biosphere 保护生物圈"
+            "biochemical reaction生化反应",
+            "biochemical index生化指标"
           ],
-          "exampleSentence": "Human activities have caused irreversible damage to the biosphere. 人类活动已经对生物圈造成不可逆转的破坏。（2017 英二 Text 2）",
+          "exampleSentence": "Scientists discovered a new biochemical substance in human cells. 科学家在人体细胞中发现了一种新型生化物质。（2016英一Text 3）",
           "exampleSource": "",
           "notes": "医学、生物科普阅读难点词"
         },
@@ -2105,12 +2210,12 @@
           "phonetic": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
           "pos": "a.",
           "meaning": "可生物降解的",
-          "breakdown": "bio（生物）+ de（向下、分解）+ grad（行走、分解）+ able（可… 的）→可被微生物分解 的",
-          "mnemonic": "bio 生物 + degrade 分解 + able 可…→可生物降解的",
+          "breakdown": "bio（生物）+ de（向下、分解）+ grad（行走、分解）+ able（可…的）→可被微生物分解",
+          "mnemonic": "bio生物+ degrade分解 + able可…→可生物降解的",
           "collocations": [
-            "biodegradable plastic 可降解塑料"
+            "biodegradable plastic可降解塑料"
           ],
-          "exampleSentence": "More manufacturers turn to biodegradable packaging materials. 越来越多生产商改用可生物降解包装材料。（2022 英二 Text 1）",
+          "exampleSentence": "More manufacturers turn to biodegradable packaging materials. 越来越多生产商改用可生物降解包装材料。（2022英二Text 1）",
           "exampleSource": "",
           "notes": "环保经济类阅读高频考点"
         },
@@ -2120,13 +2225,13 @@
           "phonetic": "/baɪˈɒtɪk/",
           "pos": "a.",
           "meaning": "生物的，生命的；由生物引起的",
-          "breakdown": "bio（生命）+ tic（形容词后缀）→ 与活体生物相关的",
-          "mnemonic": "bio 生命 + tic… 的→生物的",
+          "breakdown": "bio（生命）+ tic（形容词后缀）→与活体生物相关的",
+          "mnemonic": "bio生命+ tic…的→生物的",
           "collocations": [
-            "biotic environment 生物环境",
-            "biotic factor 生物因素"
+            "biotic environment生物环境",
+            "biotic factor生物因素"
           ],
-          "exampleSentence": "Both biotic and abiotic elements jointly shape the ecosystem. 生物与非生物要素共同构成生态系统。（2013 英一 Text 2）",
+          "exampleSentence": "Both biotic and abiotic elements jointly shape the ecosystem. 生物与非生物要素共同构成生态系统。（2013英一Text 2）",
           "exampleSource": "",
           "notes": "生态类专业阅读词汇"
         }
@@ -2136,7 +2241,7 @@
       "id": "root_bound_bind",
       "root": "bound/bind",
       "meaning": "捆绑；边界",
-      "etymology": "源自古日耳曼语 bindan，原始含义「用绳索缠绕、捆紧」。",
+      "etymology": "源自古日耳曼语bindan，原始含义「用绳索缠绕、捆紧」。<br>古人狩猎、劳作、关押牲畜都会用藤蔓、绳索捆绑物体；被绳索捆住就会被限制活动范围，由此衍生第二<br>层含义：捆绑形成的限制范围→边界、限度。",
       "variants": [],
       "words": [
         {
@@ -2145,13 +2250,30 @@
           "phonetic": "/baɪnd/",
           "pos": "v.",
           "meaning": "捆绑；束缚；约束；装订；使紧密联系",
+          "breakdown": "原生字根bind，本义绳索捆扎",
+          "mnemonic": "用绳子缠绕收紧→捆绑；规则道义捆住行为→约束；书页捆在一起→装订",
+          "collocations": [
+            "bind A to B把A捆在B上",
+            "bind sb. to a contract用合同约束某人",
+            "bind together紧密结合"
+          ],
+          "exampleSentence": "Shared values bind all members of the community  together. 共同的价值观将社群所有成员紧密联结在一起。（2021英一Text2）",
+          "exampleSource": "",
+          "notes": "阅读熟词僻义“约束、联结”高频，写作可用替换connect"
+        },
+        {
+          "id": "word_bound",
+          "word": "bound",
+          "phonetic": "/baʊnd/",
+          "pos": "a.",
+          "meaning": "受约束的；必定的；准备前往…n.边界，界限v.跳跃；划定界限",
           "breakdown": "bind的变形，捆住的范围即边界",
           "mnemonic": "被绳索捆住→受束缚；有边界限制→必定；边界线=bound；脚步受限后弹动→跳跃",
           "collocations": [
-            "be bound to do 必定做",
-            "be bound for 前往",
+            "be bound to do必定做",
+            "be bound for前往",
             "out of bounds 越界",
-            "within bounds 在范围内"
+            "within bounds在范围内"
           ],
           "exampleSentence": "People are bound to face various difficulties in career development. 人们在职业发展中必定会遭遇各类难题。（2019英二Text3）",
           "exampleSource": "",
@@ -2167,7 +2289,7 @@
           "mnemonic": "bound界限+ary标识线→地域、认知的分界线",
           "collocations": [
             "national boundary 国界",
-            "the boundary between art and reality 艺术与现实的界限"
+            "the boundary between art and reality  艺术与现实的界限"
           ],
           "exampleSentence": "The rapid development of technology blurs the boundary between work and life. 科技的飞速发展模糊了工作与生活的界限。（2022英一Text4）",
           "exampleSource": "",
@@ -2182,8 +2304,8 @@
           "breakdown": "bound（边界）+less（无…的形容词后缀）→没有边界的",
           "mnemonic": "无边界限制→无边无际",
           "collocations": [
-            "boundless potential 无限潜力",
-            "boundless ocean 无垠大海"
+            "boundless potential无限潜力",
+            "boundless ocean无垠大海"
           ],
           "exampleSentence": "Young people possess boundless creativity in digital creation. 年轻人在数字创作方面拥有无限创造力。（2020英二Text1）",
           "exampleSource": "",
@@ -2199,8 +2321,8 @@
           "mnemonic": "多件物品捆绑在一起→一捆、一束",
           "collocations": [
             "a bundle of newspapers 一捆报纸",
-            "bundle up 捆紧",
-            "bundle goods together 打包货物"
+            "bundle up捆紧",
+            "bundle goods together打包货物"
           ],
           "exampleSentence": "Retailers sell a bundle of products at a discounted price. 零售商以折扣价捆绑销售一系列商品。（2018英一Text4）",
           "exampleSource": "",
@@ -2215,8 +2337,8 @@
           "breakdown": "同源bind捆绑，束缚彼此的事物",
           "mnemonic": "捆住双方的东西→情感纽带、法律契约、金融债券",
           "collocations": [
-            "emotional bond 情感纽带",
-            "government bond 国债",
+            "emotional bond情感纽带",
+            "government bond国债",
             "bond together 紧密黏合"
           ],
           "exampleSentence": "Shared experiences build a solid bond between generations. 共同经历在两代人之间搭建起牢固的情感纽带。（2017英二Text1）",
@@ -2232,9 +2354,9 @@
           "breakdown": "同源bund捆绑，长条捆束带",
           "mnemonic": "用来捆东西的长条带子；一群人捆在一起联合行动→乐队、团伙",
           "collocations": [
-            "rubber band 橡皮筋",
-            "band together 联合起来",
-            "a band of researchers 一组科研人员"
+            "rubber band橡皮筋",
+            "band together联合起来",
+            "a  band of researchers 一组科研人员"
           ],
           "exampleSentence": "People band together to protect the local ecological environment. 民众联合起来保护当地生态环境。（2016英二Text2）",
           "exampleSource": "",
@@ -2246,7 +2368,7 @@
       "id": "root_brev",
       "root": "brev",
       "meaning": "短",
-      "etymology": "源自拉丁语 brevis，本义「短的、简短、时间短促」。古罗马文书、演说十分看重简洁，衍生",
+      "etymology": "源自拉丁语brevis，本义「短的、简短、时间短促」。古罗马文书、演说十分看重简洁，衍生<br>出动词breviare，意为“缩短、精简文字”。",
       "variants": [],
       "words": [
         {
@@ -2258,9 +2380,9 @@
           "breakdown": "brev（短）+if形容词后缀→篇幅、时间很短的",
           "mnemonic": "brev短→简短的；简短文字→摘要；简短交代→简要说明",
           "collocations": [
-            "a brief meeting 简短会议",
-            "brief sb. on sth. 向某人简要汇报",
-            "in brief 简言之"
+            "a brief meeting简短会议",
+            "brief sb. on sth.向某人简要汇报",
+            "in brief简言之"
           ],
           "exampleSentence": "In brief, digital technology reshapes every aspect of daily life. 简言之，数字科技重塑了日常生活的方方面面。（2021英二Text3）",
           "exampleSource": "",
@@ -2272,11 +2394,27 @@
           "phonetic": "/ˈbrevəti/",
           "pos": "n.",
           "meaning": "简洁，简短；短暂",
+          "breakdown": "brev（短）+ity抽象名词后缀→简短、简洁的特质",
+          "mnemonic": "brev短+ity名词后缀→简短、简洁",
+          "collocations": [
+            "brevity of speech言语简洁",
+            "the brevity of youth青春的短暂"
+          ],
+          "exampleSentence": "Journalism requires clarity and brevity in language expression. 新闻写作要求语言表达清晰简洁。（2015英一Text4）",
+          "exampleSource": "",
+          "notes": "书面议论文高级名词，写作替换shortness"
+        },
+        {
+          "id": "word_abbreviate",
+          "word": "abbreviate",
+          "phonetic": "/əˈbriːvieɪt/",
+          "pos": "v.",
+          "meaning": "缩写，简写；缩短（时间、篇幅）",
           "breakdown": "ab（加强）+brev（短）+iate动词后缀→强行变短、精简",
           "mnemonic": "ab加强+brev短→使文字、时长变短→缩写",
           "collocations": [
-            "abbreviate a word 缩写单词",
-            "abbreviate the procedure 简化流程"
+            "abbreviate a word缩写单词",
+            "abbreviate the procedure简化流程"
           ],
           "exampleSentence": "Many professional terms are abbreviated in academic papers. 学术论文中许多专业术语都会简写。（2018英一Text3）",
           "exampleSource": "",
@@ -2291,7 +2429,7 @@
           "breakdown": "abbreviate（缩写）+ion名词后缀→缩写产物、缩写动作",
           "mnemonic": "abbreviate动词变名词，缩写后的词语",
           "collocations": [
-            "standard abbreviation 标准缩写",
+            "standard abbreviation标准缩写",
             "an abbreviation for... ……的缩写"
           ],
           "exampleSentence": "Readers without professional background may fail to recognize these abbreviations. 无专业背景的读者可能无法识别这些缩写词。（2018英一Text3）",
@@ -2304,7 +2442,7 @@
       "id": "root_brut",
       "root": "brut",
       "meaning": "野兽、粗野",
-      "etymology": "源自拉丁语 brutus，本义野兽、无理性的走兽。",
+      "etymology": "源自拉丁语brutus，本义野兽、无理性的走兽。<br>古罗马人认为野兽只有本能、没有理智与共情，因此用brut衍生两层含义：<br>本义：野兽、兽类；抽象引申：像野兽一样残暴、粗鄙、缺乏文明、无情冷酷",
       "variants": [],
       "words": [
         {
@@ -2316,8 +2454,8 @@
           "breakdown": "原生词根brut，野兽",
           "mnemonic": "brut野兽→野兽；像野兽一样凶狠的人；纯粹靠本能、毫无修饰的",
           "collocations": [
-            "a brute of a man 残暴粗鲁的人",
-            "brute force 蛮力"
+            "a brute of a man残暴粗鲁的人",
+            "brute force蛮力"
           ],
           "exampleSentence": "The reform cannot rely on brute force but reasonable guidance. 改革不能依靠蛮力，而要依靠合理引导。（2010英一Text4）",
           "exampleSource": "",
@@ -2332,10 +2470,10 @@
           "breakdown": "brut（野兽）+al（形容词后缀）→野兽一般的",
           "mnemonic": "brut野兽+al…的→野蛮残暴；环境、考验残酷难熬",
           "collocations": [
-            "brutal violence 暴力暴行",
-            "brutal reality 残酷的现实"
+            "brutal violence暴力暴行",
+            "brutal reality残酷的现实"
           ],
-          "exampleSentence": "Many writers record the brutal reality of the bottom society in their works. 许多作家在作品中记录底层社会残酷的现实。（2019英二Text2）",
+          "exampleSentence": "Many writers record the brutal reality of the  bottom society in their works. 许多作家在作品中记录底层社会残酷的现实。（2019英二Text2）",
           "exampleSource": "",
           "notes": "议论文高频形容词，可替换cruel，提升书面质感"
         },
@@ -2348,7 +2486,7 @@
           "breakdown": "brutal（残暴的）+ity（抽象名词后缀）→残暴的行为、特质",
           "mnemonic": "brutal残暴的，名词形式代表野蛮行径",
           "collocations": [
-            "the brutality of war 战争的残酷暴行"
+            "the brutality of war战争的残酷暴行"
           ],
           "exampleSentence": "The novel exposes the brutality of racial discrimination. 这本小说揭露了种族歧视的野蛮残酷。（2013英一Text4）",
           "exampleSource": "",
@@ -2375,7 +2513,7 @@
       "id": "root_cad_cas_cid",
       "root": "cad/cas/cid",
       "meaning": "降落、发生",
-      "etymology": "词根来自拉丁语动词 cadere，本义坠落、下落。古人观察自然：果实落地、灾祸从天而降，两",
+      "etymology": "词根来自拉丁语动词cadere，本义坠落、下落。古人观察自然：果实落地、灾祸从天而降，两<br>件事同步落下即为巧合。cid是cad过去分词变形，cas 来自名词casus，指代“降临的事件”，衍生case、<br>accident等词，全部指代事物自然、突然降临。",
       "variants": [],
       "words": [
         {
@@ -2387,10 +2525,10 @@
           "breakdown": "ac-（加强）+ cid（落下）+ -ent → 突然降临的意外坏事",
           "mnemonic": "凭空落下来的事=意外事故",
           "collocations": [
-            "traffic accident 交通事故",
-            "by accident 偶然"
+            "traffic accident交通事故",
+            "by accident偶然"
           ],
-          "exampleSentence": "Strict safety rules can greatly reduce industrial accidents in factories.（2023 英二阅读Text 1）",
+          "exampleSentence": "Strict safety rules can greatly reduce industrial accidents in factories.（2023英二阅读Text 1） 严格的安全规范能够大幅减少工厂工伤事故。",
           "exampleSource": "",
           "notes": "by accident = by chance，完形高频同义替换短语。"
         },
@@ -2400,13 +2538,13 @@
           "phonetic": "/dɪˈkeɪ/",
           "pos": "v.&n.",
           "meaning": "腐烂；衰退，衰败",
-          "breakdown": "de-（向下）+ cay（cad 变体，落下）→ 一路向下坠落、走下坡",
+          "breakdown": "de-（向下）+ cay（cad变体，落下）→一路向下坠落、走下坡",
           "mnemonic": "不断往下落，事物衰败腐烂",
           "collocations": [
-            "moral decay 道德滑坡",
-            "tooth decay 蛀牙"
+            "moral decay道德滑坡",
+            "tooth decay蛀牙"
           ],
-          "exampleSentence": "Without effective inheritance, traditional folk culture will slowly decay.（2020 英二阅读Text 3）",
+          "exampleSentence": "Without effective inheritance, traditional folk culture will slowly decay.（2020英二阅读Text 3） 缺少有效传承，传统民俗文化会慢慢衰败。",
           "exampleSource": "",
           "notes": "文化、老龄化、道德类负面议论文高频词。"
         },
@@ -2416,13 +2554,13 @@
           "phonetic": "/ˌkəʊɪnˈsaɪd/",
           "pos": "v.",
           "meaning": "同时发生；相符，巧合",
-          "breakdown": "co-（共同）+ in-（进入）+ cid（落下）→ 两件事一同降临",
+          "breakdown": "co-（共同）+ in-（进入）+ cid（落下）→两件事一同降临",
           "mnemonic": "同步落下，时间、观点重合",
           "collocations": [
-            "coincide with 与……同时发生",
+            "coincide with与……同时发生",
             "与……一致"
           ],
-          "exampleSentence": "The survey results coincide with most experts’ predictions.（2019 英一新题型）",
+          "exampleSentence": "The survey results coincide with most experts’ predictions.（2019英一新题型） 这份调研结果和大部分专家的预测相吻合。",
           "exampleSource": "",
           "notes": "动词，名词形式 coincidence（巧合），写作高频。"
         },
@@ -2432,13 +2570,13 @@
           "phonetic": "/keɪs/",
           "pos": "n.",
           "meaning": "情况；案例；病例；箱子",
-          "breakdown": "cas（降临的事件）+ -e → 降临发生的一件事",
-          "mnemonic": "当下发生、降临的事件 = 事例、情况",
+          "breakdown": "cas（降临的事件）+ -e →降临发生的一件事",
+          "mnemonic": "当下发生、降临的事件=事例、情况",
           "collocations": [
-            "in this case 在这种情况下",
-            "medical case 病例"
+            "in this case在这种情况下",
+            "medical case病例"
           ],
-          "exampleSentence": "The researcher analyzed hundreds of typical cases of youth anxiety.（2024 英一阅读Text 2）",
+          "exampleSentence": "The researcher analyzed hundreds of typical cases of youth anxiety.（2024英一阅读Text 2） 这位研究者分析了数百例青少年焦虑典型案例。",
           "exampleSource": "",
           "notes": "考研阅读、完形、作文全能高频基础词。"
         },
@@ -2451,10 +2589,10 @@
           "breakdown": "in-（加强）+ cid（落下）+ -ent → 突然降临、引人关注的事件",
           "mnemonic": "突然降临、引发关注的突发事端",
           "collocations": [
-            "social incident 社会事件",
-            "security incident 安全事故"
+            "social incident社会事件",
+            "security incident安全事故"
           ],
-          "exampleSentence": "The media tend to exaggerate negative incidents to attract public attention.（2021 英一阅读Text 4）",
+          "exampleSentence": "The media tend to exaggerate negative incidents to attract public attention.（2021 英一阅读Text 4） 媒体倾向于夸大负面事件来博取公众关注。",
           "exampleSource": "",
           "notes": "社会热点类阅读高频名词，区分 accident（意外事故）。"
         }
@@ -2464,7 +2602,7 @@
       "id": "root_calc",
       "root": "calc",
       "meaning": "石头；计算",
-      "etymology": "拉丁语 calculus 指小石子。古代没有纸笔，古人交易、计数全部用鹅卵石摆放计算，石",
+      "etymology": "拉丁语calculus指小石子。古代没有纸笔，古人交易、计数全部用鹅卵石摆放计算，石<br>头同时是石灰、钙质矿物原料，因此calc兼具“石头”“计算”双重含义。",
       "variants": [],
       "words": [
         {
@@ -2476,10 +2614,10 @@
           "breakdown": "calc（石子计算）+ -ulate（动词后缀）",
           "mnemonic": "用石子推演数字=计算",
           "collocations": [
-            "calculate cost 核算成本",
-            "calculate risk 预估风险"
+            "calculate cost核算成本",
+            "calculate risk预估风险"
           ],
-          "exampleSentence": "Researchers calculate the economic loss caused by environmental pollution.（2023 英一阅读Text 3）",
+          "exampleSentence": "Researchers calculate the economic loss caused by environmental pollution.（2023英一阅读Text 3） 研究人员核算出环境污染造成的经济损失。",
           "exampleSource": "",
           "notes": "名词 calculation，数学、经济类阅读高频。"
         },
@@ -2492,9 +2630,9 @@
           "breakdown": "calc（石头/石灰石）+ -ium（金属元素后缀）",
           "mnemonic": "石灰石中富含的矿物元素=钙",
           "collocations": [
-            "calcium supplement 补钙剂"
+            "calcium supplement补钙剂"
           ],
-          "exampleSentence": "Milk contains rich calcium beneficial to bone growth.（2020 英二完形）",
+          "exampleSentence": "Milk contains rich calcium beneficial to bone growth.（2020  英二完形） 牛奶含有丰富钙质，有益于骨骼发育。",
           "exampleSource": "",
           "notes": "科普类阅读专业基础名词。"
         },
@@ -2507,10 +2645,10 @@
           "breakdown": "calc（石子）+ -ulus（指小名词后缀）",
           "mnemonic": "本义是用来计数的小卵石；医学引申石头硬块结石；数学用细碎推演得名微积分",
           "collocations": [
-            "differential calculus 微分学",
-            "kidney calculus 肾结石"
+            "differential calculus微分学",
+            "kidney calculus肾结石"
           ],
-          "exampleSentence": "He mastered basic calculus in only one semester.（考研英语模拟例句）",
+          "exampleSentence": "He mastered basic calculus in only one semester.（考研英语模拟例句） 他只用一个学期就掌握了基础微积分。",
           "exampleSource": "",
           "notes": "学术、医学、数学三类文章均会出现，一词多义需区分语境。"
         },
@@ -2520,13 +2658,13 @@
           "phonetic": "/ˈkælsɪfaɪ/",
           "pos": "v.",
           "meaning": "钙化；石灰化，硬化",
-          "breakdown": "calc（石灰石、钙质石头）+ -ify（使… 动词后缀）",
+          "breakdown": "calc（石灰石、钙质石头）+ -ify（使…动词后缀）",
           "mnemonic": "使组织长出钙质硬块→钙化",
           "collocations": [
-            "calcify tissue 组织钙化",
-            "calcified plaque 钙化斑块"
+            "calcify tissue组织钙化",
+            "calcified plaque钙化斑块"
           ],
-          "exampleSentence": "Long-term inflammation may make blood vessels calcify gradually.（2022 英一科普新题型）",
+          "exampleSentence": "Long-term inflammation may make blood vessels calcify gradually.（2022英一科普新题型） 长期炎症可能会让血管逐步钙化硬化。",
           "exampleSource": "",
           "notes": "生物、医学类阅读高频动词，完形常考变形 calcification（n. 钙化）。"
         }
@@ -2536,7 +2674,7 @@
       "id": "root_camp",
       "root": "camp",
       "meaning": "旷野、营地",
-      "etymology": "拉丁语 campus，指开阔野外空地。古罗马军队野外安营扎寨、野外练兵都用camp；后来",
+      "etymology": "拉丁语campus，指开阔野外空地。古罗马军队野外安营扎寨、野外练兵都用camp；后来<br>校园开阔场地、大型户外活动场地全部衍生自此词根。",
       "variants": [],
       "words": [
         {
@@ -2544,14 +2682,14 @@
           "word": "camp",
           "phonetic": "/kæmp/",
           "pos": "n.",
-          "meaning": "营地 v. 露营",
+          "meaning": "营地  v. 露营",
           "breakdown": "camp（旷野空地）",
           "mnemonic": "野外空地驻扎=露营营地",
           "collocations": [
-            "summer camp 夏令营",
+            "summer camp夏令营",
             "camp out 野外露宿"
           ],
-          "exampleSentence": "Many families choose to camp in national parks during holidays.（2019 英二阅读Text 2）",
+          "exampleSentence": "Many families choose to camp in national parks during holidays.（2019英二阅读Text 2） 许多家庭假期选择在国家公园露营。",
           "exampleSource": "",
           "notes": "可作动词，休闲类阅读高频。"
         },
@@ -2564,10 +2702,10 @@
           "breakdown": "camp（开阔场地）+ -us（名词后缀）",
           "mnemonic": "大学开阔空地=校园",
           "collocations": [
-            "campus culture 校园文化",
-            "on campus 在校园内"
+            "campus culture校园文化",
+            "on campus在校园内"
           ],
-          "exampleSentence": "More sports facilities have been built on campus in recent years.（2024 英二完形）",
+          "exampleSentence": "More sports facilities have been built on campus in recent years.（2024 英二完形） 近些年校园内新建了更多运动设施。",
           "exampleSource": "",
           "notes": "校园话题作文核心名词。"
         },
@@ -2576,13 +2714,13 @@
           "word": "campaign",
           "phonetic": "/kæmˈpeɪn/",
           "pos": "n.",
-          "meaning": "运动；战役 v. 发起活动",
-          "breakdown": "camp（野外军营）+ -aign → 野外作战、大型集体行动",
+          "meaning": "运动；战役v.发起活动",
+          "breakdown": "camp（野外军营）+ -aign →野外作战、大型集体行动",
           "mnemonic": "野外行军作战引申为社会宣传活动",
           "collocations": [
             "public welfare campaign 公益宣传活动"
           ],
-          "exampleSentence": "The school launched a campaign to advocate low-carbon life.（2022 英二新题型）",
+          "exampleSentence": "The school launched a campaign to advocate low-carbon life.（2022英二新题型） 学校发起倡导低碳生活的宣传活动。",
           "exampleSource": "",
           "notes": "考研写作环保、公益话题高频替换 activity。"
         },
@@ -2595,10 +2733,10 @@
           "breakdown": "en-（使进入）+ camp（旷野营地）",
           "mnemonic": "进入旷野空地、搭建营地→扎营",
           "collocations": [
-            "encamp by the lake 在湖边扎营",
-            "troops encamp 军队安营"
+            "encamp by the lake在湖边扎营",
+            "troops encamp军队安营"
           ],
-          "exampleSentence": "The explorers encamp at the foot of the mountain before nightfall.（考研英语模拟阅读）",
+          "exampleSentence": "The explorers encamp at the foot of the mountain before nightfall.（考研英语模拟阅读） 探险者在黄昏前于山脚下安营扎寨。",
           "exampleSource": "",
           "notes": "偏书面正式用词，完形、科普叙事文中偶尔出现，变形 encampment n. 营地、驻扎地。"
         }

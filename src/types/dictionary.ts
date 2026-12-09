@@ -53,6 +53,8 @@ export interface Root {
   words: Word[];
   /** 词根种类（二期前后缀查询预留，可选） */
   kind?: RootKind;
+  /** 讲义中出现顺序（1 起，供每日带背稳定排序，可选） */
+  order?: number;
 }
 
 /** 词典数据根结构（对应 public/data/dictionary.json） */

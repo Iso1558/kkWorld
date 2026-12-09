@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-词根词缀讲义 PDF -> 结构化 JSON 解析器 v4
-策略：词根白名单 + 多格式兼容
+词根词缀讲义 PDF -> 结构化 JSON 解析器 v7（适配 md-plain 版面归组提取）
 
-关键改进：
-1. 从目录索引区提取所有合法词根名（白名单），避免普通单词被误判为词根
-2. 兼容两种词根标题格式：
-   - "act/ag 做、行动、驱动"（前半本）
-   - "55 bio = life 生命"（后半本，含英文释义）
-3. 兼容两种单词格式：
-   - "agent/ˈeɪdʒənt/n.代理人"（音标紧跟单词）
-   - "biology /baɪˈɒlədʒi/ 释义：n. 生物学"（音标前有空格 + 释义：前缀）
+输入源：workbuddy-pdf -f md-plain 提取的 Markdown（版面归组，比 -f md 更规整）
+
+md-plain 产物结构特征（与旧 -f md 完全不同）：
+1. 页码标记：`<!-- page N -->`（小写，无空格），共 788 页
+2. 版面语义标记：`<!-- header -->` / `<!-- footer -->` / `<!-- watermark -->` 独立注释块
+3. 目录区：真正的制表符表格 `字根A\t14`
+4. 总览区词根行：恒定 4 列表格 `| act/ag | 做、行动、驱动 | 啊gogogo | ⭐⭐⭐⭐⭐ |`
+5. 正文词根标题：`| act/ag做、行动、驱动 |`（词根名+释义同一单元格，无 = 干扰）
+6. 溯源故事：`| 溯源故事：... |` 独立单元格
+7. 单词：`| agent/.../n.释义<br>【词根词缀】...<br>【助记】...<br>... |`（字段用 <br> 分隔）
+
+相比 v6（针对 -f md）的核心优势：
+- 页码不再粘连单词（根除 216 词丢失问题）
+- 总览区是 4 列表格，词根名/释义精确可提取（无需正则猜测边界）
+- 单词字段用 <br> 规整分隔，字段标签统一
 """
 
 import re
@@ -19,192 +25,111 @@ import json
 import sys
 from pathlib import Path
 
-def clean_line(line):
-    line = line.strip()
-    if not line:
-        return ""
-    if line == "A01 阿鱼词根词缀带背讲义":
-        return ""
-    if re.fullmatch(r"\d{1,3}", line):
-        return ""
-    return line
+# 字段标签 -> JSON 字段映射（md-plain 统一为这些标签）
+FIELD_MAP = {
+    "词根词缀": "breakdown",
+    "助记": "mnemonic",
+    "固定搭配": "collocations",
+    "真题原句": "exampleSentence",
+    "真题": "exampleSentence",
+    "例句": "exampleSentence",
+    "补充注意": "notes",
+}
 
-def merge_hyphen_breaks(lines):
-    """合并 PDF 硬换行打断的英文单词"""
-    merged = []
-    i = 0
-    while i < len(lines):
-        cur = lines[i]
-        if i + 1 < len(lines):
-            nxt = lines[i + 1]
-            if cur and nxt and cur[-1].isalpha() and cur[-1].isascii() \
-               and nxt[0].islower() and nxt[0].isascii():
-                merged.append(cur + nxt)
-                i += 2
-                continue
-        merged.append(cur)
-        i += 1
-    return merged
+# 字段标签正则（支持带/不带冒号）
+FIELD_RE = re.compile(r"【(词根词缀|助记|固定搭配|真题原句|真题|例句|补充注意)】[:：]?\s*")
+
 
 def extract_root_whitelist(raw_markdown):
     """
-    从"字根总览区"提取词根名白名单 + 词根名→释义映射。
-    总览区 = 每个 "### 字根 X" 标记之后、直到正文开始的内容（跨多页）。
-    兼容词根名的各种形态：字母/-/=/()/前缀连字符。
-    注意：只从总览区提取（不引入目录区），避免目录区"词根名 vs 单词名"的歧义。
-    返回 (whitelist, meaning_map)：meaning_map 用于回填正文标题行缺失的中文释义。
+    从总览区提取词根名白名单 + 词根名→释义映射。
+    md-plain 中总览区词根行是恒定 4 列表格：| 词根名 | 释义 | 助记 | 星级 |
+    ⭐ 是总览区词根行的唯一特征（正文词根行、单词行都不含 ⭐）。
+    返回 (whitelist, meaning_map)。
     """
     whitelist = set()
-    meaning_map = {}  # 词根名(小写) -> 中文释义
+    meaning_map = {}
 
-    def add_name(name, meaning):
+    for line in raw_markdown.split("\n"):
+        line = line.strip()
+        if "⭐" not in line:
+            continue
+        # 4 列表格：| 词根名 | 释义 | 助记 | 星级 |
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) < 2:
+            continue
+        name = cells[0].strip()
+        meaning = cells[1].strip() if len(cells) > 1 else ""
+
         name = name.strip().rstrip("-")
         if not name:
-            return
-        # 去掉 = 英文释义部分
+            continue
+        # 去掉 = 英文释义部分 和 （前缀）（后缀）标注
         pure = re.split(r"\s*=\s*", name)[0].strip()
+        pure = re.sub(r"[（(](前缀|后缀)[）)]", "", pure).strip().rstrip("-")
         if pure and len(pure) >= 2:
             whitelist.add(pure)
             if meaning and pure.lower() not in meaning_map:
                 meaning_map[pure.lower()] = meaning
-
-    # 总览区词根行：词根名后可能直接跟中文（含"（前缀）"标注）
-    # 关键特征：总览区词根行以 ⭐ 结尾（星级标注），正文词根行不含 ⭐。
-    # 因此只需提取"含 ⭐ 的行"中的词根名，即可精确覆盖整个跨页总览区，且不误吞正文。
-    # 释义 = 词根名之后、助记之前的第一个中文片段。
-    overview_re = re.compile(
-        r"^([a-zA-Z][a-zA-Z/\-]*(?:\([a-z]+\))?[a-zA-Z\-]*)\s*(?:（前缀）)?\s*(?:=\s*[a-zA-Z][a-zA-Z,\s]*)?\s*([\u4e00-\u9fff][\u4e00-\u9fff、，；;·（）()]*|$)"
-    )
-    blocks = re.split(r"### 字根 [A-Z]", raw_markdown)
-    for block in blocks[1:]:
-        for line in block.split("\n"):
-            line = line.strip()
-            if not line:
-                continue
-            # 只有含 ⭐ 的行才是总览区词根行（助记可能换行，但星级必在）
-            if "⭐" not in line:
-                continue
-            if line.startswith(("核心字根", "字根", "词根", "字根 / 词缀")):
-                continue
-            m = overview_re.match(line)
-            if m:
-                add_name(m.group(1), m.group(2).strip())
+            # 同时记录分段映射：curr/curs -> curr 和 curs 都指向同一释义
+            for seg in pure.lower().split("/"):
+                seg = seg.strip()
+                if len(seg) >= 2 and seg not in meaning_map:
+                    meaning_map[seg] = meaning
 
     return whitelist, meaning_map
+
 
 def parse_markdown(md_path):
     raw = Path(md_path).read_text(encoding="utf-8")
 
-    # 按页分割，保留页码信息
-    page_blocks = re.split(r"<!-- Page (\d+) -->", raw)
-    # page_blocks 结构：[空串, "1", 内容1, "2", 内容2, ...]
-    pages = []  # (页码, 内容)
+    # 按页分割（md-plain 用小写 page 标记）
+    page_blocks = re.split(r"<!-- page (\d+) -->", raw)
+    # page_blocks 结构：[前置内容, "1", 内容1, "2", 内容2, ...]
+    pages = []
     for i in range(1, len(page_blocks), 2):
         num = int(page_blocks[i])
         content = page_blocks[i + 1]
         pages.append((num, content))
 
     # 目录区 = Page 1-13，正文区 = Page 15 起
-    # 跳过"字根总览区"（### 字根 X 区块）——它们穿插在正文中，含词根名+助记+星级，会污染解析
-    # 总览区行特征：含 ⭐、是"### 字根 X"标题、是表头行
-    body_lines = []  # 正文行（Page >= 15，且非总览区）
+    body_lines = []
     for num, content in pages:
         if num < 15:
             continue
         for ln in content.split("\n"):
-            ln = clean_line(ln)
+            ln = ln.strip()
             if not ln:
                 continue
-            # 跳过总览区：标题行、表头行、含星级的词根行
-            if ln.startswith("### 字根"):
+            # 跳过版面语义标记行（header/footer/watermark 是注释块，取其内容行时会残留文字，
+            # 但 md-plain 已把它们包裹在 <!-- --> 注释里，这里只跳过纯注释行）
+            if ln.startswith("<!--"):
                 continue
+            # 跳过总览区词根行（含 ⭐，正文不包含 ⭐）
             if "⭐" in ln:
                 continue
-            if re.match(r"^(核心字根|字根\s+核心含义)", ln):
+            # 跳过表格分隔行
+            if ln == "|---|" or re.fullmatch(r"\|[\s\-|]*\|", ln):
                 continue
             body_lines.append(ln)
 
-    body_lines = merge_hyphen_breaks(body_lines)
-
-    # 提取词根白名单 + 释义映射（从字根总览区，直接对原始 markdown 操作）
+    # 提取词根白名单 + 释义映射
     whitelist, meaning_map = extract_root_whitelist(raw)
     wl_lower = {w.lower() for w in whitelist}
+    # 白名单分段集合：把 "circ/cyc" 展开为 {circ, cyc}，用于正文标题的分段匹配
+    # 处理 "circ/cyc/circum"（正文）vs "circ/cyc"（白名单）这类斜杠组合不完全对齐的情况
+    wl_segments = set()
+    for w in wl_lower:
+        wl_segments.add(w)
+        for seg in w.split("/"):
+            seg = seg.strip()
+            if len(seg) >= 2:
+                wl_segments.add(seg)
 
     roots = []
     cur_root = None
     cur_word = None
-    in_body = False
-
-    # 词根标题行（正文）兼容多种格式：
-    #   "act/ag 做、行动、驱动"                    （纯中文释义结尾）
-    #   "55 bio = life 生命"                       （含 = 英文释义）
-    #   "226 her/hes = stick 粘附；her = inherit"  （多个 = 号）
-    #   "26 anim 生命、精神 溯源故事：..."          （标题+溯源故事同行）
-    #   "233 hyster(o)- 子宫；引申歇斯底里情绪"     （词根名带括号）
-    # 策略：提取行首的"词根名候选"（字母/-/=/(/)/前缀连字符），去白名单查证
-
-    def match_root_title(line):
-        stripped = re.sub(r"^\d{1,3}\s+", "", line).strip()
-        # 去掉标题前可能的"前缀"/"后缀"标注（如 "前缀 hemi- 半，一半"）
-        stripped = re.sub(r"^(前缀|后缀)\s*", "", stripped).strip()
-        # 排除单词行：含真实音标（音标含特殊字符如 ˈ ˌ ː ɒ ʊ 等，而词根名的"/"分段是纯字母）
-        # 如 "/ˈspekteɪtər/" 含 ˈ 是音标；"/cas/" 是词根名分段，不是音标
-        if re.search(r"/[^/\s]*[ˈˌːɒɔəɛɪʊʌæɑɜθðʃʒŋ][^/\s]*/", stripped):
-            return None, None, None
-        # 词根名候选：行首的字母组合（含 / - = ( ) 前缀-）
-        # 形如 "her/hes"、"hyster(o)-"、"bio"、"act/ag"、"cap/capt/cept/..."
-        m = re.match(r"^([a-zA-Z][a-zA-Z/\-]*(?:\([a-z]*\))?[a-zA-Z\-]*)\s*", stripped)
-        if not m:
-            return None, None, None
-        candidate = m.group(1).strip()
-        # 去掉词根名末尾的连字符（如 "hyster(o)-" -> "hyster(o)"）
-        candidate_clean = candidate.rstrip("-")
-        # 白名单校验（大小写不敏感，且要匹配"纯词根名"部分，去掉 = 后的英文）
-        pure = re.split(r"\s*=\s*", candidate_clean)[0].strip()
-        pure_lower = pure.lower()
-        # 匹配策略：精确匹配 或 "/" 分段的任意一段在白名单（处理"总览区ball vs 正文bal/ball"的差异）
-        if pure_lower not in wl_lower:
-            segments = [s.strip() for s in pure_lower.split("/") if s.strip()]
-            if not any(seg in wl_lower for seg in segments):
-                return None, None, None
-        # 提取中文释义：词根名之后的文本，直到"溯源故事"/"⭐"/行尾
-        rest = stripped[len(candidate):].strip()
-        # 去掉可能的前导 "= 英文释义"
-        rest = re.sub(r"^=\s*[a-zA-Z][a-zA-Z,\s]*(?=\s|$)", "", rest).strip()
-        # 截断到"溯源故事"或 ⭐
-        meaning = re.split(r"溯源故事[:：]|⭐", rest)[0].strip()
-        # 关键判别：释义部分必须以中文开头（否则可能是单词的误判）
-        if meaning and not re.match(r"^[\u4e00-\u9fff]", meaning):
-            return None, None, None
-        # 提取同行溯源故事
-        inline_etym = ""
-        et_m = re.search(r"溯源故事[:：]\s*(.*)$", line)
-        if et_m:
-            inline_etym = et_m.group(1).strip()
-        return pure, meaning, inline_etym
-
-    etymology_re = re.compile(r"^溯源故事[:：]\s*(.*)$")
-    # 字段标签：兼容"真题原句"/"真题"/"例句"三种，且可带冒号、可同一行多个字段
-    field_re = re.compile(
-        r"【(词根词缀|助记|固定搭配|真题原句|真题|例句|补充注意)】[:：]?\s*([^【]*)"
-    )
-    # 单词行：兼容 "agent/ˈeɪdʒənt/n." 和 "biology /baɪˈɒlədʒi/ 释义：n."
-    word_line_re = re.compile(
-        r"^([a-zA-Z][a-zA-Z\-']*)\s*(/[\u0250-\u02af\u00e0-\u00ffA-Za-zˈˌːɡɡŋʃʒθð\s]*?/)\s*(?:释义[:：]\s*)?(.*)$"
-    )
-
-    def apply_field(word, field, val):
-        val = val.strip()
-        if field == "词根词缀":
-            word["breakdown"] = val
-        elif field == "助记":
-            word["mnemonic"] = val
-        elif field == "固定搭配":
-            word["collocations"] = [c.strip() for c in re.split(r"[；;]", val) if c.strip()]
-        elif field in ("真题原句", "真题", "例句"):
-            word["exampleSentence"] = val
-        elif field == "补充注意":
-            word["notes"] = val
+    root_seq = 0  # 词根首次出现序号，用于 order 字段（按讲义顺序稳定排序）
 
     def flush_word():
         nonlocal cur_word
@@ -218,83 +143,183 @@ def parse_markdown(md_path):
             roots.append(cur_root)
         cur_root = None
 
+    def strip_cell(line):
+        """去掉单元格包裹的 | 和首尾空白。"""
+        line = line.strip()
+        if line.startswith("|"):
+            line = line[1:]
+        if line.endswith("|"):
+            line = line[:-1]
+        return line.strip()
+
+    # 音标特征字符（用于排除单词行被误判为词根标题）
+    PHONETIC_CHARS = set("ˈˌːɒɔəɛɪʊʌæɑɜθðʃʒŋ")
+
+    def is_word_cell(text):
+        """判断单元格内容是否为单词（含真实音标 /.../）。"""
+        return bool(re.search(r"/[^/\s]*[ˈˌːɒɔəɛɪʊʌæɑɜθðʃʒŋ][^/\s]*/", text))
+
+    def match_root_title(text):
+        """
+        从正文词根标题单元格提取 (词根名, 释义)。
+        md-plain 中词根标题 = "act/ag做、行动、驱动"（词根名+中文释义，无分隔符）。
+        区别于单词行：单词含真实音标 /.../。
+        """
+        # 排除单词单元格
+        if is_word_cell(text):
+            return None, None
+        # 词根名候选：行首字母组合（含 / - = ( )）
+        m = re.match(r"^([a-zA-Z][a-zA-Z/\-]*(?:\([a-z]*\))?[a-zA-Z\-]*)\s*", text)
+        if not m:
+            return None, None
+        candidate = m.group(1).strip()
+        candidate_clean = candidate.rstrip("-")
+        pure = re.split(r"\s*=\s*", candidate_clean)[0].strip()
+        pure_lower = pure.lower()
+        # 白名单校验：精确匹配，或 / 分段任一段在白名单（双向：正文分段 vs 白名单分段集合）
+        if pure_lower not in wl_lower:
+            segments = [s.strip() for s in pure_lower.split("/") if s.strip()]
+            if not any(seg in wl_segments for seg in segments):
+                return None, None
+        # 释义 = 词根名之后的内容，截断到"溯源故事"
+        rest = text[len(candidate):].strip()
+        rest = re.sub(r"^=\s*[a-zA-Z][a-zA-Z,\s]*(?=\s|$)", "", rest).strip()
+        meaning = re.split(r"溯源故事[:：]", rest)[0].strip()
+        # 释义必须以中文开头
+        if meaning and not re.match(r"^[\u4e00-\u9fff]", meaning):
+            meaning = ""
+        return pure, meaning
+
     for line in body_lines:
-        em = etymology_re.match(line)
-        if em:
-            in_body = True
-            if cur_root is not None:
-                cur_root["etymology"] = em.group(1)
+        cell = strip_cell(line)
+        if not cell:
             continue
 
-        if not in_body:
-            name, meaning, _etym = match_root_title(line)
-            if name:
-                in_body = True
-            else:
+        # 裸字段行（独立成行，非单元格）：【助记】/【固定搭配】等，追加到当前单词
+        # 注意：一行内可能含多个字段（双空格分隔），用 finditer 遍历全部
+        if cell.startswith("【") and cur_word is not None:
+            fms = list(FIELD_RE.finditer(cell))
+            if fms:
+                for i, fm in enumerate(fms):
+                    field = fm.group(1)
+                    val_start = fm.end()
+                    val_end = fms[i + 1].start() if i + 1 < len(fms) else len(cell)
+                    val = cell[val_start:val_end].strip()
+                    apply_field(cur_word, field, val)
                 continue
 
-        # 词根标题
-        name, meaning, inline_etym = match_root_title(line)
+        # 溯源故事单元格
+        if cell.startswith("溯源故事"):
+            m = re.match(r"溯源故事[:：]\s*(.*)$", cell)
+            if m and cur_root is not None:
+                cur_root["etymology"] = m.group(1).strip()
+            continue
+
+        # 词根标题单元格
+        name, meaning = match_root_title(cell)
         if name:
             flush_word()
             flush_root()
-            # 若正文标题行无中文释义，从总览区回填
             if not meaning:
+                # 回填：精确匹配，或分段匹配（curr -> curr/curs 的分段映射）
                 meaning = meaning_map.get(name.lower(), "")
+                if not meaning:
+                    for seg in name.lower().split("/"):
+                        seg = seg.strip()
+                        if seg in meaning_map:
+                            meaning = meaning_map[seg]
+                            break
+            root_seq += 1
             cur_root = {
                 "id": f"root_{name.replace('/', '_')}",
                 "root": name,
                 "meaning": meaning,
                 "etymology": "",
                 "variants": [],
+                "order": root_seq,
                 "words": [],
             }
-            if inline_etym:
-                cur_root["etymology"] = inline_etym
             continue
 
-        # 字段标签行：可能同一行含多个字段（如"【真题原句】... 【补充注意】..."）
-        if "【" in line and cur_word is not None:
-            # 行首是否是字段标签
-            if line.startswith("【"):
-                fms = list(field_re.finditer(line))
-                if fms:
-                    for fm in fms:
-                        apply_field(cur_word, fm.group(1), fm.group(2))
-                    continue
-            else:
-                # 行首是单词（单词 + 内嵌字段），交给单词行处理
-                pass
+        # 单词单元格（含真实音标）
+        if is_word_cell(cell) and cur_root is not None:
+            flush_word()
+            # 用 <br> 切分字段，但音标和词性在第一个 <br> 之前
+            parts = cell.split("<br>")
+            head = parts[0].strip()
 
-        # 单词行（先去行首的页码/序号前缀，如 "43 ballot/..."）
-        word_line_for_match = re.sub(r"^\d{1,3}\s+", "", line)
-        wm = word_line_re.match(word_line_for_match)
-        if wm and cur_root is not None:
+            # 解析单词头部：word /phonetic/ pos 释义
+            wm = re.match(
+                r"^([a-zA-Z][a-zA-Z\-']*)\s*(/[\u0250-\u02af\u00e0-\u00ffA-Za-zˈˌːɡŋʃʒθð\s]*?/)\s*(?:释义[:：]\s*)?(.*)$",
+                head,
+            )
+            if not wm:
+                continue
             w = wm.group(1)
             phonetic = wm.group(2)
             rest = wm.group(3).strip()
+
             pos = ""
-            meaning = rest
-            # 词性兼容多种格式：
-            #   带点号"n."（前半本，后直接跟中文无空格） 不带点号"n"（后半本，后跟空格）
-            #   组合"v.&n."、"n.&v."、"adj.&adv."
+            meaning_text = rest
             pos_m = re.match(
                 r"^((?:n|v|adj|adv|prep|conj|num|pron|art|int|vt|vi|abbr|a)\.?(?:&(?:n|v|adj|adv|prep|conj|num|pron|art|int|vt|vi|abbr|a)\.?)?)",
-                rest
+                rest,
             )
             if pos_m:
                 raw_pos = pos_m.group(1)
-                # 规范化：给每个词性缩写补点号（如 "n" -> "n.", "v.&n" -> "v.&n."）
-                parts = [p if p.endswith(".") else p + "." for p in re.split(r"&", raw_pos)]
-                pos = "&".join(parts)
-                meaning = rest[len(raw_pos):].lstrip()
-            flush_word()
+                parts_pos = [p if p.endswith(".") else p + "." for p in re.split(r"&", raw_pos)]
+                pos = "&".join(parts_pos)
+                meaning_text = rest[len(raw_pos):].lstrip()
+
+            # 处理 meaning_text 中行尾紧跟的字段（如 "敌意【词根词缀】：anim...")
+            if "【" in meaning_text:
+                # 找到第一个字段标签的位置
+                fm_head = FIELD_RE.search(meaning_text)
+                if fm_head:
+                    head_meaning = meaning_text[:fm_head.start()].strip()
+                    cur_word = {
+                        "id": f"word_{w}",
+                        "word": w,
+                        "phonetic": phonetic,
+                        "pos": pos,
+                        "meaning": head_meaning,
+                        "breakdown": "",
+                        "mnemonic": "",
+                        "collocations": [],
+                        "exampleSentence": "",
+                        "exampleSource": "",
+                        "notes": "",
+                    }
+                    # 用 FIELD_RE 遍历 meaning_text 中的所有字段
+                    for fm2 in FIELD_RE.finditer(meaning_text):
+                        field = fm2.group(1)
+                        val_start = fm2.end()
+                        val_end = len(meaning_text)
+                        nxt = FIELD_RE.search(meaning_text, val_start)
+                        if nxt:
+                            val_end = nxt.start()
+                        val = meaning_text[val_start:val_end].strip()
+                        apply_field(cur_word, field, val)
+                    # 继续处理 <br> 分隔的字段（如果还有）
+                    for seg in parts[1:]:
+                        seg = seg.strip()
+                        if not seg:
+                            continue
+                        fm = FIELD_RE.match(seg)
+                        if fm:
+                            field = fm.group(1)
+                            val = seg[fm.end():].strip()
+                            apply_field(cur_word, field, val)
+                        else:
+                            if cur_word.get("exampleSentence"):
+                                cur_word["exampleSentence"] += " " + seg
+                    continue
             cur_word = {
                 "id": f"word_{w}",
                 "word": w,
                 "phonetic": phonetic,
                 "pos": pos,
-                "meaning": meaning,
+                "meaning": meaning_text,
                 "breakdown": "",
                 "mnemonic": "",
                 "collocations": [],
@@ -302,52 +327,72 @@ def parse_markdown(md_path):
                 "exampleSource": "",
                 "notes": "",
             }
-            if "【" in meaning:
-                first_idx = meaning.index("【")
-                cur_word["meaning"] = meaning[:first_idx].strip()
-                for fm2 in field_re.finditer(meaning[first_idx:]):
-                    apply_field(cur_word, fm2.group(1), fm2.group(2).strip())
-            continue
 
-        # 真题出处提取（含"考研阅读高频"等非年份出处时跳过，仅提取带年份的）
-        src_m = re.search(r"[（(](\d{4}\s*英语[一二]\s*(?:Text\d+|完形|阅读|翻译|新题型)[^）)]*)[）)]", line)
-        if src_m and cur_word is not None and not cur_word["exampleSource"]:
-            cur_word["exampleSource"] = src_m.group(1).strip()
+            # 解析 <br> 分隔的字段
+            for seg in parts[1:]:
+                seg = seg.strip()
+                if not seg:
+                    continue
+                fm = FIELD_RE.match(seg)
+                if fm:
+                    field = fm.group(1)
+                    val = seg[fm.end():].strip()
+                    apply_field(cur_word, field, val)
+                else:
+                    # 非字段标签的续行（如例句的译文续行），附加到 exampleSentence
+                    if cur_word.get("exampleSentence"):
+                        cur_word["exampleSentence"] += " " + seg
+            continue
 
     flush_word()
     flush_root()
 
-    # 后处理：合并同名词根（总览区残留导致的重复），并过滤 0 词的空词根
+    # 后处理：合并同名词根，过滤 0 词词根，保留首次出现顺序（order）
     merged = {}
     for r in roots:
         key = r["root"].lower()
         if key not in merged:
             merged[key] = r
         else:
-            # 合并：优先保留有单词的，其次保留有溯源故事的
             existing = merged[key]
             if len(r["words"]) > len(existing["words"]):
-                # 用单词更多的替换，但保留已有的溯源故事
                 if not r.get("etymology") and existing.get("etymology"):
                     r["etymology"] = existing["etymology"]
+                # 保留首次出现的 order
+                r["order"] = existing.get("order", r.get("order", 0))
                 merged[key] = r
             elif r.get("etymology") and not existing.get("etymology"):
                 existing["etymology"] = r["etymology"]
-    # 过滤掉 0 词的词根（总览区残留误判）
     roots = [r for r in merged.values() if len(r["words"]) > 0]
+    # 按 order 排序（讲义出现顺序），缺失 order 的兜底到末尾
+    roots.sort(key=lambda r: r.get("order", 10**9))
     return roots, whitelist
 
 
+def apply_field(word, field, val):
+    val = val.strip()
+    if field == "词根词缀":
+        word["breakdown"] = val
+    elif field == "助记":
+        word["mnemonic"] = val
+    elif field == "固定搭配":
+        word["collocations"] = [c.strip() for c in re.split(r"[；;]", val) if c.strip()]
+    elif field in ("真题原句", "真题", "例句"):
+        word["exampleSentence"] = val
+    elif field == "补充注意":
+        word["notes"] = val
+
+
 def main():
-    md_path = sys.argv[1] if len(sys.argv) > 1 else "/tmp/pdf-read.nsbnIA/content.md"
-    out_path = sys.argv[2] if len(sys.argv) > 2 else "D:/词根词缀/data/roots.sample.json"
+    md_path = sys.argv[1] if len(sys.argv) > 1 else "data/讲义原文提取-mdplain.md"
+    out_path = sys.argv[2] if len(sys.argv) > 2 else "data/roots.sample.json"
 
     roots, whitelist = parse_markdown(md_path)
 
     sample = roots[:30]
     result = {
         "version": "1.0.0",
-        "generatedAt": "2026-12-08T00:00:00Z",
+        "generatedAt": "2026-12-09T00:00:00Z",
         "totalRoots": len(roots),
         "whitelistCount": len(whitelist),
         "roots": sample,
