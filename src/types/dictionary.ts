@@ -155,3 +155,13 @@ export interface SyllableEntry {
 }
 
 export type SyllableMap = Record<string, SyllableEntry>;
+
+/** 单词音节发音时间戳（对应 public/data/syllable_times.json，word -> 时间戳） */
+export interface SyllableTimeEntry {
+  /** 每个音节的 [start, end] 秒，与 syllables 等长 */
+  times: [number, number][];
+  /** 整词音频总时长（秒） */
+  total: number;
+}
+
+export type SyllableTimeMap = Record<string, SyllableTimeEntry>;

@@ -55,8 +55,8 @@
 "agitate": {
 "syllables": [
 "ag",
-"it",
-"ate"
+"i",
+"tate"
 ],
 "phones": [
 "AE1",
@@ -69,14 +69,14 @@
 "syllablePhones": [
 [
 0,
-1
+1,
+2
 ],
 [
-2,
-3
+3,
+4
 ],
 [
-4,
 5
 ]
 ]
@@ -355,8 +355,8 @@
 },
 "transaction": {
 "syllables": [
-"tran",
-"sac",
+"trans",
+"ac",
 "tion"
 ],
 "phones": [
@@ -376,10 +376,10 @@
 0,
 1,
 2,
-3
+3,
+4
 ],
 [
-4,
 5,
 6
 ],
@@ -20451,8 +20451,8 @@
 },
 "transit": {
 "syllables": [
-"tran",
-"sit"
+"trans",
+"it"
 ],
 "phones": [
 "T",
@@ -20468,10 +20468,10 @@
 0,
 1,
 2,
-3
+3,
+4
 ],
 [
-4,
 5,
 6
 ]
@@ -24468,10 +24468,9 @@
 },
 "transmigrate": {
 "syllables": [
-"tran",
-"smi",
-"gra",
-"te"
+"trans",
+"mi",
+"grate"
 ]
 },
 "military": {
@@ -25676,9 +25675,8 @@
 },
 "transmute": {
 "syllables": [
-"tran",
-"smu",
-"te"
+"trans",
+"mute"
 ]
 },
 "municipal": {
@@ -33876,8 +33874,8 @@
 },
 "transplant": {
 "syllables": [
-"transp",
-"lant"
+"trans",
+"plant"
 ],
 "phones": [
 "T",
@@ -51136,8 +51134,8 @@
 },
 "transition": {
 "syllables": [
-"tran",
-"si",
+"trans",
+"i",
 "tion"
 ],
 "phones": [
@@ -51156,10 +51154,10 @@
 0,
 1,
 2,
-3
+3,
+4
 ],
 [
-4,
 5,
 6
 ],
@@ -52329,8 +52327,8 @@
 },
 "transient": {
 "syllables": [
-"tran",
-"sient"
+"trans",
+"ient"
 ],
 "phones": [
 "T",
@@ -52347,10 +52345,10 @@
 0,
 1,
 2,
-3
+3,
+4
 ],
 [
-4,
 5,
 6,
 7

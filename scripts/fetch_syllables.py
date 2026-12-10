@@ -394,13 +394,58 @@ def syllabify_phone_indices(phones: list[str]) -> list[list[int]]:
     return result
 
 
+# 词级白名单：覆盖算法切分不准的词（构词前缀边界）。
+# 值 = 正确的字母音节切分列表；音素切分若需同步指定，用 MANUAL_PHONE_SPLITS。
+# 触发词：trans- 前缀（s 归前缀）、agitate 等构词边界。
+MANUAL_OVERRIDES: dict[str, list[str]] = {
+    "transaction": ["trans", "ac", "tion"],
+    "transit": ["trans", "it"],
+    "transmigrate": ["trans", "mi", "grate"],
+    "transmute": ["trans", "mute"],
+    "transplant": ["trans", "plant"],
+    "transition": ["trans", "i", "tion"],
+    "transient": ["trans", "ient"],
+    "agitate": ["ag", "i", "tate"],
+}
+
+# 白名单词的音素切分（每个音节包含的音素索引列表），
+# 与 MANUAL_OVERRIDES 的字母切分一一对应。仅对有 phones 字段的词需要。
+# 若某词未在此指定，则尝试用字母切分重推音素切分；推不出则省略 phones 字段。
+MANUAL_PHONE_SPLITS: dict[str, list[list[int]]] = {
+    "transaction": [[0, 1, 2, 3, 4], [5, 6], [7, 8, 9]],  # T R AE0 N Z | AE1 K | SH AH0 N
+    "transit": [[0, 1, 2, 3, 4], [5, 6]],                # T R AE1 N Z | IH0 T
+    "transplant": [[0, 1, 2, 3, 4], [5, 6, 7, 8, 9]],    # T R AE0 N S | P L AE1 N T
+    "transition": [[0, 1, 2, 3, 4], [5, 6], [7, 8]],     # T R AE0 N Z | IH1 SH | AH0 N
+    "transient": [[0, 1, 2, 3, 4], [5, 6, 7]],           # T R AE1 N ZH | AH0 N T
+    "agitate": [[0, 1, 2], [3, 4], [5]],                 # AE1 JH AH0 | T EY2 | T
+}
+
+
 def build_syllable_map(words: list[str], cmu: dict) -> dict:
-    """构建 word -> syllables 映射。CMU 优先，规则兜底。"""
+    """构建 word -> syllables 映射。CMU 优先，白名单覆盖，规则兜底。"""
     result: dict = {}
     hit = 0
     miss = 0
+    override_hit = 0
     for word in words:
         key = word.lower()
+
+        # 词级白名单优先（覆盖算法切分不准的词）
+        if word in MANUAL_OVERRIDES:
+            entry: dict = {"syllables": MANUAL_OVERRIDES[word]}
+            # 若该词在 CMU 中且有音素切分白名单，附带切片发音字段
+            if key in cmu and word in MANUAL_PHONE_SPLITS:
+                phones = cmu[key][0]
+                splits = MANUAL_PHONE_SPLITS[word]
+                # 校验音素切分覆盖全部音素
+                flat = [i for seg in splits for i in seg]
+                if len(flat) == len(phones) and flat == list(range(len(phones))):
+                    entry["phones"] = phones
+                    entry["syllablePhones"] = splits
+            result[word] = entry
+            override_hit += 1
+            continue
+
         if key in cmu:
             # 取第一条发音（最常用）
             phones = cmu[key][0]
@@ -422,7 +467,7 @@ def build_syllable_map(words: list[str], cmu: dict) -> dict:
             result[word] = {"syllables": sylls}
             miss += 1
         # 单音节词不写入（无需切分）
-    print(f"CMU 命中 {hit} 词，规则兜底 {miss} 词，共 {len(result)} 词可切分")
+    print(f"CMU 命中 {hit} 词，白名单覆盖 {override_hit} 词，规则兜底 {miss} 词，共 {len(result)} 词可切分")
     return result
 
 

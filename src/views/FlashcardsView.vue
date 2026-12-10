@@ -214,6 +214,10 @@ onMounted(() => {
   } else {
     syllableReady.value = true;
   }
+  // 加载音节发音时间戳（静音定界 + 权重内插，切片发音优先用精确时间戳）
+  if (!syllableService.isTimesReady()) {
+    void syllableService.loadTimes();
+  }
 });
 </script>
 

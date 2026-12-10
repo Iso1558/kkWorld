@@ -146,9 +146,16 @@ export class SyllableAudioService {
   private ctx: SlicedAudioContextLike | null = null;
   private bufferCache = new Map<string, Promise<AudioBufferLike>>();
   private active: SlicedAudioSourceLike | null = null;
+  /** 离线精确时间戳（word -> 每个音节 [start,end] 秒），由 syllableService.loadTimes 注入 */
+  private timesMap: Record<string, [number, number][]> = {};
 
   constructor(environment: SlicedAudioEnvironment | null = resolveEnvironment()) {
     this.env = environment;
+  }
+
+  /** 注入离线精确时间戳（静音定界 + 权重内插结果） */
+  setTimesMap(map: Record<string, [number, number][]>): void {
+    this.timesMap = map;
   }
 
   isSupported(): boolean {
@@ -220,8 +227,12 @@ export class SyllableAudioService {
         onError?.(new Error('无法定位音节时间'));
         return false;
       }
-      const offset = span.start * buffer.duration;
-      const duration = (span.end - span.start) * buffer.duration;
+      // 优先用离线精确时间戳（静音定界 + 权重内插），否则用运行时权重估算
+      const precise = this.timesMap[word]?.[index];
+      const offset = precise ? precise[0] : span.start * buffer.duration;
+      const duration = precise
+        ? precise[1] - precise[0]
+        : (span.end - span.start) * buffer.duration;
       if (duration <= 0) {
         onError?.(new Error('音节时长为空'));
         return false;

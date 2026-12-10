@@ -41,3 +41,7 @@ _cmudict.dict
 _fetch_progress.json
 public/audio/
 _tmp/
+
+# 调试诊断脚本（探索性一次性工具，不入库）
+scripts/diagnose_*.py
+scripts/export_syllable_wavs.py
