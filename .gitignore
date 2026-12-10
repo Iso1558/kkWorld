@@ -45,3 +45,6 @@ _tmp/
 # 调试诊断脚本（探索性一次性工具，不入库）
 scripts/diagnose_*.py
 scripts/export_syllable_wavs.py
+
+# 本地工作记忆（仅本地查看，不入库）
+.workbuddy/
