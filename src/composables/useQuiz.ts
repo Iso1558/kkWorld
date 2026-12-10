@@ -18,12 +18,20 @@ export interface QuizResult {
 /**
  * 自测组合式函数。
  *
- * @param targets 出题范围（目标单词）
- * @param candidates 候选池（干扰项来源，通常为全库单词）
+ * 采用 getter 动态取值：targets/candidates 可能在组件 setup 时为「空」，
+ * 待词典异步加载完成后才有数据。若传值快照会导致闭包捕获空数组、
+ * reset 后永远出 0 题（真实 bug）。因此每次生成题目时都通过 getter 读取最新值。
+ *
+ * @param targets 出题范围（getter，动态返回当前目标单词）
+ * @param candidates 候选池（getter，动态返回当前全库单词）
  * @param config 生成配置（可注入固定 random 复现）
  */
-export function useQuiz(targets: Word[], candidates: Word[], config: QuizConfig = {}) {
-  const questions = ref<QuizQuestion[]>(generateQuiz(targets, candidates, config));
+export function useQuiz(
+  targets: () => Word[],
+  candidates: () => Word[],
+  config: QuizConfig = {},
+) {
+  const questions = ref<QuizQuestion[]>(generateQuiz(targets(), candidates(), config));
   const currentIndex = ref(0);
   /** 当前题已选中的选项 id（null 表示未作答） */
   const selectedId = ref<string | null>(null);
@@ -78,7 +86,7 @@ export function useQuiz(targets: Word[], candidates: Word[], config: QuizConfig 
 
   /** 重开一轮：重新生成题目并复位进度。 */
   function reset(): void {
-    questions.value = generateQuiz(targets, candidates, config);
+    questions.value = generateQuiz(targets(), candidates(), config);
     answers.value = Array(questions.value.length).fill('');
     currentIndex.value = 0;
     selectedId.value = null;

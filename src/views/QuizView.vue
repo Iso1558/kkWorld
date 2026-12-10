@@ -25,7 +25,10 @@ const targets = ref<Word[]>([]);
 /** 是否已初始化（区分「未出题」与「已答完」） */
 const initialized = ref(false);
 
-const quiz = useQuiz(targets.value, allWords.value);
+const quiz = useQuiz(
+  () => targets.value,
+  () => allWords.value,
+);
 
 /** 随机抽 N 个单词作题目 */
 function pickTargets(): Word[] {
