@@ -19,6 +19,7 @@ const navItems: { to: string; label: string }[] = [
   { to: '/quiz', label: '自测' },
   { to: '/flashcards', label: '闪卡' },
   { to: '/favorites', label: '生词本' },
+  { to: '/progress', label: '进度' },
   { to: '/settings', label: '设置' },
 ];
 </script>

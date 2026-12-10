@@ -170,3 +170,23 @@ export interface SyllableTimeEntry {
 }
 
 export type SyllableTimeMap = Record<string, SyllableTimeEntry>;
+
+/** 一轮自测成绩（二期统计，key: raa:quiz） */
+export interface QuizScoreRecord {
+  /** 完成时间戳（毫秒） */
+  at: number;
+  /** 答对数 */
+  correct: number;
+  /** 题总数 */
+  total: number;
+}
+
+/** 每日学习曲线数据点（二期统计） */
+export interface DailyProgressPoint {
+  /** YYYY-MM-DD */
+  date: string;
+  /** 截至当日累计完成的词根数 */
+  cumulativeRoots: number;
+  /** 当日新完成的词根数 */
+  newRoots: number;
+}

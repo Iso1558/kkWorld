@@ -12,8 +12,10 @@
     "test:watch": "vitest"
   },
   "dependencies": {
+    "echarts": "^6.1.0",
     "pinia": "^2.2.2",
     "vue": "^3.4.38",
+    "vue-echarts": "^8.3.2",
     "vue-router": "^4.4.3"
   },
   "devDependencies": {

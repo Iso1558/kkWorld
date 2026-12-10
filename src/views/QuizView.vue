@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
 import { useDictionaryStore } from '@/stores/dictionary';
+import { useQuizScoreStore } from '@/stores/quizScore';
 import { useQuiz } from '@/composables/useQuiz';
 import type { Word } from '@/types/dictionary';
 import LoadingSpinner from '@/components/common/LoadingSpinner.vue';
@@ -10,6 +11,7 @@ import EmptyState from '@/components/common/EmptyState.vue';
 const DEFAULT_QUIZ_SIZE = 10;
 
 const dict = useDictionaryStore();
+const quizScore = useQuizScoreStore();
 
 /** 词典是否加载中 */
 const isLoading = computed(() => dict.status === 'idle' || dict.status === 'loading');
@@ -56,6 +58,16 @@ onMounted(() => {
     void dict.load();
   }
 });
+
+// 一轮自测结算时落盘成绩（供进度页统计正确率）。watch 触发一次，避免重复记录
+watch(
+  () => quiz.isFinished.value,
+  (finished) => {
+    if (finished) {
+      quizScore.add(quiz.result.value.correct, quiz.result.value.total);
+    }
+  },
+);
 </script>
 
 <template>
