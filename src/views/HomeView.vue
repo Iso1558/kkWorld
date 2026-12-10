@@ -2,6 +2,7 @@
 import { computed, onMounted } from 'vue';
 import { useDictionaryStore } from '@/stores/dictionary';
 import { useDailyPlanStore } from '@/stores/dailyPlan';
+import { useReviewStore } from '@/stores/review';
 import { useSettingsStore } from '@/stores/settings';
 import { todayStr } from '@/utils/date';
 import type { Root } from '@/types/dictionary';
@@ -11,6 +12,7 @@ import EmptyState from '@/components/common/EmptyState.vue';
 
 const dict = useDictionaryStore();
 const plan = useDailyPlanStore();
+const review = useReviewStore();
 const settings = useSettingsStore();
 
 const isLoading = computed(() => dict.status === 'idle' || dict.status === 'loading');
@@ -32,6 +34,11 @@ function handleComplete(): void {
     return;
   }
   plan.completeToday(batch);
+  // 完成带背后，将当天词根加入艾宾浩斯复习队列
+  const now = Date.now();
+  for (const root of batch) {
+    review.enqueueRoot(root.id, now);
+  }
 }
 
 function handleRetry(): void {

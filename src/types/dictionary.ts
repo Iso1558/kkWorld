@@ -108,19 +108,24 @@ export interface DailyPlanState {
   lastActiveDate: string;
 }
 
+/** 复习自评三档（二期艾宾浩斯复习） */
+export type ReviewGrade = 'good' | 'fuzzy' | 'again';
+
 /** 复习评分记录（二期） */
 export interface ReviewScore {
   at: number;
-  score: 0 | 1;
+  grade: ReviewGrade;
 }
 
-/** 艾宾浩斯复习记录（二期 IndexedDB，key: raa:review） */
+/** 艾宾浩斯复习记录（二期，key: raa:review，以词根为单位） */
 export interface ReviewRecord {
-  wordId: string;
+  rootId: string;
   /** 遗忘曲线档位 0..7 */
   level: number;
-  /** 下次复习时间戳 */
+  /** 下次复习时间戳（毫秒） */
   nextReviewAt: number;
+  /** 上次复习时间戳（毫秒），未复习过为 0 */
+  lastReviewedAt: number;
   history: ReviewScore[];
 }
 

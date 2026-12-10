@@ -1,14 +1,21 @@
 <script setup lang="ts">
+import { computed } from 'vue';
 import { RouterLink, RouterView } from 'vue-router';
 import { useResponsive } from '@/composables/useResponsive';
+import { useReviewStore } from '@/stores/review';
 import ThemeToggle from '@/components/common/ThemeToggle.vue';
 import AppToast from '@/components/common/AppToast.vue';
 
 const { isMobile } = useResponsive();
+const review = useReviewStore();
+
+/** 到期复习词根数量（导航角标） */
+const dueCount = computed(() => review.dueCount(Date.now()));
 
 const navItems: { to: string; label: string }[] = [
   { to: '/', label: '首页' },
   { to: '/dictionary', label: '词根词典' },
+  { to: '/review', label: '复习' },
   { to: '/quiz', label: '自测' },
   { to: '/flashcards', label: '闪卡' },
   { to: '/favorites', label: '生词本' },
@@ -24,6 +31,7 @@ const navItems: { to: string; label: string }[] = [
         <nav v-if="!isMobile" class="app-nav" aria-label="全局导航">
           <RouterLink v-for="item in navItems" :key="item.to" :to="item.to" class="nav-link">
             {{ item.label }}
+            <span v-if="item.to === '/review' && dueCount > 0" class="nav-badge">{{ dueCount }}</span>
           </RouterLink>
         </nav>
         <ThemeToggle />
@@ -42,6 +50,7 @@ const navItems: { to: string; label: string }[] = [
         class="tabbar-link"
       >
         {{ item.label }}
+        <span v-if="item.to === '/review' && dueCount > 0" class="nav-badge">{{ dueCount }}</span>
       </RouterLink>
     </nav>
 
@@ -99,6 +108,22 @@ const navItems: { to: string; label: string }[] = [
 
 .nav-link.router-link-active {
   color: var(--accent);
+}
+
+.nav-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  margin-left: 4px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #0f2a24;
+  background: var(--accent);
+  vertical-align: middle;
 }
 
 .app-main {
