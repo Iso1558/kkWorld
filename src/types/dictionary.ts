@@ -123,3 +123,35 @@ export interface ReviewRecord {
   nextReviewAt: number;
   history: ReviewScore[];
 }
+
+/** 有道增强数据：单个单词的补充信息（二期离线预拉取） */
+export interface WordEnrichment {
+  word: string;
+  /** 英式音标 */
+  ukphone?: string;
+  /** 美式音标 */
+  usphone?: string;
+  /** 英文词缀拆解（如 photo- + -graph） */
+  etymEn?: string;
+  /** 中文词源故事（含词根意思） */
+  etymZh?: string;
+  /** 常用搭配 */
+  phrases?: { phrase: string; meaning: string }[];
+  /** 双语例句 */
+  examples?: { en: string; zh: string }[];
+}
+
+/** 有道增强数据根结构（对应 public/data/youdao-enrich.json，word -> enrichment） */
+export type YoudaoEnrichmentMap = Record<string, WordEnrichment>;
+
+/** 单词音节切分数据（对应 public/data/syllables.json，word -> 音节列表） */
+export interface SyllableEntry {
+  /** 音节字母列表（如 ['u', 'ten', 'sil']） */
+  syllables: string[];
+  /** CMU 音素序列（含重音标记，如 ['Y','UW0','T',...]），规则兜底词无此字段 */
+  phones?: string[];
+  /** 每个音节对应的音素索引区间（与 syllables 等长），用于切片发音 */
+  syllablePhones?: number[][];
+}
+
+export type SyllableMap = Record<string, SyllableEntry>;

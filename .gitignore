@@ -35,3 +35,9 @@ Thumbs.db
 # 大体积源文件（PDF 与提取的中间产物不入库）
 *.pdf
 data/讲义原文提取.md
+
+# 离线预拉取中间产物（可重新生成，不入库）
+_cmudict.dict
+_fetch_progress.json
+public/audio/
+_tmp/
