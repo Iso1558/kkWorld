@@ -20,7 +20,7 @@ defineProps<{
 
     <div v-if="root.etymology" class="root-detail__etymology">
       <h3 class="root-detail__label">溯源</h3>
-      <p class="root-detail__etymology-text">{{ root.etymology }}</p>
+      <p class="root-detail__etymology-text root-detail__etymology-text--preline">{{ root.etymology }}</p>
     </div>
   </header>
 </template>
@@ -75,5 +75,9 @@ defineProps<{
 .root-detail__etymology-text {
   font-size: 0.9rem;
   color: var(--text-dim);
+}
+
+.root-detail__etymology-text--preline {
+  white-space: pre-line;
 }
 </style>

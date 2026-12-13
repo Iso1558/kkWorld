@@ -49,8 +49,7 @@ defineProps<{
 
       <div v-if="hit.word.exampleSentence" class="field">
         <dt class="field__label">真题原句</dt>
-        <dd class="field__value field__value--quote">{{ hit.word.exampleSentence }}</dd>
-      </div>
+        <dd class="field__value field__value--quote">{{ hit.word.exampleSentence }}</dd>      </div>
 
       <div v-if="hit.word.exampleSource" class="field">
         <dt class="field__label">出处</dt>
@@ -163,6 +162,7 @@ defineProps<{
   padding-left: 10px;
   border-left: 2px solid var(--border);
   color: var(--text);
+  white-space: pre-line;
 }
 
 .word-card__tag {

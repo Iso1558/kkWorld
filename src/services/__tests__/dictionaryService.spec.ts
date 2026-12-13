@@ -189,6 +189,31 @@ describe('DictionaryService', () => {
     expect(service.reverseLookup('x')).toBeUndefined();
   });
 
+  it('溯源与例句中的 <br> 标签被规范化为换行符', () => {
+    const rootWithBr: Root = {
+      id: 'root_br',
+      root: 'br',
+      meaning: '测试',
+      etymology: '来自拉丁语agere<br>奔走、活动',
+      variants: [],
+      words: [
+        {
+          ...makeWord('word_br1', 'br1'),
+          exampleSentence: '英文原句（出处）<br>中文翻译。',
+        },
+      ],
+    };
+    const service = makeService({ version: '1', generatedAt: '', roots: [rootWithBr] });
+
+    const root = service.getRootById('root_br');
+    expect(root?.etymology).toBe('来自拉丁语agere\n奔走、活动');
+    expect(root?.etymology).not.toContain('<br>');
+
+    const word = service.getWordById('word_br1')?.word;
+    expect(word?.exampleSentence).toBe('英文原句（出处）\n中文翻译。');
+    expect(word?.exampleSentence).not.toContain('<br>');
+  });
+
   it('真实样例加载并查询成功（public/data/dictionary.json）', async () => {
     const path = fileURLToPath(new URL('../../../public/data/dictionary.json', import.meta.url));
     const raw = readFileSync(path, 'utf-8');

@@ -103,7 +103,9 @@ const currentExamples = computed(() => {
   if (!card) return [] as { en: string; zh: string }[];
   const result: { en: string; zh: string }[] = [];
   if (card.word.exampleSentence) {
-    result.push({ en: card.word.exampleSentence, zh: '' });
+    // 讲义例句形如「英文原句\n中文翻译」，拆成 en/zh 两段（与有道例句结构对齐）
+    const [en, ...zhParts] = card.word.exampleSentence.split('\n').filter((s) => s.trim());
+    result.push({ en: en ?? '', zh: zhParts.join(' ') });
   }
   for (const e of card.enrichment?.examples ?? []) {
     result.push({ en: e.en, zh: e.zh });

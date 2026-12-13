@@ -20,6 +20,15 @@ export type DictionaryFetcher = (url: string) => Promise<FetchResponseLike>;
 /** 默认 fetcher：使用全局 fetch 拉取静态 JSON */
 const defaultFetcher: DictionaryFetcher = (url: string) => fetch(url);
 
+/**
+ * 把讲义数据里用于换行的 `<br>`/`<br/>` 标签统一转成换行符 `\n`，
+ * 供前端用 `white-space: pre-line` 渲染。数据源自本地讲义（可信），
+ * 但仍避免 v-html，保留纯文本渲染以杜绝注入风险。
+ */
+function normalizeLineBreaks(text: string): string {
+  return text.replace(/<br\s*\/?>/gi, '\n');
+}
+
 export class DictionaryService {
   private data: DictionaryData | null = null;
   private readonly rootById = new Map<string, Root>();
@@ -60,10 +69,17 @@ export class DictionaryService {
     this.orderedRoots = [];
 
     for (const root of data.roots) {
+      // 数据规范化：溯源/例句中的 <br> 转成换行符（详见 normalizeLineBreaks）
+      if (root.etymology) {
+        root.etymology = normalizeLineBreaks(root.etymology);
+      }
       this.rootById.set(root.id, root);
       this.rootByText.set(normalize(root.root), root);
 
       for (const word of root.words) {
+        if (word.exampleSentence) {
+          word.exampleSentence = normalizeLineBreaks(word.exampleSentence);
+        }
         const hit: WordHit = { word, root };
         this.wordById.set(word.id, hit);
         this.wordByText.set(normalize(word.word), hit);
