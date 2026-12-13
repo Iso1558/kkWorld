@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { AudioService, buildYoudaoUrl } from '../audioService';
+import { AudioService, buildYoudaoUrl, buildLocalAudioUrl } from '../audioService';
 import type { AudioPlayer, AudioEnvironment } from '../audioService';
 
 /** 可被测试捕获的 Audio mock */
@@ -40,6 +40,17 @@ describe('buildYoudaoUrl', () => {
   });
 });
 
+describe('buildLocalAudioUrl', () => {
+  it('构造本地路径并统一小写文件名', () => {
+    expect(buildLocalAudioUrl('biology')).toBe('/audio/biology.mp3');
+    expect(buildLocalAudioUrl('Biology')).toBe('/audio/biology.mp3');
+  });
+
+  it('特殊字符被编码但保留小写', () => {
+    expect(buildLocalAudioUrl('ice cream')).toBe('/audio/ice%20cream.mp3');
+  });
+});
+
 describe('AudioService', () => {
   it('isSupported：有 Audio 为 true，缺环境为 false', () => {
     expect(new AudioService(null).isSupported()).toBe(false);
@@ -59,13 +70,13 @@ describe('AudioService', () => {
     expect(service.play('biology')).toBe(false);
   });
 
-  it('play 设置 src 为有道 URL 且调用 play()', () => {
+  it('play 优先设置 src 为本地音频路径并调用 play()', () => {
     const { env, AudioCtor } = makeEnv();
     const service = new AudioService(env);
     expect(service.play('biology')).toBe(true);
 
     const audio = AudioCtor.mock.results[0].value as FakeAudio;
-    expect(audio.src).toBe('https://dict.youdao.com/dictvoice?audio=biology&type=1');
+    expect(audio.src).toBe('/audio/biology.mp3');
     expect(audio.play).toHaveBeenCalledTimes(1);
   });
 
@@ -90,15 +101,36 @@ describe('AudioService', () => {
     expect(onEnd).toHaveBeenCalledTimes(1);
   });
 
-  it('onerror 触发用户回调', () => {
+  it('本地音频加载失败时回退有道在线直连', () => {
+    const { env, AudioCtor } = makeEnv();
+    const service = new AudioService(env);
+    service.play('biology', 'uk');
+
+    // 第一条是本地音频
+    const local = AudioCtor.mock.results[0].value as FakeAudio;
+    expect(local.src).toBe('/audio/biology.mp3');
+
+    // 模拟本地加载失败 → 应回退有道在线
+    local.onerror?.('local load error');
+
+    const remote = AudioCtor.mock.results[1].value as FakeAudio;
+    expect(remote.src).toBe('https://dict.youdao.com/dictvoice?audio=biology&type=1');
+  });
+
+  it('本地与有道均失败时才触发用户 onError', () => {
     const { env, AudioCtor } = makeEnv();
     const service = new AudioService(env);
     const onError = vi.fn<(event: unknown) => void>();
     service.play('zxcvbnmasdf', 'uk', undefined, onError);
 
-    const audio = AudioCtor.mock.results[0].value as FakeAudio;
-    audio.onerror?.('load error');
-    expect(onError).toHaveBeenCalledWith('load error');
+    // 本地失败 → 回退有道
+    const local = AudioCtor.mock.results[0].value as FakeAudio;
+    local.onerror?.('local error');
+
+    // 有道也失败 → 触发用户 onError
+    const remote = AudioCtor.mock.results[1].value as FakeAudio;
+    remote.onerror?.('remote error');
+    expect(onError).toHaveBeenCalledWith('remote error');
   });
 
   it('stop 暂停当前播放', () => {

@@ -17,11 +17,15 @@ class FakeAudio implements AudioPlayer {
   onerror: ((event: unknown) => void) | null = null;
   play = vi.fn<() => Promise<void>>(() => Promise.resolve());
   pause = vi.fn<() => void>();
+
+  constructor(src?: string) {
+    if (src) this.src = src;
+  }
 }
 
 function makeAudioService() {
-  const AudioCtor = vi.fn<() => FakeAudio>(() => new FakeAudio());
-  const env: AudioEnvironment = { Audio: AudioCtor as unknown as new () => AudioPlayer };
+  const AudioCtor = vi.fn<(src?: string) => FakeAudio>((src) => new FakeAudio(src));
+  const env: AudioEnvironment = { Audio: AudioCtor as unknown as new (src?: string) => AudioPlayer };
   return { service: new AudioService(env), AudioCtor };
 }
 
@@ -129,28 +133,54 @@ describe('useSpeech', () => {
     expect(status.value).toBe('idle');
   });
 
-  it('有道失败（onerror）自动回退 TTS', () => {
+  it('本地音频失败（onerror）自动回退有道在线', () => {
+    const { service: ttsService, speak: ttsSpeak } = makeService();
+    const { service: audioService, AudioCtor } = makeAudioService();
+
+    const { status, speak } = useSpeech(ttsService, audioService);
+    speak('zxcvbnmasdf');
+
+    // 本地音频失败 → 回退有道在线（构造第二条 Audio）
+    const local = AudioCtor.mock.results[0].value as FakeAudio;
+    expect(local.src).toBe('/audio/zxcvbnmasdf.mp3');
+    local.onerror?.('local error');
+
+    const remote = AudioCtor.mock.results[1].value as FakeAudio;
+    expect(remote.src).toContain('dict.youdao.com');
+    // 有道在线尚未失败，TTS 未触发
+    expect(ttsSpeak).not.toHaveBeenCalled();
+    expect(status.value).toBe('speaking');
+  });
+
+  it('本地与有道均失败时自动回退 TTS', () => {
     const { service: ttsService, speak: ttsSpeak } = makeService();
     const { service: audioService, AudioCtor } = makeAudioService();
     const { status, speak } = useSpeech(ttsService, audioService);
 
     speak('zxcvbnmasdf');
-    const audio = AudioCtor.mock.results[0].value as FakeAudio;
-    audio.onerror?.('load error');
+    // 本地失败
+    const local = AudioCtor.mock.results[0].value as FakeAudio;
+    local.onerror?.('local error');
+    // 有道在线也失败 → 回退 TTS
+    const remote = AudioCtor.mock.results[1].value as FakeAudio;
+    remote.onerror?.('remote error');
 
-    // 回退到 TTS：speak 被调用，状态仍 speaking
     expect(ttsSpeak).toHaveBeenCalledTimes(1);
     expect(status.value).toBe('speaking');
   });
 
-  it('有道失败且 TTS 也失败时进入 error', () => {
+  it('本地、有道、TTS 三级均失败时进入 error', () => {
     const ttsService = new SpeechService(null);
     const { service: audioService, AudioCtor } = makeAudioService();
     const { status, error, speak } = useSpeech(ttsService, audioService);
 
     speak('zxcvbnmasdf');
-    const audio = AudioCtor.mock.results[0].value as FakeAudio;
-    audio.onerror?.('load error');
+    // 本地失败
+    const local = AudioCtor.mock.results[0].value as FakeAudio;
+    local.onerror?.('local error');
+    // 有道也失败 → 回退 TTS（TTS 为 null，直接 error）
+    const remote = AudioCtor.mock.results[1].value as FakeAudio;
+    remote.onerror?.('remote error');
 
     expect(status.value).toBe('error');
     expect(error.value).toBe('当前浏览器不支持发音，请使用 Chrome/Edge');

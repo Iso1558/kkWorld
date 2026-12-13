@@ -55,6 +55,15 @@ export function buildYoudaoUrl(word: string, accent: Accent = DEFAULT_ACCENT): s
   return `${YD_VOICE_BASE}?audio=${encodeURIComponent(word)}&type=${ACCENT_TYPE[accent]}`;
 }
 
+/**
+ * 构造本地预打包音频路径（三期 · 路线 B）。
+ * 全库单词英音已离线下载到 public/audio/<word小写>.mp3（见 scripts/fetch_audio_full.py），
+ * 文件名统一小写，故此处 toLowerCase 对齐，避免大小写敏感文件系统 404。
+ */
+export function buildLocalAudioUrl(word: string): string {
+  return `/audio/${encodeURIComponent(word.toLowerCase())}.mp3`;
+}
+
 export class AudioService {
   private readonly env: AudioEnvironment | null;
   private current: AudioPlayer | null = null;
@@ -69,12 +78,12 @@ export class AudioService {
   }
 
   /**
-   * 播放单词的有道英音。
+   * 播放单词发音（三期改造后：优先本地预打包音频，失败回退有道在线）。
    *
    * @param word    单词文本（非音标）
-   * @param accent  口音：uk=英式 / us=美式，默认 uk
+   * @param accent  口音：uk=英式 / us=美式，默认 uk（仅在线兜底时生效）
    * @param onEnd   播放结束回调（用于调用方复位状态）
-   * @param onError 播放失败回调（用于调用方走 TTS 兜底）
+   * @param onError 播放失败回调（用于调用方走下一级兜底）
    * @returns 排入播放成功返回 true；不支持 / 空文本返回 false（由调用方决定是否走 TTS 兜底）
    */
   play(
@@ -91,6 +100,41 @@ export class AudioService {
     // 连续点击先停上一条，避免声音叠加
     this.current?.pause();
 
+    const audio = new AudioCtor(buildLocalAudioUrl(word.trim()));
+    audio.playbackRate = 1.0;
+    audio.onended = () => {
+      this.current = null;
+      onEnd?.();
+    };
+    audio.onerror = () => {
+      // 本地音频缺失/加载失败 → 回退有道在线直连
+      this.current?.pause();
+      this.current = null;
+      this.playRemote(word, accent, onEnd, onError);
+    };
+    this.current = audio;
+
+    // play() 返回 Promise；同步失败（如自动播放策略拦截）用 catch 吞掉，
+    // 由 onerror / 调用方的兜底逻辑处理，不向上抛未捕获异常
+    void audio.play().catch(() => {
+      /* 播放被拦截或资源加载失败，交由 onerror 兜底 */
+    });
+
+    return true;
+  }
+
+  /** 播放有道在线发音（本地音频缺失时的二级兜底） */
+  private playRemote(
+    word: string,
+    accent: Accent,
+    onEnd?: () => void,
+    onError?: (event: unknown) => void,
+  ): void {
+    const AudioCtor = this.env?.Audio;
+    if (!AudioCtor) {
+      onError?.(new Event('no-audio'));
+      return;
+    }
     const audio = new AudioCtor(buildYoudaoUrl(word.trim(), accent));
     audio.playbackRate = 1.0;
     audio.onended = () => {
@@ -102,14 +146,9 @@ export class AudioService {
       onError?.(event);
     };
     this.current = audio;
-
-    // play() 返回 Promise；同步失败（如自动播放策略拦截）用 catch 吞掉，
-    // 由 onerror / 调用方的兜底逻辑处理，不向上抛未捕获异常
     void audio.play().catch(() => {
-      /* 播放被拦截或资源加载失败，交由 onerror 兜底 */
+      /* 由 onerror 兜底 */
     });
-
-    return true;
   }
 
   /** 停止当前播放 */
