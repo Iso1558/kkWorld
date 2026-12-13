@@ -2072,9 +2072,9 @@
 },
 "article": {
 "syllables": [
-"a",
-"rt",
-"icle"
+"ar",
+"ti",
+"cle"
 ],
 "phones": [
 "AA1",
@@ -2092,10 +2092,10 @@
 ],
 [
 2,
-3,
-4
+3
 ],
 [
+4,
 5,
 6
 ]
@@ -6225,8 +6225,8 @@
 },
 "circle": {
 "syllables": [
-"c",
-"ircle"
+"cir",
+"cle"
 ],
 "phones": [
 "S",
@@ -11888,10 +11888,10 @@
 },
 "erroneous": {
 "syllables": [
-"e",
-"r",
+"er",
 "ro",
-"neous"
+"ne",
+"ous"
 ],
 "phones": [
 "EH0",
@@ -17892,9 +17892,9 @@
 },
 "horrible": {
 "syllables": [
-"ho",
-"rr",
-"ible"
+"hor",
+"ri",
+"ble"
 ],
 "phones": [
 "HH",
@@ -17908,14 +17908,14 @@
 "syllablePhones": [
 [
 0,
-1
+1,
+2
 ],
 [
-2,
-3,
-4
+3
 ],
 [
+4,
 5,
 6
 ]
@@ -19088,10 +19088,10 @@
 "hypothermia": {
 "syllables": [
 "hy",
-"pot",
-"h",
-"er",
-"mia"
+"po",
+"ther",
+"mi",
+"a"
 ],
 "phones": [
 "HH",
@@ -19111,10 +19111,10 @@
 ],
 [
 2,
-3,
-4
+3
 ],
 [
+4,
 5
 ],
 [
@@ -19587,11 +19587,11 @@
 },
 "irresponsible": {
 "syllables": [
-"i",
-"rr",
-"es",
-"pon",
-"sible"
+"ir",
+"re",
+"spon",
+"si",
+"ble"
 ],
 "phones": [
 "IH2",
@@ -19623,10 +19623,10 @@
 ],
 [
 7,
-8,
-9
+8
 ],
 [
+9,
 10,
 11
 ]
@@ -19659,9 +19659,9 @@
 "comfortable": {
 "syllables": [
 "com",
-"f",
-"ort",
-"able"
+"fort",
+"a",
+"ble"
 ],
 "phones": [
 "K",
@@ -19687,10 +19687,10 @@
 ],
 [
 5,
-6,
-7
+6
 ],
 [
+7,
 8,
 9
 ]
@@ -20087,10 +20087,10 @@
 "intermediate": {
 "syllables": [
 "in",
-"t",
-"er",
+"ter",
 "me",
-"diate"
+"di",
+"ate"
 ],
 "phones": [
 "IH2",
@@ -26358,11 +26358,10 @@
 },
 "microorganism": {
 "syllables": [
-"mic",
-"ro",
-"o",
-"rg",
-"an",
+"mi",
+"cro",
+"or",
+"gan",
 "ism"
 ],
 "phones": [
@@ -26402,9 +26401,7 @@
 ],
 [
 10,
-11
-],
-[
+11,
 12,
 13
 ]
@@ -30174,9 +30171,8 @@
 },
 "organism": {
 "syllables": [
-"o",
-"rg",
-"an",
+"or",
+"gan",
 "ism"
 ],
 "phones": [
@@ -30202,9 +30198,7 @@
 ],
 [
 5,
-6
-],
-[
+6,
 7,
 8
 ]
@@ -31820,9 +31814,9 @@
 },
 "particle": {
 "syllables": [
-"pa",
-"rt",
-"icle"
+"par",
+"ti",
+"cle"
 ],
 "phones": [
 "P",
@@ -31842,10 +31836,10 @@
 ],
 [
 3,
-4,
-5
+4
 ],
 [
+5,
 6,
 7
 ]
@@ -34891,9 +34885,9 @@
 },
 "portable": {
 "syllables": [
-"po",
-"rt",
-"able"
+"por",
+"ta",
+"ble"
 ],
 "phones": [
 "P",
@@ -34913,10 +34907,10 @@
 ],
 [
 3,
-4,
-5
+4
 ],
 [
+5,
 6,
 7
 ]
@@ -49705,9 +49699,9 @@
 },
 "terrible": {
 "syllables": [
-"te",
-"rr",
-"ible"
+"ter",
+"ri",
+"ble"
 ],
 "phones": [
 "T",
@@ -49725,10 +49719,10 @@
 2
 ],
 [
-3,
-4
+3
 ],
 [
+4,
 5,
 6
 ]
@@ -50676,9 +50670,9 @@
 },
 "tortuous": {
 "syllables": [
-"to",
-"rt",
-"uous"
+"tor",
+"tu",
+"ous"
 ],
 "phones": [
 "T",
@@ -50698,10 +50692,10 @@
 ],
 [
 3,
-4,
-5
+4
 ],
 [
+5,
 6,
 7
 ]
@@ -55349,9 +55343,9 @@
 },
 "verbiage": {
 "syllables": [
-"v",
-"er",
-"biage"
+"ver",
+"bi",
+"age"
 ],
 "phones": [
 "V",

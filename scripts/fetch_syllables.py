@@ -396,7 +396,9 @@ def syllabify_phone_indices(phones: list[str]) -> list[list[int]]:
 
 # 词级白名单：覆盖算法切分不准的词（构词前缀边界）。
 # 值 = 正确的字母音节切分列表；音素切分若需同步指定，用 MANUAL_PHONE_SPLITS。
-# 触发词：trans- 前缀（s 归前缀）、agitate 等构词边界。
+# 触发词：trans- 前缀（s 归前缀）、agitate 等构词边界，
+# 以及 r 化元音（ar/er/or/ir/ur）被 _vowel_groups 拆碎成无元音碎片的词
+# （如 article 被切成 a·rt·icle，correct 应为 ar·ti·cle）。
 MANUAL_OVERRIDES: dict[str, list[str]] = {
     "transaction": ["trans", "ac", "tion"],
     "transit": ["trans", "it"],
@@ -406,6 +408,22 @@ MANUAL_OVERRIDES: dict[str, list[str]] = {
     "transition": ["trans", "i", "tion"],
     "transient": ["trans", "ient"],
     "agitate": ["ag", "i", "tate"],
+    # r 化元音 + 成音节辅音/静音 e 导致的切碎修复
+    "article": ["ar", "ti", "cle"],
+    "circle": ["cir", "cle"],
+    "erroneous": ["er", "ro", "ne", "ous"],
+    "horrible": ["hor", "ri", "ble"],
+    "hypothermia": ["hy", "po", "ther", "mi", "a"],
+    "irresponsible": ["ir", "re", "spon", "si", "ble"],
+    "comfortable": ["com", "fort", "a", "ble"],
+    "intermediate": ["in", "ter", "me", "di", "ate"],
+    "microorganism": ["mi", "cro", "or", "gan", "ism"],
+    "organism": ["or", "gan", "ism"],
+    "particle": ["par", "ti", "cle"],
+    "portable": ["por", "ta", "ble"],
+    "terrible": ["ter", "ri", "ble"],
+    "tortuous": ["tor", "tu", "ous"],
+    "verbiage": ["ver", "bi", "age"],
 }
 
 # 白名单词的音素切分（每个音节包含的音素索引列表），
@@ -418,7 +436,29 @@ MANUAL_PHONE_SPLITS: dict[str, list[list[int]]] = {
     "transition": [[0, 1, 2, 3, 4], [5, 6], [7, 8]],     # T R AE0 N Z | IH1 SH | AH0 N
     "transient": [[0, 1, 2, 3, 4], [5, 6, 7]],           # T R AE1 N ZH | AH0 N T
     "agitate": [[0, 1, 2], [3, 4], [5]],                 # AE1 JH AH0 | T EY2 | T
+    # r 化元音修复词（音素切分保持按元音核 + 最大起始原则）
+    "article": [[0, 1], [2, 3], [4, 5, 6]],              # AA1 R | T AH0 | K AH0 L
+    "circle": [[0, 1], [2, 3, 4]],                       # S ER1 | K AH0 L
+    "erroneous": [[0, 1], [2], [3, 4], [5, 6]],          # EH0 R | OW1 | N IY0 | AH0 S
+    "horrible": [[0, 1, 2], [3], [4, 5, 6]],             # HH AO1 R | AH0 | B AH0 L
+    "hypothermia": [[0, 1], [2, 3], [4, 5], [6, 7], [8]],  # HH AY2 | P AH0 | TH ER1 | M IY0 | AH0
+    "irresponsible": [[0, 1], [2, 3], [4, 5, 6], [7, 8], [9, 10, 11]],  # IH2 R | AH0 S | P AA1 N | S AH0 | B AH0 L
+    "comfortable": [[0, 1, 2], [3, 4], [5, 6], [7, 8, 9]],  # K AH1 M | F ER0 | T AH0 | B AH0 L
+    "intermediate": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9]],  # IH2 N | T ER0 | M IY1 | D IY0 | IH0 T
+    "microorganism": [[0, 1, 2], [3, 4], [5, 6], [7, 8, 9], [10, 11, 12, 13]],  # M AY2 K | R OW0 | AO1 R | G AH0 N | IH2 Z AH0 M
+    "organism": [[0, 1], [2, 3, 4], [5, 6, 7, 8]],     # AO1 R | G AH0 N | IH2 Z AH0 M
+    "particle": [[0, 1, 2], [3, 4], [5, 6, 7]],          # P AA1 R | T AH0 | K AH0 L
+    "portable": [[0, 1, 2], [3, 4], [5, 6, 7]],          # P AO1 R | T AH0 | B AH0 L
+    "terrible": [[0, 1, 2], [3], [4, 5, 6]],             # T EH1 R | AH0 | B AH0 L
+    "tortuous": [[0, 1, 2], [3, 4], [5, 6, 7]],          # T AO1 R | CH AH0 | W AH0 S
+    "verbiage": [[0, 1], [2, 3], [4, 5]],                # V ER1 | B IY0 | IH0 JH
 }
+
+
+def _has_vowelless_syllable(syllables: list[str]) -> bool:
+    """判断切分结果是否含「无元音字母」的音节（音节必须有元音核）。"""
+    vowel = "aeiouy"
+    return any(not any(c in vowel for c in s.lower()) for s in syllables)
 
 
 def build_syllable_map(words: list[str], cmu: dict) -> dict:
@@ -450,6 +490,11 @@ def build_syllable_map(words: list[str], cmu: dict) -> dict:
             # 取第一条发音（最常用）
             phones = cmu[key][0]
             sylls = syllabify_from_phones(word, phones)
+            # 兜底：若切出无元音音节（如 r 化元音被拆碎），改用拼写规则切分
+            if _has_vowelless_syllable(sylls):
+                fallback = split_core(word)
+                if len(fallback) >= 2:
+                    sylls = fallback
             if len(sylls) >= 2:
                 phone_idx = syllabify_phone_indices(phones)
                 entry: dict = {"syllables": sylls}
