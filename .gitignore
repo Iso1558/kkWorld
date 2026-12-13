@@ -39,8 +39,9 @@ data/讲义原文提取.md
 # 离线预拉取中间产物（可重新生成，不入库）
 _cmudict.dict
 _fetch_progress.json
-public/audio/
 _tmp/
+
+# 注：public/audio/ 已改为入库（离线发音音频需随 GitHub Pages 部署一起上线）
 
 # 调试诊断脚本（探索性一次性工具，不入库）
 scripts/diagnose_*.py
