@@ -8,6 +8,9 @@
  * 为便于单测，浏览器能力通过可注入的 `AudioEnvironment` 提供，默认从 window 解析。
  */
 
+import { audioUrl } from '@/utils/baseUrl';
+
+
 /** 可注入的最小 Audio 播放器接口（对标 HTMLAudioElement 播放所需子集） */
 export interface AudioPlayer {
   /** 播放地址（有道 dictvoice URL 或任意 mp3） */
@@ -61,7 +64,7 @@ export function buildYoudaoUrl(word: string, accent: Accent = DEFAULT_ACCENT): s
  * 文件名统一小写，故此处 toLowerCase 对齐，避免大小写敏感文件系统 404。
  */
 export function buildLocalAudioUrl(word: string): string {
-  return `/audio/${encodeURIComponent(word.toLowerCase())}.mp3`;
+  return audioUrl(`${encodeURIComponent(word.toLowerCase())}.mp3`);
 }
 
 export class AudioService {

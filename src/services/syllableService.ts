@@ -7,6 +7,7 @@
  */
 import type { SyllableMap, SyllableEntry, SyllableTimeMap } from '@/types/dictionary';
 import { syllableAudio } from '@/services/syllableAudioService';
+import { dataUrl } from '@/utils/baseUrl';
 
 /** fetch 响应最小接口，便于测试注入 mock */
 export interface SyllableFetchResponseLike {
@@ -41,7 +42,7 @@ export class SyllableService {
     return this.timesLoaded;
   }
 
-  async load(url = '/data/syllables.json'): Promise<void> {
+  async load(url = dataUrl('syllables.json')): Promise<void> {
     const res = await this.fetchFn(url);
     if (!res.ok) {
       throw new Error(`音节数据加载失败: ${res.status}`);
@@ -51,7 +52,7 @@ export class SyllableService {
   }
 
   /** 加载音节发音时间戳（失败静默，切片发音降级为权重估算兜底） */
-  async loadTimes(url = '/data/syllable_times.json'): Promise<void> {
+  async loadTimes(url = dataUrl('syllable_times.json')): Promise<void> {
     try {
       const res = await this.fetchFn(url);
       if (res.ok) {

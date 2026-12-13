@@ -5,6 +5,7 @@
  * 本文件属于 services 层：不依赖 Vue/reactivity/组件/store。
  */
 import { normalize } from '@/utils/normalize';
+import { dataUrl } from '@/utils/baseUrl';
 import type { DictionaryData, Root, RootKind, Word, WordHit } from '@/types/dictionary';
 
 /** fetch 响应最小接口，便于测试注入 mock（避免依赖真实 Response 对象） */
@@ -48,7 +49,7 @@ export class DictionaryService {
     return this.data !== null;
   }
 
-  async load(url = '/data/dictionary.json'): Promise<void> {
+  async load(url = dataUrl('dictionary.json')): Promise<void> {
     const res = await this.fetchFn(url);
     if (!res.ok) {
       throw new Error(`词典加载失败: ${res.status}`);

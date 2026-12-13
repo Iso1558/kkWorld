@@ -13,6 +13,9 @@
  * 属于 services 层：不依赖 Vue/reactivity/组件/store。
  * 浏览器能力通过可注入的 AudioEnvironment 提供，默认从 window 解析。
  */
+
+import { audioUrl } from '@/utils/baseUrl';
+
 import type { SyllableEntry } from '@/types/dictionary';
 
 /** 音素重音权重（用于时间分配）：主重音 > 次重音 > 弱读 > 辅音 */
@@ -130,7 +133,7 @@ export interface SlicedAudioSourceLike {
  * 这里从同源路径加载，绕开 CORS。
  */
 export function buildAudioUrl(word: string): string {
-  return `/audio/${encodeURIComponent(word)}.mp3`;
+  return audioUrl(`${encodeURIComponent(word)}.mp3`);
 }
 
 /** 从全局解析 AudioContext；node 环境返回 null */

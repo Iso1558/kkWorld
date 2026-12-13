@@ -6,6 +6,7 @@
  * 属于 services 层：不依赖 Vue/reactivity/组件/store。
  */
 import type { WordEnrichment, YoudaoEnrichmentMap } from '@/types/dictionary';
+import { dataUrl } from '@/utils/baseUrl';
 
 /** fetch 响应最小接口，便于测试注入 mock */
 export interface EnrichFetchResponseLike {
@@ -33,7 +34,7 @@ export class EnrichmentService {
     return this.loaded;
   }
 
-  async load(url = '/data/youdao-enrich.json'): Promise<void> {
+  async load(url = dataUrl('youdao-enrich.json')): Promise<void> {
     const res = await this.fetchFn(url);
     if (!res.ok) {
       throw new Error(`增强数据加载失败: ${res.status}`);
