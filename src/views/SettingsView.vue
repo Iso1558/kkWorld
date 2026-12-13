@@ -22,12 +22,12 @@ function onAutoPronounceChange(event: Event): void {
   settings.setAutoPronounce(input.checked);
 }
 
-function clearAllData(): void {
+async function clearAllData(): Promise<void> {
   const confirmed = window.confirm('确定要清空所有本地学习数据吗？此操作不可恢复。');
   if (!confirmed) {
     return;
   }
-  clearAll();
+  await clearAll();
   window.location.reload();
 }
 </script>
