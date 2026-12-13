@@ -35,6 +35,11 @@ jobs:
         # npm/cli#4828 漏装 rollup 原生二进制，npm install 会重解析可选依赖补齐
         run: npm install
 
+      - name: Ensure rollup native binary (Linux)
+        # Windows 生成的 lock 缺失 @rollup/rollup-linux-x64-gnu 条目，显式补装，
+        # 否则 vite build 时 rollup 报 MODULE_NOT_FOUND
+        run: npm install --no-save @rollup/rollup-linux-x64-gnu
+
       - name: Build
         # 直接跑 vite build，跳过 vue-tsc 类型检查（类型检查在本地/PR 已覆盖，
         # 避免 CI 环境依赖差异导致无关的类型错误阻塞部署）
