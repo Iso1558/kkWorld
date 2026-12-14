@@ -9,6 +9,7 @@ import { ref } from 'vue';
 import { storage } from '@/services/storageService';
 import {
   completeToday as computeCompleteToday,
+  getTodayLearnedRootIds as computeTodayLearned,
   getTodayRoots as computeTodayRoots,
 } from '@/services/dailyPlanService';
 import type { DailyPlanState, Root } from '@/types/dictionary';
@@ -43,6 +44,11 @@ export const useDailyPlanStore = defineStore('dailyPlan', () => {
     persist();
   }
 
+  /** 今日累计已学词根 id（去重有序），完成页「复习今日词根」用 */
+  function getTodayLearnedRootIds(): string[] {
+    return computeTodayLearned(state.value);
+  }
+
   /** 跨天仅更新日期标记，不吞未完成批次（架构 §4.1 规则 2） */
   function markActive(date: string): void {
     if (state.value.lastActiveDate !== date) {
@@ -56,5 +62,5 @@ export const useDailyPlanStore = defineStore('dailyPlan', () => {
     storage.remove(STORAGE_KEY);
   }
 
-  return { state, getTodayRoots, completeToday, markActive, reset };
+  return { state, getTodayRoots, completeToday, getTodayLearnedRootIds, markActive, reset };
 });

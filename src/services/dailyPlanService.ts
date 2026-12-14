@@ -28,6 +28,32 @@ export function getTodayRoots(
 }
 
 /**
+ * 获取「今日累计已学」的词根 id（去重，保持首次出现顺序）。
+ *
+ * 完成页「复习今日词根」用：把 completionLog 中 date === 今天 的所有
+ * 条目 rootIds 合并去重。注意只在用户点击「完成今日学习」时落日志，
+ * 故这里统计的正是「点完成时累计」的语义（与需求一致）。
+ *
+ * @param state 当前带背状态
+ * @param date  目标日期（可注入便于测试），默认 todayStr()
+ * @returns 今日已学词根 id（去重有序）
+ */
+export function getTodayLearnedRootIds(state: DailyPlanState, date: string = todayStr()): string[] {
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const entry of state.completionLog) {
+    if (entry.date !== date) continue;
+    for (const id of entry.rootIds) {
+      if (!seen.has(id)) {
+        seen.add(id);
+        result.push(id);
+      }
+    }
+  }
+  return result;
+}
+
+/**
  * 完成今日批次：累积到 completedRootIds 并落一条完成日志。
  *
  * @param today 本次完成的词根

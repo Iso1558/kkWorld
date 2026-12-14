@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted } from 'vue';
+import { useRouter } from 'vue-router';
 import { useDictionaryStore } from '@/stores/dictionary';
 import { useDailyPlanStore } from '@/stores/dailyPlan';
 import { useReviewStore } from '@/stores/review';
@@ -10,6 +11,7 @@ import DailyPlanSection from '@/components/plan/DailyPlanSection.vue';
 import LoadingSpinner from '@/components/common/LoadingSpinner.vue';
 import EmptyState from '@/components/common/EmptyState.vue';
 
+const router = useRouter();
 const dict = useDictionaryStore();
 const plan = useDailyPlanStore();
 const review = useReviewStore();
@@ -39,6 +41,8 @@ function handleComplete(): void {
   for (const root of batch) {
     review.enqueueRoot(root.id, now);
   }
+  // 跳转到完成页（展示鼓励语 + 复习 + 继续学习）
+  void router.push('/complete');
 }
 
 function handleRetry(): void {

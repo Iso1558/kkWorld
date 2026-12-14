@@ -11,6 +11,12 @@ const routes: RouteRecordRaw[] = [
     meta: { title: '今日带背' },
   },
   {
+    path: '/complete',
+    name: 'complete',
+    component: () => import('@/views/CompleteView.vue'),
+    meta: { title: '今日完成' },
+  },
+  {
     path: '/dictionary',
     name: 'dictionary',
     component: () => import('@/views/DictionaryView.vue'),

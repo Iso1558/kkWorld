@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { completeToday, getTodayRoots } from '../dailyPlanService';
+import { completeToday, getTodayLearnedRootIds, getTodayRoots } from '../dailyPlanService';
 import { todayStr } from '@/utils/date';
 import type { DailyPlanState, Root } from '@/types/dictionary';
 
@@ -79,5 +79,39 @@ describe('completeToday', () => {
     expect(second.completedRootIds).toEqual(['r1', 'r2']);
     expect(second.completionLog).toHaveLength(2);
     expect(second.completionLog[1].rootIds).toEqual(['r2']);
+  });
+});
+
+describe('getTodayLearnedRootIds', () => {
+  it('空日志返回空', () => {
+    expect(getTodayLearnedRootIds(makeState())).toEqual([]);
+  });
+
+  it('仅合并今天的日志，忽略历史日期', () => {
+    const state = makeState({
+      completionLog: [
+        { date: '2026-01-01', rootIds: ['r1', 'r2'] },
+        { date: todayStr(), rootIds: ['r3', 'r4'] },
+      ],
+    });
+    expect(getTodayLearnedRootIds(state)).toEqual(['r3', 'r4']);
+  });
+
+  it('多批次今日日志合并并去重，保持首次出现顺序', () => {
+    const state = makeState({
+      completionLog: [
+        { date: todayStr(), rootIds: ['r1', 'r2'] },
+        { date: todayStr(), rootIds: ['r2', 'r3'] },
+      ],
+    });
+    expect(getTodayLearnedRootIds(state)).toEqual(['r1', 'r2', 'r3']);
+  });
+
+  it('可注入目标日期', () => {
+    const state = makeState({
+      completionLog: [{ date: '2026-01-02', rootIds: ['r1'] }],
+    });
+    expect(getTodayLearnedRootIds(state, '2026-01-02')).toEqual(['r1']);
+    expect(getTodayLearnedRootIds(state, '2026-01-03')).toEqual([]);
   });
 });
