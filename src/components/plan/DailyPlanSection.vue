@@ -17,13 +17,14 @@ const emit = defineEmits<{
 /** 当前展示的词根下标（按词根分页，一页一个词根及其衍生单词） */
 const currentIndex = ref(0);
 
-// 词根列表变化（如跨天切批）时复位到第一页，避免下标越界
+// 词根列表变化（完成一批进入下一批、或跨天切批）时，复位到第一页。
+// 关键：不能只在越界时复位——完成今日学习后 roots 换成全新的一批，若长度恰好
+// 相同（如 dailyCount 固定），currentIndex 会停在旧「最后一页」下标，导致
+// 「完成今日学习」按钮在新一批首屏就错误显示。故只要列表引用变化就回到第 0 页。
 watch(
   () => props.roots,
   () => {
-    if (currentIndex.value >= props.roots.length) {
-      currentIndex.value = 0;
-    }
+    currentIndex.value = 0;
   },
 );
 
