@@ -4,7 +4,7 @@ import { useDataReset } from '@/composables/useDataReset';
 import ThemeToggle from '@/components/common/ThemeToggle.vue';
 
 const settings = useSettingsStore();
-const { clearAll } = useDataReset();
+const { clearAll, clearProgress } = useDataReset();
 
 function onDailyCountChange(event: Event): void {
   const input = event.target as HTMLInputElement;
@@ -28,6 +28,15 @@ async function clearAllData(): Promise<void> {
     return;
   }
   await clearAll();
+  window.location.reload();
+}
+
+async function clearProgressData(): Promise<void> {
+  const confirmed = window.confirm('确定要清空学习进度吗？已学词根、复习记录与自测成绩将被重置（生词本与设置保留）。此操作不可恢复。');
+  if (!confirmed) {
+    return;
+  }
+  await clearProgress();
   window.location.reload();
 }
 </script>
@@ -73,7 +82,9 @@ async function clearAllData(): Promise<void> {
 
     <section class="settings__group settings__group--danger">
       <h2 class="settings__label">数据</h2>
-      <p class="settings__hint text-dim">清空收藏、学习进度与设置（仅本地）</p>
+      <p class="settings__hint text-dim">清空学习进度（保留生词本与设置，仅本地）</p>
+      <button type="button" class="settings__danger-btn settings__danger-btn--spaced" @click="clearProgressData">清空学习进度</button>
+      <p class="settings__hint text-dim settings__hint--spaced">清空收藏、学习进度与设置（仅本地）</p>
       <button type="button" class="settings__danger-btn" @click="clearAllData">清空本地数据</button>
     </section>
   </div>
@@ -161,5 +172,13 @@ async function clearAllData(): Promise<void> {
 .settings__danger-btn:hover {
   background: var(--danger);
   color: #ffffff;
+}
+
+.settings__danger-btn--spaced {
+  margin-bottom: 4px;
+}
+
+.settings__hint--spaced {
+  margin-top: 16px;
 }
 </style>

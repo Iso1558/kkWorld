@@ -15,6 +15,13 @@ export const LOCAL_DATA_KEYS: readonly string[] = [
   'raa:quiz',
 ];
 
+/** 学习进度相关数据键（已学词根 + 复习记录 + 自测成绩，不含生词本与设置） */
+export const PROGRESS_DATA_KEYS: readonly string[] = [
+  'raa:dailyPlan',
+  'raa:review',
+  'raa:quiz',
+];
+
 export function useDataReset() {
   /** 删除全部本地数据键（是否刷新页面由调用方决定） */
   async function clearAll(): Promise<void> {
@@ -27,5 +34,12 @@ export function useDataReset() {
     }
   }
 
-  return { clearAll };
+  /** 仅清空学习进度（已学词根/完成日志/复习记录/自测成绩），保留生词本与设置 */
+  async function clearProgress(): Promise<void> {
+    for (const key of PROGRESS_DATA_KEYS) {
+      storage.remove(key);
+    }
+  }
+
+  return { clearAll, clearProgress };
 }
