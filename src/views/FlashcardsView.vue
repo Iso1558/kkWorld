@@ -561,7 +561,31 @@ onMounted(() => {
   width: 100%;
   height: 100%;
   overflow-y: auto;
-  padding-right: 4px;
+  padding-right: 6px;
+  /* 顺滑滚动 + 触屏惯性 */
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  /* 美化滚动条：细、圆角、跟随主题，默认半透明、hover 才醒目 */
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--accent) 35%, transparent) transparent;
+}
+
+.flashcards__back-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.flashcards__back-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.flashcards__back-scroll::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--accent) 30%, transparent);
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.flashcards__back-scroll::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--accent) 55%, transparent);
 }
 
 .flashcards__word--back {
