@@ -7,6 +7,7 @@
 import { defineStore } from 'pinia';
 import { ref } from 'vue';
 import { storage } from '@/services/storageService';
+import { schedulePush } from '@/services/syncTrigger';
 import type { QuizScoreRecord } from '@/types/dictionary';
 
 const STORAGE_KEY = 'raa:quiz';
@@ -34,6 +35,7 @@ export const useQuizScoreStore = defineStore('quizScore', () => {
 
   function persist(): void {
     storage.set(STORAGE_KEY, records.value);
+    schedulePush();
   }
 
   /** 追加一轮成绩（at 取当前时间），保持时间升序 */

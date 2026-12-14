@@ -7,6 +7,7 @@
 import { defineStore } from 'pinia';
 import { ref } from 'vue';
 import { storage } from '@/services/storageService';
+import { schedulePush } from '@/services/syncTrigger';
 import {
   completeToday as computeCompleteToday,
   getTodayLearnedRootIds as computeTodayLearned,
@@ -33,6 +34,7 @@ export const useDailyPlanStore = defineStore('dailyPlan', () => {
 
   function persist(): void {
     storage.set(STORAGE_KEY, state.value);
+    schedulePush();
   }
 
   function getTodayRoots(allRoots: Root[], dailyCount: number): Root[] {

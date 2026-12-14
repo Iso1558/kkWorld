@@ -13,6 +13,18 @@ export default defineConfig(({ mode }) => {
     plugins: [vue()],
     // 部署子路径时由 .env.production 注入 BASE_PATH，默认根路径
     base,
+    // dev server 监听部署工具注入的 PORT（默认 3000），绑定 0.0.0.0 供反向代理访问
+    server: {
+      host: '0.0.0.0',
+      port: Number(process.env.PORT) || 3000,
+      allowedHosts: true,
+    },
+    // preview server 同样读取 PORT（供 vite preview 场景）
+    preview: {
+      host: '0.0.0.0',
+      port: Number(process.env.PORT) || 3000,
+      allowedHosts: true,
+    },
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

@@ -7,6 +7,7 @@
 import { defineStore } from 'pinia';
 import { ref } from 'vue';
 import { storage } from '@/services/storageService';
+import { schedulePush } from '@/services/syncTrigger';
 import { scheduleReview, dueRecords } from '@/services/reviewScheduler';
 import type { ReviewRecord, ReviewGrade } from '@/types/dictionary';
 
@@ -31,6 +32,7 @@ export const useReviewStore = defineStore('review', () => {
 
   function persist(): void {
     storage.set(STORAGE_KEY, records.value);
+    schedulePush();
   }
 
   /** 将词根加入复习队列（完成带背时调用）。已存在则忽略，首次 nextReviewAt = now（立即可复习） */

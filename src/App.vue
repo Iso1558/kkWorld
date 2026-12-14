@@ -1,16 +1,48 @@
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed, onMounted, onUnmounted, watch } from 'vue';
 import { RouterLink, RouterView } from 'vue-router';
 import { useResponsive } from '@/composables/useResponsive';
 import { useReviewStore } from '@/stores/review';
+import { useAuthStore } from '@/stores/auth';
 import ThemeToggle from '@/components/common/ThemeToggle.vue';
 import AppToast from '@/components/common/AppToast.vue';
+import AuthEntry from '@/components/common/AuthEntry.vue';
 
 const { isMobile } = useResponsive();
 const review = useReviewStore();
+const auth = useAuthStore();
 
 /** 到期复习词根数量（导航角标） */
 const dueCount = computed(() => review.dueCount(Date.now()));
+
+// 启动时初始化登录态；登录成功（含微信回调回来后的刷新）后触发一次云端同步。
+// 同步节流：用 session 引用变化判断是否「刚登录」，避免每次进入都重复同步。
+let lastSyncedSession: string | null = null;
+onMounted(() => {
+  auth.init();
+  // 会话就绪（异步）后同步一次
+  const checkSync = () => {
+    if (!auth.ready) {
+      return;
+    }
+    const sid = auth.session ? String(auth.session.accessToken) : null;
+    if (sid && sid !== lastSyncedSession) {
+      lastSyncedSession = sid;
+      void auth.syncAfterLogin();
+    }
+  };
+  const stopWatch = watch(
+    () => auth.ready,
+    (ready) => {
+      if (ready) {
+        checkSync();
+      }
+    },
+  );
+  // 初次也可能已 ready
+  checkSync();
+  onUnmounted(stopWatch);
+});
 
 const navItems: { to: string; label: string }[] = [
   { to: '/', label: '首页' },
@@ -35,7 +67,10 @@ const navItems: { to: string; label: string }[] = [
             <span v-if="item.to === '/review' && dueCount > 0" class="nav-badge">{{ dueCount }}</span>
           </RouterLink>
         </nav>
-        <ThemeToggle />
+        <div class="app-header__actions">
+          <AuthEntry />
+          <ThemeToggle />
+        </div>
       </div>
     </header>
 
@@ -77,6 +112,12 @@ const navItems: { to: string; label: string }[] = [
   justify-content: space-between;
   gap: 16px;
   min-height: 56px;
+}
+
+.app-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .brand {

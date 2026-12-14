@@ -12,6 +12,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
+    "@tencent-ai/workbuddy-cloud-sdk": "^0.1.4-dev.7a7e653.202612091055",
     "echarts": "^6.1.0",
     "pinia": "^2.2.2",
     "vue": "^3.4.38",

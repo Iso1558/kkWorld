@@ -7,6 +7,7 @@
 import { defineStore } from 'pinia';
 import { computed, ref } from 'vue';
 import { storage } from '@/services/storageService';
+import { schedulePush } from '@/services/syncTrigger';
 import type { Settings, Theme } from '@/types/dictionary';
 
 const STORAGE_KEY = 'raa:settings';
@@ -33,6 +34,7 @@ export const useSettingsStore = defineStore('settings', () => {
 
   function persist(): void {
     storage.set(STORAGE_KEY, state.value);
+    schedulePush();
   }
 
   function setTheme(value: Theme): void {

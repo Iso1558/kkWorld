@@ -7,6 +7,7 @@
 import { defineStore } from 'pinia';
 import { ref } from 'vue';
 import { storage } from '@/services/storageService';
+import { schedulePush } from '@/services/syncTrigger';
 import type { Favorite } from '@/types/dictionary';
 
 const STORAGE_KEY = 'raa:favorites';
@@ -30,6 +31,7 @@ export const useFavoritesStore = defineStore('favorites', () => {
 
   function persist(): void {
     storage.set(STORAGE_KEY, favorites.value);
+    schedulePush();
   }
 
   function isFavorite(wordId: string): boolean {
