@@ -15,6 +15,7 @@
 - **发音**：整词真人英音（离线打包）+ 浏览器 TTS 兜底
 - **闪卡记忆**：正反面翻转记忆，点击单词展示音节切词（如 `u·ten·sil`），点击单个音节可切片发音
 - **学习进度**：学习天数、掌握词数、复习曲线等统计图表
+- **跨设备同步**：微信扫码登录后可选把学习进度同步到云端（本地优先，离线可用）
 
 ## 🛠 技术栈
 
@@ -27,7 +28,7 @@
 | 路由 | Vue Router 4 |
 | 测试 | Vitest |
 | UI | 纯手写组件 + CSS 设计令牌（无重型 UI 库） |
-| 存储 | localStorage（收藏/进度/设置）+ IndexedDB（二期复习记录） |
+| 存储 | IndexedDB（内存镜像 + 异步落盘，localStorage/内存降级） |
 | 发音 | Web Speech API（TTS）+ 离线真人英音 mp3 |
 
 **架构原则**：数据与业务解耦，严格分层 `views → composables → stores → services → utils`，索引一次构建多次查询（内存 Map）。详见 [`DEVELOPMENT_CONSTITUTION.md`](./DEVELOPMENT_CONSTITUTION.md) 与 [`docs/技术架构设计.md`](./docs/技术架构设计.md)。

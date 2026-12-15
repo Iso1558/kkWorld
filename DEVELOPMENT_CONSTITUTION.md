@@ -1,8 +1,8 @@
 # 开发规则（宪法）
 
 > 项目：词根词缀学习网站（Roots & Affixes Learning）
-> 版本：v1.0 · 生效日期：2026-12-08
-> 上游依据：《技术架构设计 v1.0》（`docs/技术架构设计.md`）、《PRD v1.0》
+> 版本：v1.1 · 生效日期：2026-12-08
+> 上游依据：《技术架构设计 v1.1》（`docs/技术架构设计.md`）、《PRD v1.0》
 > 适用范围：本项目全部代码、配置、数据与文档的编写、修改、删除。
 >
 > **本宪法优先级最高。** 任何 PRD、任务、个人偏好与本宪法冲突时，以本宪法为准；如需改变本宪法，必须先修改本文件并留下变更记录，不得绕过。
@@ -28,25 +28,35 @@ src/
 ├── main.ts / App.vue          # 入口与全局布局，只做组装，不写业务
 ├── assets/styles/             # tokens.css / base.css / utils.css（仅样式，无逻辑）
 ├── types/dictionary.ts        # 数据契约（唯一 schema 权威来源）
-├── router/index.ts            # 路由表（一期 + 二期占位）
+├── router/index.ts            # 路由表（10 页，懒加载）
+├── config/cloud.ts            # 云服务公开配置（endpoint / publishableKey）
+├── plugins/echarts.ts         # ECharts 按需注册（进度页图表）
 ├── stores/                    # Pinia：状态 + 持久化 + 暴露给 UI
 │   ├── dictionary.ts / favorites.ts / dailyPlan.ts / settings.ts
+│   ├── review.ts / quizScore.ts        # 二期复习与自测
+│   └── auth.ts                         # 微信登录态 + 登录后同步编排
 ├── services/                  # 纯业务逻辑，无 UI 依赖，可单测
-│   ├── dictionaryService.ts / storageService.ts
-│   ├── speechService.ts / dailyPlanService.ts
-├── composables/               # 连接 Service 与组件（useTheme/useSpeech/useSearch/useResponsive）
-├── utils/                     # 无状态纯函数（normalize/date/format）
+│   ├── dictionaryService.ts / storageService.ts / dailyPlanService.ts
+│   ├── speechService.ts / audioService.ts / syllableService.ts / syllableAudioService.ts
+│   ├── enrichmentService.ts / encouragementService.ts
+│   ├── reviewScheduler.ts / quizGenerator.ts / statsService.ts
+│   └── cloudService.ts / syncService.ts / syncTrigger.ts   # 云端同步
+├── composables/               # 连接 Service 与组件
+│   ├── useTheme / useSpeech / useSearch / useResponsive / useToast
+│   ├── useQuiz / useDataReset
+│   └── useEnrichment / useSyllables / useEncouragement / useProgressStats
+├── utils/                     # 无状态纯函数（normalize/date/format/baseUrl）
 ├── components/
-│   ├── common/                # 原子组件（按钮/搜索框/加载态/空态/Toast）
+│   ├── common/                # 原子组件（按钮/搜索框/加载态/空态/Toast/AuthEntry…）
 │   ├── root/  word/  plan/    # 业务组件（卡片/详情/带背区块）
-└── views/                     # 页面级组件
+└── views/                     # 页面级组件（10 页）
 ```
 
 ### 1.2 分层职责铁律
 
 | 层 | 可以做什么 | 禁止做什么 |
 |----|-----------|-----------|
-| `views/` | 组合组件、调 store/composable、处理路由参数 | 写业务算法、直接 `fetch`、直接读 `localStorage`、写 SQL 式查询逻辑 |
+| `views/` | 组合组件、调 store/composable、处理路由参数 | 写业务算法、直接 `fetch`、直接读 `localStorage`、直接 import `service`/`utils`（应经 `composable`）、写 SQL 式查询逻辑 |
 | `components/` | 展示 props、emit 事件、调用注入的 composable | 持有全局状态、直接 import store 以外的业务逻辑 |
 | `composables/` | 编排 service + store + 响应式 | 写底层算法（应下沉到 service/utils） |
 | `stores/` | 状态、持久化、暴露 getter/action | 写复杂业务规则（应下沉到 service 纯函数） |
@@ -220,7 +230,7 @@ src/
 
 ### 7.1 架构层面禁止
 
-1. 禁止引入后端 / BaaS / 任何服务端依赖（本项目是纯前端）。
+1. 禁止引入后端 / 自建 BaaS / 任何服务端依赖（本项目是纯前端，无自有后端）。**唯一授权例外**：`@tencent-ai/workbuddy-cloud-sdk`（WorkBuddy Cloud，仅用于可选登录与学习进度跨设备同步，本地优先、离线可用，见架构 §12），不得扩展为其他服务端业务依赖。
 2. 禁止引入未经架构文档登记的第三方库（尤其重型 UI 库 Element/Ant/MUI、Fuse.js、axios 等，除非先登记理由）。
 3. 禁止破坏"数据与业务解耦"：禁止在 `views/` 里写查询逻辑、在 `services/` 里写 Vue 响应式。
 4. 禁止在非安全上下文部署（TTS 需 HTTPS 或 localhost）。
@@ -252,5 +262,6 @@ src/
 | 日期 | 版本 | 变更内容 | 依据 |
 |------|------|---------|------|
 | 2026-12-08 | v1.0 | 初始制定 | 技术架构设计 v1.0 |
+| 2026-12-15 | v1.1 | 目录树与分层职责对齐现状；修订 §7.1-1，登记 WorkBuddy Cloud 为唯一授权 BaaS（可选登录同步，见架构 §12） | 代码现状（云端同步已上线）+ 技术架构设计 v1.1 |
 
 > 修改本宪法：必须先在此表格登记变更（日期/版本/内容/依据），再改正文，禁止未登记直接改。
