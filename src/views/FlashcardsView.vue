@@ -2,9 +2,8 @@
 import { computed, onMounted, ref, watch } from 'vue';
 import { useDictionaryStore } from '@/stores/dictionary';
 import type { Word, WordEnrichment, SyllableEntry } from '@/types/dictionary';
-import { enrichmentService } from '@/services/enrichmentService';
-import { syllableService } from '@/services/syllableService';
-import { syllableAudio } from '@/services/syllableAudioService';
+import { useEnrichment } from '@/composables/useEnrichment';
+import { useSyllables } from '@/composables/useSyllables';
 import { useToast } from '@/composables/useToast';
 import PronunciationButton from '@/components/common/PronunciationButton.vue';
 import LoadingSpinner from '@/components/common/LoadingSpinner.vue';
@@ -21,14 +20,13 @@ interface CardItem {
 const DEFAULT_DECK_SIZE = 20;
 
 const dict = useDictionaryStore();
+const enrichment = useEnrichment();
+const syllables = useSyllables();
 
 const isLoading = computed(() => dict.status === 'idle' || dict.status === 'loading');
 
 /** 有道增强数据是否已就绪（用于在抽卡前确保背面数据齐全） */
-const enrichReady = ref(false);
-
-/** 音节切分数据是否已就绪（切词展示依赖） */
-const syllableReady = ref(false);
+const enrichReady = enrichment.ready;
 
 /** 当前卡片是否显示音节切词（点击单词切换，正反面共用） */
 const showSyllables = ref(false);
@@ -40,7 +38,7 @@ const toast = useToast();
 
 /** 当前卡片可展示的音节条目（含音素字段，供切片发音） */
 const currentSyllableEntry = computed<SyllableEntry | undefined>(() =>
-  currentCard.value ? syllableService.getEntry(currentCard.value.word.word) : undefined,
+  currentCard.value ? syllables.getEntry(currentCard.value.word.word) : undefined,
 );
 
 /** 当前卡片可展示的音节列表 */
@@ -53,7 +51,7 @@ const allCards = computed<CardItem[]>(() =>
         root.words.map((word) => ({
           word,
           rootName: root.root,
-          enrichment: enrichmentService.getEnrichment(word.word),
+          enrichment: enrichment.getEnrichment(word.word),
         })),
       )
     : [],
@@ -146,12 +144,12 @@ function playSyllable(index: number): void {
   const card = currentCard.value;
   const entry = currentSyllableEntry.value;
   if (!card || !entry) return;
-  if (!entry.phones || !entry.syllablePhones) {
+  if (!syllables.canPlaySyllable(entry)) {
     toast.show('该单词暂不支持音节发音', 'info');
     return;
   }
   speakingSyllable.value = index;
-  void syllableAudio.playSyllable(
+  void syllables.playSyllable(
     entry,
     card.word.word,
     index,
@@ -190,36 +188,10 @@ onMounted(() => {
   if (dict.status === 'idle') {
     void dict.load();
   }
-  // 并行加载有道增强数据；就绪后置标记（失败静默，背面仍用 PDF 字段兜底）
-  if (!enrichmentService.isReady()) {
-    void enrichmentService
-      .load()
-      .then(() => {
-        enrichReady.value = true;
-      })
-      .catch(() => {
-        enrichReady.value = true; // 失败也置 true，避免卡在未就绪态
-      });
-  } else {
-    enrichReady.value = true;
-  }
-  // 并行加载音节切分数据（失败静默，切词功能降级为不展示）
-  if (!syllableService.isReady()) {
-    void syllableService
-      .load()
-      .then(() => {
-        syllableReady.value = true;
-      })
-      .catch(() => {
-        syllableReady.value = true; // 失败也置 true，避免卡在未就绪态
-      });
-  } else {
-    syllableReady.value = true;
-  }
-  // 加载音节发音时间戳（静音定界 + 权重内插，切片发音优先用精确时间戳）
-  if (!syllableService.isTimesReady()) {
-    void syllableService.loadTimes();
-  }
+  // 并行加载有道增强数据（失败静默，背面仍用 PDF 字段兜底）
+  void enrichment.ensureLoaded();
+  // 并行加载音节切分数据与发音时间戳（失败静默，切词功能降级为不展示）
+  void syllables.ensureLoaded();
 });
 </script>
 

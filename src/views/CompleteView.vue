@@ -3,10 +3,9 @@ import { computed, onMounted, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import { useDictionaryStore } from '@/stores/dictionary';
 import { useDailyPlanStore } from '@/stores/dailyPlan';
-import { pickEncouragement } from '@/services/encouragementService';
-import { enrichmentService } from '@/services/enrichmentService';
-import { syllableService } from '@/services/syllableService';
-import { syllableAudio } from '@/services/syllableAudioService';
+import { useEncouragement } from '@/composables/useEncouragement';
+import { useEnrichment } from '@/composables/useEnrichment';
+import { useSyllables } from '@/composables/useSyllables';
 import { useToast } from '@/composables/useToast';
 import type { Root, Word, WordEnrichment, SyllableEntry } from '@/types/dictionary';
 import LoadingSpinner from '@/components/common/LoadingSpinner.vue';
@@ -23,6 +22,9 @@ const router = useRouter();
 const dict = useDictionaryStore();
 const plan = useDailyPlanStore();
 const toast = useToast();
+const { encouragement } = useEncouragement();
+const enrichment = useEnrichment();
+const syllables = useSyllables();
 
 const isLoading = computed(() => dict.status === 'idle' || dict.status === 'loading');
 
@@ -41,29 +43,20 @@ const reviewCards = computed<CardItem[]>(() =>
     root.words.map((word) => ({
       word,
       rootName: root.root,
-      enrichment: enrichmentService.getEnrichment(word.word),
+      enrichment: enrichment.getEnrichment(word.word),
     })),
   ),
 );
 
 /** 鼓励语：进入页面时随机抽取一句并固定（本次访问内不跳变） */
-const encouragement = ref('');
 onMounted(() => {
-  encouragement.value = pickEncouragement();
   if (dict.status === 'idle') {
     void dict.load();
   }
   // 并行加载有道增强数据（失败静默，背面仍用 PDF 字段兜底）
-  if (!enrichmentService.isReady()) {
-    void enrichmentService.load().catch(() => undefined);
-  }
+  void enrichment.ensureLoaded();
   // 并行加载音节切分数据（失败静默，切词功能降级）
-  if (!syllableService.isReady()) {
-    void syllableService.load().catch(() => undefined);
-  }
-  if (!syllableService.isTimesReady()) {
-    void syllableService.loadTimes();
-  }
+  void syllables.ensureLoaded();
 });
 
 // —— 闪卡复习流程 ——
@@ -81,7 +74,7 @@ const isLast = computed(() => reviewIndex.value === reviewCards.value.length - 1
 
 /** 当前卡片可展示的音节条目 */
 const currentSyllableEntry = computed<SyllableEntry | undefined>(() =>
-  currentCard.value ? syllableService.getEntry(currentCard.value.word.word) : undefined,
+  currentCard.value ? syllables.getEntry(currentCard.value.word.word) : undefined,
 );
 const currentSyllables = computed(() => currentSyllableEntry.value?.syllables ?? []);
 
@@ -144,12 +137,12 @@ function playSyllable(index: number): void {
   const card = currentCard.value;
   const entry = currentSyllableEntry.value;
   if (!card || !entry) return;
-  if (!entry.phones || !entry.syllablePhones) {
+  if (!syllables.canPlaySyllable(entry)) {
     toast.show('该单词暂不支持音节发音', 'info');
     return;
   }
   speakingSyllable.value = index;
-  void syllableAudio.playSyllable(
+  void syllables.playSyllable(
     entry,
     card.word.word,
     index,
