@@ -11,6 +11,22 @@ export type RootKind = 'root' | 'prefix' | 'suffix';
 /** 主题模式 */
 export type Theme = 'dark' | 'light';
 
+/** 单词词根词缀切分片段类型 */
+export type WordSegmentKind = 'root' | 'prefix' | 'suffix' | 'other';
+
+/**
+ * 单词的单个词根/词缀切分片段（三期切词功能，可选）。
+ * 所有片段按序拼接严格等于原词（大小写不敏感），由 scripts/generate_segments.py 生成。
+ */
+export interface WordSegment {
+  /** 片段文本（取自原词，各段拼接等于原词） */
+  text: string;
+  /** 片段类型 */
+  kind: WordSegmentKind;
+  /** 含义说明（可缺省） */
+  meaning?: string;
+}
+
 /** 衍生词 */
 export interface Word {
   /** 全库唯一 id，形如 `word_agent`（不带词根前缀） */
@@ -35,6 +51,8 @@ export interface Word {
   exampleSource: string;
   /** 【补充注意】 */
   notes: string;
+  /** 词根词缀切分片段（三期切词功能，可选；无此字段或长度 <2 时不展示切词） */
+  segments?: WordSegment[];
 }
 
 /** 词根 */

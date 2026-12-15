@@ -1,12 +1,27 @@
 <script setup lang="ts">
+import { computed, ref } from 'vue';
 import type { WordHit } from '@/types/dictionary';
+import { canSplitWord } from '@/utils/segments';
 import PronunciationButton from '@/components/common/PronunciationButton.vue';
 import FavoriteButton from '@/components/common/FavoriteButton.vue';
 
-defineProps<{
+const props = defineProps<{
   /** 单词反查/搜索命中（含 word 与所属 root） */
   hit: WordHit;
 }>();
+
+/** 切词展开态：点击单词在原词上原地分段高亮，再点恢复 */
+const splitOpen = ref(false);
+
+const splittable = computed(() =>
+  canSplitWord(props.hit.word.word, props.hit.word.segments),
+);
+
+function toggleSplit() {
+  if (splittable.value) {
+    splitOpen.value = !splitOpen.value;
+  }
+}
 </script>
 
 <template>
@@ -14,7 +29,30 @@ defineProps<{
     <div class="word-card__header">
       <div class="word-card__title">
         <div class="word-card__title-row">
-          <h3 class="word-card__word serif-title">{{ hit.word.word }}</h3>
+          <h3
+            class="word-card__word serif-title"
+            :class="{
+              'word-card__word--splittable': splittable,
+              'word-card__word--split': splitOpen && splittable,
+            }"
+            :title="splittable ? '点击切词 / 再点恢复' : undefined"
+            role="button"
+            :tabindex="splittable ? 0 : undefined"
+            @click="toggleSplit"
+            @keydown.enter.prevent="toggleSplit"
+            @keydown.space.prevent="toggleSplit"
+          >
+            <template v-if="splitOpen && splittable">
+              <span
+                v-for="(seg, index) in hit.word.segments"
+                :key="index"
+                class="word-card__seg"
+                :class="`word-card__seg--${seg.kind}`"
+                :title="seg.meaning || seg.text"
+              >{{ seg.text }}</span>
+            </template>
+            <template v-else>{{ hit.word.word }}</template>
+          </h3>
           <span v-if="hit.word.phonetic" class="word-card__phonetic">{{ hit.word.phonetic }}</span>
           <span v-if="hit.word.pos" class="word-card__pos">{{ hit.word.pos }}</span>
         </div>
@@ -97,6 +135,54 @@ defineProps<{
   font-size: 1.4rem;
   color: var(--text);
   overflow-wrap: anywhere;
+}
+
+.word-card__word--splittable {
+  cursor: pointer;
+  border-radius: 6px;
+  transition:
+    background 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.word-card__word--splittable:hover,
+.word-card__word--splittable:focus-visible {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+  outline: none;
+}
+
+.word-card__word--split {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+
+.word-card__seg {
+  white-space: nowrap;
+}
+
+/* 片段间用中点分隔，直观呈现“在同一单词上切分” */
+.word-card__seg:not(:last-child)::after {
+  content: '·';
+  color: var(--text-dim);
+  margin: 0 1px;
+}
+
+.word-card__seg--root {
+  color: var(--accent);
+}
+
+.word-card__seg--prefix {
+  color: var(--accent-2);
+}
+
+.word-card__seg--suffix {
+  color: var(--accent-3);
+}
+
+.word-card__seg--other {
+  color: var(--text-dim);
 }
 
 .word-card__phonetic {
