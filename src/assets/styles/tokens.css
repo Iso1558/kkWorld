@@ -9,6 +9,7 @@
   --text-dim: #9aa0a8; /* 次要文本 */
   --accent: #5fb3a1; /* 主色：青绿，醒目且柔和 */
   --accent-2: #e0a458; /* 强调/收藏星：暖橙 */
+  --accent-3: #9a8fd1; /* 后缀片段：柔紫，与主色/强调色区分 */
   --danger: #d06b6b;
   --border: #2b333f;
   --radius: 12px;
@@ -26,6 +27,7 @@
   --text-dim: #6b6b6b;
   --accent: #2e8b7a;
   --accent-2: #c07b2a;
+  --accent-3: #6b5ba8;
   --border: #e5e1d8;
   --danger: #c25b5b;
   --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);

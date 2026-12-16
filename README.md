@@ -14,7 +14,9 @@
 - **生词本**：收藏生词，集中复习
 - **发音**：整词真人英音（离线打包）+ 浏览器 TTS 兜底
 - **闪卡记忆**：正反面翻转记忆，点击单词展示音节切词（如 `u·ten·sil`），点击单个音节可切片发音
+- **词根词缀切词**：单词卡片上点击单词，按词根/词缀在原词上原地分段高亮（如 `activ·ity`），再点恢复
 - **学习进度**：学习天数、掌握词数、复习曲线等统计图表
+- **跨设备同步**：微信扫码登录后可选把学习进度同步到云端（本地优先，离线可用）
 
 ## 🛠 技术栈
 
@@ -27,7 +29,7 @@
 | 路由 | Vue Router 4 |
 | 测试 | Vitest |
 | UI | 纯手写组件 + CSS 设计令牌（无重型 UI 库） |
-| 存储 | localStorage（收藏/进度/设置）+ IndexedDB（二期复习记录） |
+| 存储 | IndexedDB（内存镜像 + 异步落盘，localStorage/内存降级） |
 | 发音 | Web Speech API（TTS）+ 离线真人英音 mp3 |
 
 **架构原则**：数据与业务解耦，严格分层 `views → composables → stores → services → utils`，索引一次构建多次查询（内存 Map）。详见 [`DEVELOPMENT_CONSTITUTION.md`](./DEVELOPMENT_CONSTITUTION.md) 与 [`docs/技术架构设计.md`](./docs/技术架构设计.md)。
@@ -112,6 +114,7 @@ npm run test:watch
 4. **发音时间戳**：`generate_syllable_times.py` 用「静音定界 + 权重内插」估算每个音节的精确起止时间
 5. **整词音频**：`fetch_audio.py` 下载有道英音 mp3 → `compress_audio.py` 用 PyAV 压缩到 32kbps 单声道
 6. **增强数据**：`fetch_youdao.py` 拉取词源故事、常用搭配、双语例句
+7. **词根词缀切分**：`generate_segments.py` 解析 `breakdown` 并与原词做字符对齐，生成 `word.segments`（原地分段高亮用）
 
 > 音频与中间产物（`public/audio/`、`_cmudict.dict` 等）体积较大，已 git 忽略，需在部署前运行对应脚本生成。
 

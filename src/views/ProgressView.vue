@@ -7,13 +7,7 @@ import { useDailyPlanStore } from '@/stores/dailyPlan';
 import { useReviewStore } from '@/stores/review';
 import { useQuizScoreStore } from '@/stores/quizScore';
 import { useSettingsStore } from '@/stores/settings';
-import {
-  buildDailyProgress,
-  computeMasteredWords,
-  computeQuizAccuracy,
-  computeReviewDistribution,
-  computeStudyDays,
-} from '@/services/statsService';
+import { useProgressStats } from '@/composables/useProgressStats';
 import LoadingSpinner from '@/components/common/LoadingSpinner.vue';
 import EmptyState from '@/components/common/EmptyState.vue';
 
@@ -25,21 +19,24 @@ const settings = useSettingsStore();
 
 const isLoading = computed(() => dict.status === 'idle' || dict.status === 'loading');
 
-// —— 概览指标 ——
-const studyDays = computed(() => computeStudyDays(plan.state.completionLog));
-const masteredRoots = computed(() => plan.state.completedRootIds.length);
-const masteredWords = computed(() =>
-  dict.status === 'ready'
-    ? computeMasteredWords(dict.getAllRootsInOrder(), plan.state.completedRootIds)
-    : 0,
-);
-const quizAccuracy = computed(() => computeQuizAccuracy(quizScore.records));
+// —— 概览指标与图表数据（经 useProgressStats 编排 store → statsService）——
+const {
+  studyDays,
+  masteredRoots,
+  masteredWords,
+  quizAccuracy,
+  dailyProgress,
+  reviewDist,
+} = useProgressStats({
+  completionLog: () => plan.state.completionLog,
+  completedRootIds: () => plan.state.completedRootIds,
+  allRoots: () => (dict.status === 'ready' ? dict.getAllRootsInOrder() : []),
+  isReady: () => dict.status === 'ready',
+  quizRecords: () => quizScore.records,
+  reviewRecords: () => review.records,
+});
 const reviewTotal = computed(() => review.records.length);
 const reviewDueCount = computed(() => review.dueCount(Date.now()));
-
-// —— 图表数据 ——
-const dailyProgress = computed(() => buildDailyProgress(plan.state.completionLog));
-const reviewDist = computed(() => computeReviewDistribution(review.records));
 
 // 主题相关颜色（从 CSS 变量读取，响应深浅色切换）
 const isDark = computed(() => settings.theme === 'dark');
