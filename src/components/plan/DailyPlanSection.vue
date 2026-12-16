@@ -17,6 +17,31 @@ const emit = defineEmits<{
 /** 当前展示的词根下标（按词根分页，一页一个词根及其衍生单词） */
 const currentIndex = ref(0);
 
+/** 触摸滑动起点坐标（用于左右滑动切词根，与闪卡手势一致） */
+let touchStartX = 0;
+let touchStartY = 0;
+/** 判定为滑动的阈值（px） */
+const SWIPE_THRESHOLD = 50;
+
+function onTouchStart(e: TouchEvent): void {
+  if (e.touches.length !== 1) return;
+  touchStartX = e.touches[0].clientX;
+  touchStartY = e.touches[0].clientY;
+}
+
+function onTouchEnd(e: TouchEvent): void {
+  if (e.changedTouches.length !== 1) return;
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  const dy = e.changedTouches[0].clientY - touchStartY;
+  // 水平位移需明显大于垂直，且超过阈值，才视为切词根（避免误触上下滚动）
+  if (Math.abs(dx) < SWIPE_THRESHOLD || Math.abs(dx) < Math.abs(dy)) return;
+  if (dx < 0) {
+    goNext();
+  } else {
+    goPrev();
+  }
+}
+
 // 词根列表变化（完成一批进入下一批、或跨天切批）时，复位到第一页。
 // 关键：不能只在越界时复位——完成今日学习后 roots 换成全新的一批，若长度恰好
 // 相同（如 dailyCount 固定），currentIndex 会停在旧「最后一页」下标，导致
@@ -63,7 +88,11 @@ function handleComplete(): void {
     />
 
     <template v-else>
-      <div class="daily-plan__viewport">
+      <div
+        class="daily-plan__viewport"
+        @touchstart.passive="onTouchStart"
+        @touchend.passive="onTouchEnd"
+      >
         <button
           type="button"
           class="daily-plan__arrow daily-plan__arrow--prev"
@@ -228,23 +257,14 @@ function handleComplete(): void {
   outline-offset: 2px;
 }
 
-/* 窄屏：箭头缩小、贴边，避免遮挡词根内容 */
+/* 窄屏：隐藏左右箭头，词根内容区不再为箭头让位（卡片靠容器留白放大） */
 @media (max-width: 767px) {
   .daily-plan__root {
-    padding: 0 60px;
+    padding: 0;
   }
 
   .daily-plan__arrow {
-    width: 44px;
-    height: 44px;
-  }
-
-  .daily-plan__arrow--prev {
-    left: 8px;
-  }
-
-  .daily-plan__arrow--next {
-    right: 8px;
+    display: none;
   }
 }
 

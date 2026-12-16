@@ -119,4 +119,11 @@ function handleRetry(): void {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+
+/* 移动端：卡片左右各留 15px（覆盖全局 container 的 16px padding） */
+@media (max-width: 767px) {
+  .home {
+    padding-inline: 15px;
+  }
+}
 </style>

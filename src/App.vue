@@ -54,6 +54,33 @@ const navItems: { to: string; label: string }[] = [
   { to: '/progress', label: '进度' },
   { to: '/settings', label: '设置' },
 ];
+
+/**
+ * 移动端底部 Tab（精简为 4 个核心入口，配图标，原生 App 手感）。
+ * 其余入口（复习/自测/生词本/设置）仍可通过顶部或页面内到达。
+ */
+const tabItems: { to: string; label: string; icon: string }[] = [
+  {
+    to: '/',
+    label: '首页',
+    icon: 'M3 12l9-9 9 9M5 10v10a1 1 0 001 1h4v-6h4v6h4a1 1 0 001-1V10',
+  },
+  {
+    to: '/flashcards',
+    label: '闪卡',
+    icon: 'M4 5a2 2 0 012-2h9l5 5v12a2 2 0 01-2 2H6a2 2 0 01-2-2V5zM14 3v5h5',
+  },
+  {
+    to: '/dictionary',
+    label: '词典',
+    icon: 'M4 5a2 2 0 012-2h12a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V5zM4 7h16',
+  },
+  {
+    to: '/progress',
+    label: '进度',
+    icon: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+  },
+];
 </script>
 
 <template>
@@ -80,13 +107,26 @@ const navItems: { to: string; label: string }[] = [
 
     <nav v-if="isMobile" class="app-tabbar" aria-label="移动端导航">
       <RouterLink
-        v-for="item in navItems"
+        v-for="item in tabItems"
         :key="item.to"
         :to="item.to"
         class="tabbar-link"
       >
-        {{ item.label }}
-        <span v-if="item.to === '/review' && dueCount > 0" class="nav-badge">{{ dueCount }}</span>
+        <svg
+          class="tabbar-icon"
+          viewBox="0 0 24 24"
+          width="22"
+          height="22"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path :d="item.icon" />
+        </svg>
+        <span class="tabbar-label">{{ item.label }}</span>
       </RouterLink>
     </nav>
 
@@ -184,18 +224,29 @@ const navItems: { to: string; label: string }[] = [
     right: 0;
     bottom: 0;
     z-index: 50;
-    height: 60px;
+    /* 不留底部安全区，直接贴屏幕底边 */
+    height: 48px;
     background: var(--bg-elev);
     border-top: 1px solid var(--border);
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.05);
   }
 
   .tabbar-link {
     flex: 1;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    font-size: 0.8rem;
+    /* 内容靠底部对齐，文字底边距 Tab 栏底边（安全区之上）5px */
+    justify-content: flex-end;
+    padding-bottom: 5px;
+    gap: 3px;
+    font-size: 0.72rem;
     color: var(--text-dim);
+    transition: color 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .tabbar-icon {
     transition: color 0.2s ease;
   }
 
@@ -204,8 +255,13 @@ const navItems: { to: string; label: string }[] = [
     font-weight: 700;
   }
 
+  .tabbar-link.router-link-active .tabbar-icon {
+    stroke-width: 2.4;
+  }
+
   .app-main {
-    padding-bottom: 60px;
+    /* 为固定底部 Tab 留出空间 */
+    padding-bottom: 48px;
   }
 }
 </style>

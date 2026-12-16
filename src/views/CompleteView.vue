@@ -186,6 +186,29 @@ watch(reviewIndex, () => {
   speakingSyllable.value = -1;
 });
 
+/** 触摸滑动切卡（左右滑切换上一张/下一张，与闪卡页一致） */
+let touchStartX = 0;
+let touchStartY = 0;
+const SWIPE_THRESHOLD = 50;
+
+function onTouchStart(e: TouchEvent): void {
+  if (e.touches.length !== 1) return;
+  touchStartX = e.touches[0].clientX;
+  touchStartY = e.touches[0].clientY;
+}
+
+function onTouchEnd(e: TouchEvent): void {
+  if (e.changedTouches.length !== 1) return;
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  const dy = e.changedTouches[0].clientY - touchStartY;
+  if (Math.abs(dx) < SWIPE_THRESHOLD || Math.abs(dx) < Math.abs(dy)) return;
+  if (dx < 0) {
+    goNext();
+  } else {
+    goPrev();
+  }
+}
+
 /** 继续学习下一轮：回首页，getTodayRoots 自然切到下一批未学词根 */
 function continueNextRound(): void {
   void router.push('/');
@@ -240,6 +263,8 @@ function continueNextRound(): void {
             @click="flip"
             @keydown.enter.prevent="flip"
             @keydown.space.prevent="flip"
+            @touchstart.passive="onTouchStart"
+            @touchend.passive="onTouchEnd"
           >
             <div class="complete__face complete__face--front">
               <div class="complete__word-row">
@@ -802,8 +827,22 @@ function continueNextRound(): void {
 }
 
 @media (max-width: 767px) {
+  /* 移动端卡片左右各留 15px（覆盖全局 container 的 16px padding） */
+  .complete {
+    padding-inline: 15px;
+  }
+
   .complete__card {
-    height: 460px;
+    height: 480px;
+  }
+
+  /* 移动端隐藏左右箭头，卡片占满视口 */
+  .complete__arrow {
+    display: none;
+  }
+
+  .complete__viewport {
+    gap: 0;
   }
 }
 </style>

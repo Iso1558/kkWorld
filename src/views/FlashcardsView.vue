@@ -38,6 +38,31 @@ const speakingSyllable = ref(-1);
 
 const toast = useToast();
 
+/** 触摸滑动起点坐标（用于左右滑动切卡） */
+let touchStartX = 0;
+let touchStartY = 0;
+/** 判定为滑动的阈值（px） */
+const SWIPE_THRESHOLD = 50;
+
+function onTouchStart(e: TouchEvent): void {
+  if (e.touches.length !== 1) return;
+  touchStartX = e.touches[0].clientX;
+  touchStartY = e.touches[0].clientY;
+}
+
+function onTouchEnd(e: TouchEvent): void {
+  if (e.changedTouches.length !== 1) return;
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  const dy = e.changedTouches[0].clientY - touchStartY;
+  // 水平位移需明显大于垂直，且超过阈值，才视为切卡（避免误触上下滚动）
+  if (Math.abs(dx) < SWIPE_THRESHOLD || Math.abs(dx) < Math.abs(dy)) return;
+  if (dx < 0) {
+    goNext();
+  } else {
+    goPrev();
+  }
+}
+
 /** 当前卡片可展示的音节条目（含音素字段，供切片发音） */
 const currentSyllableEntry = computed<SyllableEntry | undefined>(() =>
   currentCard.value ? syllableService.getEntry(currentCard.value.word.word) : undefined,
@@ -292,6 +317,8 @@ onMounted(() => {
           @click="flip"
           @keydown.enter.prevent="flip"
           @keydown.space.prevent="flip"
+          @touchstart.passive="onTouchStart"
+          @touchend.passive="onTouchEnd"
         >
           <div class="flashcards__face flashcards__face--front">
             <div class="flashcards__word-row">
@@ -780,8 +807,22 @@ onMounted(() => {
 }
 
 @media (max-width: 767px) {
+  /* 移动端卡片左右各留 15px（覆盖全局 container 的 16px padding） */
+  .flashcards {
+    padding-inline: 15px;
+  }
+
   .flashcards__card {
-    height: 460px;
+    height: 480px;
+  }
+
+  /* 移动端隐藏左右箭头，卡片占满视口 */
+  .flashcards__arrow {
+    display: none;
+  }
+
+  .flashcards__viewport {
+    gap: 0;
   }
 }
 </style>
